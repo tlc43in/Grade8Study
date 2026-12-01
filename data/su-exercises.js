@@ -908,7 +908,7 @@ window.SU8_DATA.exercises = [
   {
     id: "uex-53", topicKey: "the-gioi-cuoi-xix-dau-xx", chapter: "Chương 4: Đế quốc & KHKT",
     level: "Nhận biết", type: "Nối sự kiện – thời gian – nhân vật",
-    question: "Nối đúng nhà khoa học thế kỉ XVIII–XIX với phát minh/học thuyết kiệt xuất: (1) S. Đác-uyn – (2) L. Pa-xtơ – (3) T. Ê-đi-xơn – (4) Anh em nhà Rai:",
+    question: "Nối đúng nhà khoa học, nhà phát minh thế kỉ XIX – đầu thế kỉ XX với phát minh/học thuyết kiệt xuất: (1) S. Đác-uyn – (2) L. Pa-xtơ – (3) T. Ê-đi-xơn – (4) Anh em nhà Rai:",
     options: [
       "1-Thuyết tiến hóa; 2-Vắc-xin phòng bệnh; 3-Bóng đèn điện; 4-Máy bay đầu tiên",
       "1-Máy bay; 2-Bóng đèn; 3-Thuyết tiến hóa; 4-Vắc-xin",

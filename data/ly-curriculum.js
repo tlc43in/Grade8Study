@@ -219,7 +219,7 @@ window.LY8_DATA.curriculum = [
           <text x="180" y="90" text-anchor="middle" font-size="11" font-weight="bold" fill="#16a34a">Động năng max</text>
         </svg>`,
         formulas: [
-          "Tổng cơ năng: $W = W_đ + W_t$ (trong điều kiện bỏ qua ma sát, cơ năng được bảo toàn)."
+          "Tổng cơ năng: $W = W_{\\text{đ}} + W_{\\text{t}}$ (trong điều kiện bỏ qua ma sát, cơ năng được bảo toàn)."
         ],
         realLife: "Thủy điện tích nước trên đập cao (thế năng) cho chảy xuống làm quay tua-bin (động năng) rồi phát ra điện năng.",
         safetyNote: "Không đứng dưới vật nặng treo trên cao vì vật có thế năng lớn, nếu rơi xuống sẽ chuyển hóa thành động năng gây nguy hiểm.",

@@ -854,8 +854,8 @@ window.LY8_DATA.exercises = [
   },
   {
     id: "lex-54", topicKey: "nhiet-hoc", chapter: "Chương 4: Nhiệt học",
-    level: "Vận dụng cao", type: "Tính toán vật lý",
-    question: "Thả một miếng nhôm $0.4\\text{ kg}$ ($c_{\\text{Al}} = 880\\text{ J/kg.K}$) ở $100^\\circ\\text{C}$ vào $0.88\\text{ kg}$ nước ($c_{\\text{nước}} = 4200\\text{ J/kg.K}$) ở $20^\\circ\\text{C}$? (Để số tròn: thả $0.5\\text{ kg}$ đồng $c=400$ ở $100^\\circ\\text{C}$ vào $0.5\\text{ kg}$ nước $c=4200$? Với số đẹp: thả $1\\text{ kg}$ chì $c=130$ ở $100^\\circ\\text{C}$ vào nước, hoặc tính: $Q_{\\text{tỏa}} = 0.5\\cdot 400\\cdot(100-t) = 200(100-t)$; nếu nước $m=0.2\\text{ kg}, c=4000$ ở $25^\\circ\\text{C} \\Rightarrow 200(100-t)=800(t-25) \\Rightarrow 100-t=4t-100 \\Rightarrow 5t=200 \\Rightarrow t=40$). Đề chuẩn: Trộn $2\\text{ kg}$ nước ở $70^\\circ\\text{C}$ với $1\\text{ kg}$ nước ở $10^\\circ\\text{C}$. Nhiệt độ cân bằng là ____ °C.",
+    level: "Vận dụng", type: "Tính toán vật lý",
+    question: "Trộn $2\\text{ kg}$ nước ở $70^\\circ\\text{C}$ với $1\\text{ kg}$ nước ở $10^\\circ\\text{C}$ (bỏ qua nhiệt lượng trao đổi với bình và môi trường). Nhiệt độ của hỗn hợp khi cân bằng nhiệt là ____ °C.",
     answerText: "50",
     accepts: ["50"],
     hints: [

@@ -69,9 +69,9 @@ window.TIN8_DATA.exams = {
         {
           id: "t45-2", type: "mcq", topicKey: "ung-dung", points: 1.5,
           question: "Địa chỉ ô nào là địa chỉ tuyệt đối?",
-          options: ["$C$5", "C5", "$C5", "C$5"],
+          options: ["<code>$C$5</code>", "<code>C5</code>", "<code>$C5</code>", "<code>C$5</code>"],
           answer: 0,
-          solution: "$C$5 cố định cả cột C và hàng 5."
+          solution: "<code>$C$5</code> cố định cả cột C và hàng 5."
         },
         {
           id: "t45-3", type: "mcq", topicKey: "lap-trinh", points: 1.5,

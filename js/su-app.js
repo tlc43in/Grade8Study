@@ -553,7 +553,7 @@
       else if (diff === "hard") pool = pool.filter((e) => e.level === "Vận dụng" || e.level === "Vận dụng cao" || e.level.includes("Phân tích"));
       if (pool.length < 3) pool = sc.exercises.slice();
 
-      const picked = pool.slice().sort(() => Math.random() - 0.5).slice(0, count).map((e, i) => ({
+      const picked = window.StudySafety.shuffle(pool.slice()).slice(0, count).map((e, i) => ({
         id: "ucust-" + i,
         type: e.options ? "mcq" : (e.isOpenEnded ? "essay" : "fill"),
         topicKey: e.topicKey,
@@ -624,9 +624,9 @@
                 `).join("")}
               </div>
             ` : q.type === "essay" ? `
-              <textarea class="ue-essay-inp" data-qid="${q.id}" rows="3" placeholder="Viết câu trả lời tự luận..." style="width:100%;">${answers[q.id] || ""}</textarea>
+              <textarea class="ue-essay-inp" data-qid="${q.id}" rows="3" placeholder="Viết câu trả lời tự luận..." style="width:100%;">${window.Math8Utils.escapeHtml(answers[q.id] || "")}</textarea>
             ` : `
-              <input class="ue-fill-inp" data-qid="${q.id}" type="text" value="${answers[q.id] || ""}" placeholder="Nhập đáp án..." style="width:100%;" />
+              <input class="ue-fill-inp" data-qid="${q.id}" type="text" value="${window.Math8Utils.escapeHtml(answers[q.id] || "")}" placeholder="Nhập đáp án..." style="width:100%;" />
             `}
           </div>
         `).join("")}
@@ -789,7 +789,7 @@
       <div class="card">
         <h3 style="margin-top:0;">⚙️ Cấu hình nội dung Lịch sử Lớp 8 (JSON)</h3>
         <p class="text-muted">Bạn có thể chỉnh sửa chương, bài học, mốc thời gian, mục tiêu, câu hỏi hoặc đề thi theo tài liệu riêng mà không cần sửa mã nguồn.</p>
-        <textarea id="su-json-editor" rows="14" style="width:100%;font-family:'JetBrains Mono',monospace;font-size:0.85rem;">${JSON.stringify(sc, null, 2)}</textarea>
+        <textarea id="su-json-editor" rows="14" style="width:100%;font-family:'JetBrains Mono',monospace;font-size:0.85rem;">${window.Math8Utils.escapeHtml(JSON.stringify(sc, null, 2))}</textarea>
         <div style="display:flex;gap:0.5rem;flex-wrap:wrap;margin-top:0.65rem;">
           <button class="btn btn-su btn-sm" id="su-save-json">💾 Lưu cấu hình nội dung</button>
           <button class="btn btn-outline btn-sm" id="su-reset-json">↺ Khôi phục mặc định</button>

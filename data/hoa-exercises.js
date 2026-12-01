@@ -30,7 +30,7 @@ window.HOA8_DATA.exercises = [
       "Kiểm tra: Nước cất là chất tinh khiết nhưng là HỢP CHẤT.",
       "Kết luận: Sai."
     ],
-    solution: "Sai. Nước ($\text{H}_2\text{O}$) tạo nên từ 2 nguyên tố hóa học (H và O) nên là hợp chất."
+    solution: "Sai. Nước ($\\text{H}_2\\text{O}$) tạo nên từ 2 nguyên tố hóa học (H và O) nên là hợp chất."
   },
   {
     id: "hex-03", topicKey: "nguyen-tu", chapter: "Chương 1: Nguyên tử & CTHH",
@@ -378,7 +378,7 @@ window.HOA8_DATA.exercises = [
     level: "Vận dụng", type: "Bài tập thực tiễn",
     question: "Vì sao khi đốt than trong lò, người ta thường làm các lỗ thông gió dưới đáy bếp và thổi nhẹ không khí vào?",
     options: [
-      "Để cung cấp đủ khí Oxi ($\text{O}_2$) giúp phản ứng cháy xảy ra hoàn toàn và tỏa nhiều nhiệt",
+      "Để cung cấp đủ khí Oxi ($\\text{O}_2$) giúp phản ứng cháy xảy ra hoàn toàn và tỏa nhiều nhiệt",
       "Để làm nguội than nhanh hơn",
       "Để tăng lượng khí Nitơ",
       "Để tạo ra hiện tượng vật lí"
@@ -517,7 +517,7 @@ window.HOA8_DATA.exercises = [
     id: "hex-34", topicKey: "mol", chapter: "Chương 3: Mol & Tính toán",
     level: "Vận dụng cao", type: "Tính toán hóa học",
     question: "Đốt cháy $5.4\\text{ g}$ Nhôm (Al = 27) trong bình chứa $0.2\\text{ mol}$ khí $\\text{O}_2$ theo PTHH: $4\\text{Al} + 3\\text{O}_2 \\xrightarrow{t^\\circ} 2\\text{Al}_2\\text{O}_3$. Sau phản ứng chất nào còn dư?",
-    options: ["Khí $\\text{O}_2$ dư", "Nhôm ($\text{Al}$) dư", "Cả hai vừa hết", "Không phản ứng"],
+    options: ["Khí $\\text{O}_2$ dư", "Nhôm ($\\text{Al}$) dư", "Cả hai vừa hết", "Không phản ứng"],
     answer: 0,
     hints: [
       "Xác định dữ kiện: $n_{\\text{Al}} = 5.4 : 27 = 0.2\\text{ mol}$; $n_{\\text{O}_2} = 0.2\\text{ mol}$.",
@@ -741,7 +741,7 @@ window.HOA8_DATA.exercises = [
   {
     id: "hex-49", topicKey: "dung-dich", chapter: "Chương 4: Dung dịch & Nồng độ",
     level: "Nhận biết", type: "Đúng/sai",
-    question: "Khi pha loãng axit sunfuric ($\text{H}_2\text{SO}_4$) đặc, ta rót từ từ nước vào bình chứa axit đặc. Đúng hay sai?",
+    question: "Khi pha loãng axit sunfuric ($\\text{H}_2\\text{SO}_4$) đặc, ta rót từ từ nước vào bình chứa axit đặc. Đúng hay sai?",
     options: ["Đúng", "Sai"],
     answer: 1,
     hints: [
@@ -864,7 +864,7 @@ window.HOA8_DATA.exercises = [
   {
     id: "hex-57", topicKey: "hop-chat", chapter: "Chương 5: Oxit, Axit, Bazơ, Muối",
     level: "Vận dụng", type: "Bài tập thực tiễn",
-    question: "Nông dân thường bón vôi bột ($\text{CaO}$ hoặc $\text{Ca(OH)}_2$) cho ruộng bị phèn (chua) nhằm mục đích gì?",
+    question: "Nông dân thường bón vôi bột ($\\text{CaO}$ hoặc $\\text{Ca(OH)}_2$) cho ruộng bị phèn (chua) nhằm mục đích gì?",
     options: [
       "Trung hòa lượng axit dư trong đất, nâng độ pH của đất lên mức phù hợp cho cây trồng",
       "Làm đất chua thêm",
@@ -897,7 +897,7 @@ window.HOA8_DATA.exercises = [
   {
     id: "hex-59", topicKey: "hop-chat", chapter: "Chương 5: Oxit, Axit, Bazơ, Muối",
     level: "Vận dụng", type: "Trắc nghiệm",
-    question: "Cho đinh sắt (Fe) vào ống nghiệm chứa dung dịch Đồng(II) sunfat ($\text{CuSO}_4$) màu xanh lam. Hiện tượng quan sát được là:",
+    question: "Cho đinh sắt (Fe) vào ống nghiệm chứa dung dịch Đồng(II) sunfat ($\\text{CuSO}_4$) màu xanh lam. Hiện tượng quan sát được là:",
     options: [
       "Có lớp đồng màu đỏ bám ngoài đinh sắt và màu xanh lam của dung dịch nhạt dần",
       "Không có hiện tượng gì xảy ra",

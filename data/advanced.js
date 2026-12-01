@@ -194,7 +194,7 @@ window.MATH8_DATA.advanced = {
       title: "Tìm $x$ nguyên để biểu thức nhận giá trị nguyên",
       question: "Tìm các số nguyên $x$ để $B = \\frac{2x^2 - 3x + 5}{2x - 1}$ nhận giá trị nguyên.",
       hint: "Chia đa thức tử cho $2x - 1$ hoặc nhân $2$ để khử mẫu.",
-      solution: "$2B = \\frac{4x^2 - 6x + 10}{2x-1} = (2x-2) + \\frac{8}{2x-1}$? Kiểm tra: $(2x-1)(2x-2) = 4x^2 - 6x + 2$, dư $8$. Suy ra $B = x - 1 + \\frac{4}{2x-1}$. Để $B \\in \\mathbb{Z}$ thì $2x-1 \\in Ư(4) = \\{\\pm 1, \\pm 2, \\pm 4\\}$. Vì $2x-1$ lẻ nên $2x-1 \\in \\{-1, 1\} \\Rightarrow x \\in \\{0, 1\\}$.",
+      solution: "Chia tử cho mẫu: $2x^2 - 3x + 5 = (2x - 1)(x - 1) + 4$, nên $B = x - 1 + \\frac{4}{2x - 1}$. Để $B \\in \\mathbb{Z}$ thì $2x - 1$ phải là ước của $4$, tức $2x - 1 \\in \\{\\pm 1; \\pm 2; \\pm 4\\}$. Vì $2x - 1$ là số lẻ nên $2x - 1 \\in \\{-1; 1\\}$, suy ra $x \\in \\{0; 1\\}$. Thử lại: $x = 0 \\Rightarrow B = -5$; $x = 1 \\Rightarrow B = 4$.",
       techniqueNote: "Nếu mẫu là $2x-1$ (luôn lẻ với $x \\in \\mathbb{Z}$) thì chỉ nhận các ước lẻ!"
     },
     {

@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "StudyAI Lớp 8 – Học Tốt & Luyện Thi HSG",
-  "version": "1.0.0",
-  "description": "Ứng dụng học tập 9 môn Lớp 8 (Toán, Ngữ văn, Tiếng Anh & HSG, Lý, Hóa, Sinh, Sử, Địa, Tin, GDCD) chạy offline ngay trên trình duyệt.",
+  "version": "1.1.0",
+  "description": "Ứng dụng học tập 11 môn Lớp 8 (Toán, Ngữ văn, Tiếng Anh, Vật lý, Hóa học, Sinh học, Lịch sử, Địa lý, Tin học, GDCD, Công nghệ) chạy offline ngay trên trình duyệt.",
   "icons": {
     "16": "icons/icon-16.png",
     "48": "icons/icon-48.png",
@@ -23,7 +23,6 @@
     "default_path": "index.html"
   },
   "permissions": [
-    "storage",
     "sidePanel"
   ]
 }

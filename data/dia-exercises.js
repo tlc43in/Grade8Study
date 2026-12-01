@@ -954,7 +954,7 @@ window.DIA8_DATA.exercises = [
     type: "Phân tích biểu đồ, bảng số liệu",
     question: "Bảng cơ cấu GDP Việt Nam (%): Năm 2010 (Nông 15,4% – Công nghiệp 33,0% – Dịch vụ & Thuế 51,6%); Năm 2023 (Nông 12,0% – Công nghiệp 37,1% – Dịch vụ & Thuế 50,9%). Nhận xét đúng là:",
     options: [
-      "Tỉ trọng Nông nghiệp giảm 3,4%, Công nghiệp tăng 4,1% thể hiện xu hướng công nghiệp hóa",
+      "Tỉ trọng Nông nghiệp giảm 3,4 điểm phần trăm, Công nghiệp tăng 4,1 điểm phần trăm thể hiện xu hướng công nghiệp hóa",
       "Nông nghiệp tăng vọt lên trên 50%",
       "Công nghiệp giảm mạnh từ 33% xuống 12%",
       "Dịch vụ giảm xuống còn 10%"
@@ -962,12 +962,12 @@ window.DIA8_DATA.exercises = [
     answer: 0,
     hints: [
       "Xác định yêu cầu: So sánh số liệu cơ cấu GDP 2010 và 2023.",
-      "Đọc số liệu: Nông $15{,}4\\% \\rightarrow 12{,}0\\%$ (giảm $3{,}4\\%$); Công nghiệp $33{,}0\\% \\rightarrow 37{,}1\\%$ (tăng $4{,}1\\%$).",
+      "Đọc số liệu: Nông $15{,}4\\% \\rightarrow 12{,}0\\%$ (giảm $3{,}4$ điểm phần trăm); Công nghiệp $33{,}0\\% \\rightarrow 37{,}1\\%$ (tăng $4{,}1$ điểm phần trăm).",
       "Tìm mối liên hệ: Đây là chuyển dịch cơ cấu đúng hướng CNH–HĐH.",
       "Giải thích: Dịch vụ vẫn duy trì tỉ trọng cao nhất.",
       "Kết luận: Đáp án A."
     ],
-    solution: "Giai đoạn 2010–2023, tỉ trọng Nông nghiệp giảm 3,4% và Công nghiệp tăng 4,1%, phù hợp xu hướng công nghiệp hóa."
+    solution: "Giai đoạn 2010–2023, tỉ trọng Nông nghiệp giảm 3,4 điểm phần trăm và Công nghiệp tăng 4,1 điểm phần trăm, phù hợp xu hướng công nghiệp hóa."
   },
   {
     id: "dex-57", topicKey: "dan-cu-kinh-te", chapter: "Chương 4: Dân cư & Kinh tế",

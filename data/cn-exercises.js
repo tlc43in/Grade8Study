@@ -44,17 +44,16 @@ window.CN8_DATA.exercises = (function () {
   ];
 
   const out = [];
-  for (let i = 0; i < 60; i++) {
-    const s = seeds[i % seeds.length];
+  for (let i = 0; i < seeds.length; i++) {
+    const s = seeds[i];
     const [topicKey, level, type, q, optOrAns, ansOrSol, solMaybe] = s;
     const isFill = typeof optOrAns === "string";
-    const suffix = i >= seeds.length ? ` (Luyện tập #${i + 1})` : "";
     out.push({
       id: `cnex-${String(i + 1).padStart(2, "0")}`,
       topicKey,
       level,
       type,
-      question: q + suffix,
+      question: q,
       options: isFill ? undefined : optOrAns,
       answer: isFill ? undefined : ansOrSol,
       accepts: isFill ? [optOrAns] : undefined,
@@ -63,7 +62,7 @@ window.CN8_DATA.exercises = (function () {
         "Bước 2: Nhớ lại tiêu chuẩn, công thức hoặc quy tắc an toàn tương ứng.",
         "Bước 3: Đối chiếu đáp án hợp lí nhất."
       ],
-      solution: isFill ? solMaybe : (typeof ansOrSol === "string" ? ansOrSol : solMaybe)
+      solution: isFill ? ansOrSol : (typeof ansOrSol === "string" ? ansOrSol : solMaybe)
     });
   }
   return out;

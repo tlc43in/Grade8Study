@@ -567,7 +567,7 @@
 
           <div class="card" style="background:var(--surface-2)">
             <h4 style="margin:0 0 0.5rem">2. Viết đoạn văn (5–8 câu)</h4>
-            <textarea id="wr-text" placeholder="Viết đoạn văn của em tại đây...">${draft}</textarea>
+            <textarea id="wr-text" placeholder="Viết đoạn văn của em tại đây...">${window.Math8Utils.escapeHtml(draft)}</textarea>
             <div class="form-row mt-1">
               <button id="wr-analyze" class="btn btn-sm btn-primary">🔍 Phân tích &amp; Gợi ý sửa bài</button>
             </div>

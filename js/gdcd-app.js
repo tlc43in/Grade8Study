@@ -581,7 +581,7 @@
       if (!incSit) pool = pool.filter((e) => !e.typeWriteCheck && e.type !== "Xử lí tình huống");
 
       if (pool.length === 0) pool = gc.exercises.slice();
-      pool.sort(() => Math.random() - 0.5);
+      window.StudySafety.shuffle(pool);
       const picked = pool.slice(0, Math.min(count, pool.length)).map((e, i) => ({
         id: "gcust-" + i,
         type: Array.isArray(e.options) ? "mcq" : (e.typeWriteCheck ? "essay" : "fill"),
@@ -647,9 +647,9 @@
               `).join("")}
             </div>
           ` : q.type === "fill" ? `
-            <input class="input gexam-fill" data-qid="${q.id}" value="${answers[q.id] || ""}" placeholder="Nhập câu trả lời..." ${submitted ? "disabled" : ""} />
+            <input class="input gexam-fill" data-qid="${q.id}" value="${window.Math8Utils.escapeHtml(answers[q.id] || "")}" placeholder="Nhập câu trả lời..." ${submitted ? "disabled" : ""} />
           ` : `
-            <textarea class="gexam-essay" data-qid="${q.id}" placeholder="Trình bày cách xử lí tình huống / tự luận..." ${submitted ? "disabled" : ""}>${answers[q.id] || ""}</textarea>
+            <textarea class="gexam-essay" data-qid="${q.id}" placeholder="Trình bày cách xử lí tình huống / tự luận..." ${submitted ? "disabled" : ""}>${window.Math8Utils.escapeHtml(answers[q.id] || "")}</textarea>
             ${q.rubric ? `<div class="callout mt-1"><strong>📋 Gợi ý chấm tự luận:</strong><ul style="margin:0.3rem 0 0;padding-left:1.2rem">${q.rubric.map((r) => `<li>${r}</li>`).join("")}</ul></div>` : ""}
           `}
           ${submitted ? `<div class="callout callout-success mt-1"><strong>Đáp án &amp; Giải thích:</strong> ${q.solution}</div>` : ""}
@@ -809,7 +809,7 @@
           </div>
           <button id="gcfg-reset" class="btn btn-sm">↩️ Khôi phục mặc định</button>
         </div>
-        <textarea id="gcfg-json" class="mono" style="min-height:240px;font-size:0.82rem">${JSON.stringify(gc.curriculum, null, 2)}</textarea>
+        <textarea id="gcfg-json" class="mono" style="min-height:240px;font-size:0.82rem">${window.Math8Utils.escapeHtml(JSON.stringify(gc.curriculum, null, 2))}</textarea>
         <button id="gcfg-save" class="btn btn-gdcd mt-1">💾 Lưu cấu hình GDCD</button>
       </div>
     `;

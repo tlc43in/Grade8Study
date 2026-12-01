@@ -615,7 +615,7 @@
       if (!incPrac) pool = pool.filter((e) => e.level !== "Thực hành và giải quyết vấn đề");
 
       if (pool.length === 0) pool = tc.exercises.slice();
-      pool.sort(() => Math.random() - 0.5);
+      window.StudySafety.shuffle(pool);
       const picked = pool.slice(0, Math.min(count, pool.length)).map((e, i) => ({
         id: "tcust-" + i,
         type: Array.isArray(e.options) ? "mcq" : "fill",
@@ -682,9 +682,9 @@
               `).join("")}
             </div>
           ` : q.type === "fill" ? `
-            <input class="input texam-fill" data-qid="${q.id}" value="${answers[q.id] || ""}" placeholder="Nhập đáp số..." ${submitted ? "disabled" : ""} />
+            <input class="input texam-fill" data-qid="${q.id}" value="${window.Math8Utils.escapeHtml(answers[q.id] || "")}" placeholder="Nhập đáp số..." ${submitted ? "disabled" : ""} />
           ` : `
-            <textarea class="texam-essay" data-qid="${q.id}" placeholder="Trình bày thuật toán / lời giải tự luận..." ${submitted ? "disabled" : ""}>${answers[q.id] || ""}</textarea>
+            <textarea class="texam-essay" data-qid="${q.id}" placeholder="Trình bày thuật toán / lời giải tự luận..." ${submitted ? "disabled" : ""}>${window.Math8Utils.escapeHtml(answers[q.id] || "")}</textarea>
             ${q.rubric ? `<div class="callout mt-1"><strong>📋 Gợi ý chấm tự luận:</strong><ul style="margin:0.3rem 0 0;padding-left:1.2rem">${q.rubric.map((r) => `<li>${r}</li>`).join("")}</ul></div>` : ""}
           `}
           ${submitted ? `<div class="callout callout-success mt-1"><strong>Đáp án &amp; Giải thích:</strong> ${q.solution}</div>` : ""}
@@ -845,7 +845,7 @@
           </div>
           <button id="tcfg-reset" class="btn btn-sm">↩️ Khôi phục mặc định</button>
         </div>
-        <textarea id="tcfg-json" class="mono" style="min-height:240px;font-size:0.82rem">${JSON.stringify(tc.curriculum, null, 2)}</textarea>
+        <textarea id="tcfg-json" class="mono" style="min-height:240px;font-size:0.82rem">${window.Math8Utils.escapeHtml(JSON.stringify(tc.curriculum, null, 2))}</textarea>
         <button id="tcfg-save" class="btn btn-tin mt-1">💾 Lưu cấu hình Tin học</button>
       </div>
     `;

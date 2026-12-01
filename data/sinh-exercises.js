@@ -1047,7 +1047,7 @@ window.SINH8_DATA.exercises = [
   {
     id: "sex-61", topicKey: "than-kinh-noi-tiet-sinh-san", chapter: "Chương 5: Thần kinh, Nội tiết & Sinh sản",
     level: "Vận dụng cao", type: "Tính toán đơn giản",
-    question: "Ánh sáng chiếu vào mắt qua môi trường trong suốt, thời gian truyền xung thần kinh từ tay chạm vật nóng tới tủy sống dài $0{,}8\\text{ m}$ với tốc độ dẫn truyền $40\\text{ m/s}$ mất bao nhiêu giây?",
+    question: "Khi tay chạm vật nóng, xung thần kinh truyền từ da tay về tủy sống trên quãng đường dài $0{,}8\\text{ m}$ với tốc độ dẫn truyền $40\\text{ m/s}$ mất bao nhiêu giây?",
     answerText: "0.02",
     accepts: ["0.02", "0,02", "0.02s", "0,02s"],
     hints: [

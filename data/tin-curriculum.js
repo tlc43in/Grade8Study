@@ -174,7 +174,7 @@ window.TIN8_DATA.curriculum = [
         id: "t-ch3-b1",
         title: "Bài 5: Bảng tính điện tử – Công thức, Hàm & Biểu đồ",
         objectives: [
-          "Sử dụng thành thạo địa chỉ ô, địa chỉ tuyệt đối ($A$1) và các hàm SUM, AVERAGE, MAX, MIN, IF.",
+          "Sử dụng thành thạo địa chỉ ô, địa chỉ tuyệt đối (<code>$A$1</code>) và các hàm SUM, AVERAGE, MAX, MIN, IF.",
           "Biết chọn loại biểu đồ phù hợp (cột, đường, tròn) để trực quan hóa dữ liệu."
         ],
         coreKnowledge: [
@@ -202,7 +202,7 @@ window.TIN8_DATA.curriculum = [
         ],
         safetyNote: "Khi chia sẻ file bảng tính chứa điểm số hoặc danh sách lớp, cần đặt quyền 'Chỉ xem' (View only) để tránh người khác sửa nhầm công thức.",
         simpleExplain: "Bảng tính giống như máy tính bỏ túi siêu thông minh: chỉ cần gõ dấu '=' rồi viết tên hàm như SUM hay AVERAGE, bảng tính sẽ tự tính lại mỗi khi bạn sửa số!",
-        advancedAnalysis: "Phân biệt địa chỉ tương đối (A1 – thay đổi khi sao chép công thức) và địa chỉ tuyệt đối ($A$1 – cố định dòng và cột khi sao chép).",
+        advancedAnalysis: "Phân biệt địa chỉ tương đối (A1 – thay đổi khi sao chép công thức) và địa chỉ tuyệt đối (<code>$A$1</code> – cố định dòng và cột khi sao chép).",
         quickCheck: {
           question: "Công thức nào tính giá trị trung bình các ô từ B2 đến B6 trong bảng tính?",
           options: ["=AVERAGE(B2:B6)", "=SUM(B2:B6)", "AVERAGE(B2:B6)", "=MAX(B2:B6)"],

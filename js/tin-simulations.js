@@ -636,7 +636,14 @@
     `;
     const area = stage.querySelector("#ed-area");
     stage.querySelectorAll(".ed-cmd").forEach((b) => {
-      b.onclick = () => { document.execCommand(b.dataset.cmd, false, null); area.focus(); };
+      /* execCommand đã lỗi thời nhưng vẫn là cách duy nhất đơn giản cho vùng soạn thảo contenteditable;
+         kiểm tra hỗ trợ trước khi gọi để không ném lỗi trên trình duyệt đã bỏ API này. */
+      b.onclick = () => {
+        area.focus();
+        let ok = false;
+        try { if (typeof document.execCommand === "function") { document.execCommand(b.dataset.cmd, false, null); ok = true; } } catch (e) { ok = false; }
+        if (!ok && window.Math8Utils) window.Math8Utils.showToast("Trình duyệt này không hỗ trợ lệnh định dạng trong mô phỏng soạn thảo.");
+      };
     });
     stage.querySelector("#ed-tbl").onclick = () => {
       area.innerHTML += `<table style="margin-top:8px"><tr><th>Nội dung</th><th>Kết quả</th></tr><tr><td>Định dạng</td><td>Hoàn thành</td></tr></table>`;

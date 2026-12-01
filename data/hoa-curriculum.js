@@ -151,7 +151,7 @@ window.HOA8_DATA.curriculum = [
         realLife: "Khi nung đá vôi ($\\text{CaCO}_3$) sinh ra vôi sống ($\\text{CaO}$) và khí $\\text{CO}_2$ bay lên, khối lượng rắn còn lại nhẹ hơn ban đầu đúng bằng khối lượng khí $\\text{CO}_2$ thoát ra.",
         safetyNote: "CẤM tuyệt đối thay đổi chỉ số nhỏ trong công thức hóa học khi cân bằng (ví dụ không được sửa $\\text{H}_2\\text{O}$ thành $\\text{H}_2\\text{O}_2$!).",
         simpleExplain: "Định luật bảo toàn khối lượng giống như chiếc cân đĩa: bên trái có 100g nguyên liệu tham gia thì bên phải thu được tổng cộng đúng 100g sản phẩm!",
-        advancedAnalysis: "Khi cân bằng PTHH phức tạp có nhóm nguyên tử ($\text{SO}_4, \text{NO}_3$) giữ nguyên sau phản ứng, ta coi cả nhóm như một đơn vị để cân bằng cho nhanh.",
+        advancedAnalysis: "Khi cân bằng PTHH phức tạp có nhóm nguyên tử ($\\text{SO}_4, \\text{NO}_3$) giữ nguyên sau phản ứng, ta coi cả nhóm như một đơn vị để cân bằng cho nhanh.",
         quickCheck: {
           question: "Cho 5.6g sắt (Fe) tác dụng hết với 3.2g lưu huỳnh (S) tạo thành sắt(II) sunfua (FeS). Khối lượng FeS thu được là:",
           options: ["8.8 g", "2.4 g", "17.6 g", "5.6 g"],
@@ -290,7 +290,7 @@ window.HOA8_DATA.curriculum = [
         ],
         coreKnowledge: [
           "<strong>Nồng độ mol ($C_M$):</strong> số mol chất tan có trong $1\\text{ lít}$ dung dịch.",
-          "Chú ý đổi thể tích từ mililit ($\text{mL}$) sang lít ($\text{L}$): $V(\\text{L}) = \\frac{V(\\text{mL})}{1000}$."
+          "Chú ý đổi thể tích từ mililit ($\\text{mL}$) sang lít ($\\text{L}$): $V(\\text{L}) = \\frac{V(\\text{mL})}{1000}$."
         ],
         svgDiagram: `<svg viewBox="0 0 360 95" width="340" height="90" xmlns="http://www.w3.org/2000/svg">
           <rect x="40" y="20" width="130" height="55" rx="8" fill="#fef3c7" stroke="#d97706"/>
@@ -347,7 +347,7 @@ window.HOA8_DATA.curriculum = [
           "Phản ứng trung hòa: $\\text{Axit} + \\text{Bazơ} \\rightarrow \\text{Muối} + \\text{Nước}$ (vd: $\\text{HCl} + \\text{NaOH} \\rightarrow \\text{NaCl} + \\text{H}_2\\text{O}$)."
         ],
         realLife: "Đất trồng bị chua ($\\text{pH} < 7$) thường được bón vôi bột ($\\text{CaO}$ hoặc $\\text{Ca(OH)}_2$) để trung hòa axit, giúp cây phát triển tốt.",
-        safetyNote: "Axit mạnh ($\text{H}_2\\text{SO}_4, \text{HCl}$) và bazơ kiềm mạnh ($\text{NaOH}$) gây bỏng hóa chất nếu dính vào da; khi làm thí nghiệm phải đeo kính bảo hộ và găng tay.",
+        safetyNote: "Axit mạnh ($\\text{H}_2\\text{SO}_4, \\text{HCl}$) và bazơ kiềm mạnh ($\\text{NaOH}$) gây bỏng hóa chất nếu dính vào da; khi làm thí nghiệm phải đeo kính bảo hộ và găng tay.",
         simpleExplain: "Nhận diện siêu nhanh: Có đuôi O là Oxit; đứng đầu là H (trừ H₂O) là Axit; có đuôi OH là Bazơ; còn lại Kim loại + Gốc axit là Muối!",
         advancedAnalysis: "Oxit được chia thành oxit bazơ (tác dụng với axit tạo muối + nước) và oxit axit (tác dụng với bazơ tạo muối + nước).",
         quickCheck: {

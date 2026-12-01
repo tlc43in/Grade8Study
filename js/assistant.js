@@ -417,13 +417,18 @@
 
   function generatePracticeQuestion(query) {
     const subj = window.Math8State.get().activeSubject;
-    const isCn = subj === "congnghe" || /công nghệ|hình chiếu|tỉ số truyền|cảm biến|bản vẽ|kim loại đen/i.test(query);
-    const isEng = subj === "ngoaingu" || /tiếng anh|english|grammar|ngữ pháp|trọng âm|từ vựng|hsg|passive|conditional/i.test(query);
-    const isSu = subj === "lichsu" || /lịch sử|cách mạng|tây sơn|quang trung|triều nguyễn|công xã pa-ri|thế chiến|tư liệu/i.test(query);
-    const isDia = subj === "dialy" || /địa lý|địa lí|bản đồ|khí hậu|sông ngòi|mật độ dân số|biểu đồ|feralit/i.test(query);
-    const isSinh = subj === "sinhhoc" || /sinh học|tế bào|xương|tim|phổi|tiêu hóa|thận|phản xạ|hoocmôn|cận thị/i.test(query);
-    const isLy = subj === "vatly" || /vật lý|vận tốc|áp suất|ác-si-mét|công suất|nhiệt lượng|quán tính|đối lưu/i.test(query);
-    const isHoa = subj === "hoahoc" || /hóa|nguyên tử|mol|nồng độ|axit|bazơ|phương trình hóa học|cân bằng/i.test(query);
+    /* Môn được tải theo nhu cầu: chỉ tạo câu hỏi cho môn đã mở; nếu hỏi môn chưa mở thì nhắc chọn môn. */
+    const avail = (k) => !window.StudyLoader || window.StudyLoader.isLoaded(k);
+    const SUBJ_HINT = [["congnghe", /công nghệ|hình chiếu|tỉ số truyền|cảm biến|bản vẽ|kim loại đen/i, "Công nghệ 8"], ["ngoaingu", /tiếng anh|english|grammar|ngữ pháp|trọng âm|từ vựng|hsg|passive|conditional/i, "Tiếng Anh 8"], ["lichsu", /lịch sử|cách mạng|tây sơn|quang trung|triều nguyễn|công xã pa-ri|thế chiến|tư liệu/i, "Lịch sử 8"], ["dialy", /địa lý|địa lí|bản đồ|khí hậu|sông ngòi|mật độ dân số|biểu đồ|feralit/i, "Địa lý 8"], ["sinhhoc", /sinh học|tế bào|xương|tim|phổi|tiêu hóa|thận|phản xạ|hoocmôn|cận thị/i, "Sinh học 8"], ["vatly", /vật lý|vận tốc|áp suất|ác-si-mét|công suất|nhiệt lượng|quán tính|đối lưu/i, "Vật lý 8"], ["hoahoc", /hóa|nguyên tử|mol|nồng độ|axit|bazơ|phương trình hóa học|cân bằng/i, "Hóa học 8"], ["gdcd", /gdcd|công dân|lẽ phải|tài sản|bạo lực|tín ngưỡng|pháp luật|kỹ năng sống/i, "GDCD 8"], ["tinhoc", /tin học|thuật toán|bảng tính|cpu|ram|mật khẩu|lập trình/i, "Tin học 8"], ["van", /văn|thơ|truyện|tác phẩm|tượng hình|câu ghép|dàn ý/i, "Ngữ văn 8"]];
+    const notOpen = SUBJ_HINT.find(([k, re]) => !avail(k) && subj !== k && re.test(query));
+    if (notOpen) return "📚 Em hãy chọn môn **" + notOpen[2] + "** ở danh sách môn học, rồi hỏi lại để trợ lý tạo câu hỏi cho môn đó.";
+    const isCn = avail("congnghe") && (subj === "congnghe" || /công nghệ|hình chiếu|tỉ số truyền|cảm biến|bản vẽ|kim loại đen/i.test(query));
+    const isEng = avail("ngoaingu") && (subj === "ngoaingu" || /tiếng anh|english|grammar|ngữ pháp|trọng âm|từ vựng|hsg|passive|conditional/i.test(query));
+    const isSu = avail("lichsu") && (subj === "lichsu" || /lịch sử|cách mạng|tây sơn|quang trung|triều nguyễn|công xã pa-ri|thế chiến|tư liệu/i.test(query));
+    const isDia = avail("dialy") && (subj === "dialy" || /địa lý|địa lí|bản đồ|khí hậu|sông ngòi|mật độ dân số|biểu đồ|feralit/i.test(query));
+    const isSinh = avail("sinhhoc") && (subj === "sinhhoc" || /sinh học|tế bào|xương|tim|phổi|tiêu hóa|thận|phản xạ|hoocmôn|cận thị/i.test(query));
+    const isLy = avail("vatly") && (subj === "vatly" || /vật lý|vận tốc|áp suất|ác-si-mét|công suất|nhiệt lượng|quán tính|đối lưu/i.test(query));
+    const isHoa = avail("hoahoc") && (subj === "hoahoc" || /hóa|nguyên tử|mol|nồng độ|axit|bazơ|phương trình hóa học|cân bằng/i.test(query));
     if (isCn) {
       const pool = window.Math8State.getCnContent().exercises;
       const item = pool[Math.floor(Math.random() * pool.length)];
@@ -494,7 +499,7 @@
       💡 <em>Gợi ý bước 1:</em> ${ex.hints[0]}`;
     }
 
-    const isGdcd = subj === "gdcd" || /gdcd|công dân|lẽ phải|tài sản|bạo lực|tín ngưỡng|pháp luật|kỹ năng sống/i.test(query);
+    const isGdcd = avail("gdcd") && (subj === "gdcd" || /gdcd|công dân|lẽ phải|tài sản|bạo lực|tín ngưỡng|pháp luật|kỹ năng sống/i.test(query));
     if (isGdcd) {
       const gc = window.Math8State.getGdcdContent();
       const ex = gc.exercises[Math.floor(Math.random() * gc.exercises.length)];
@@ -503,7 +508,7 @@
       💡 <em>Gợi ý bước 1:</em> ${ex.hints[0]}`;
     }
 
-    const isTin = subj === "tinhoc" || /tin học|thuật toán|bảng tính|cpu|ram|mật khẩu|lập trình/i.test(query);
+    const isTin = avail("tinhoc") && (subj === "tinhoc" || /tin học|thuật toán|bảng tính|cpu|ram|mật khẩu|lập trình/i.test(query));
     if (isTin) {
       const tc = window.Math8State.getTinContent();
       const ex = tc.exercises[Math.floor(Math.random() * tc.exercises.length)];
@@ -512,7 +517,7 @@
       💡 <em>Gợi ý bước 1:</em> ${ex.hints[0]}`;
     }
 
-    const isVan = subj === "van" || /văn|thơ|truyện|tác phẩm|tượng hình|câu ghép|dàn ý/i.test(query);
+    const isVan = avail("van") && (subj === "van" || /văn|thơ|truyện|tác phẩm|tượng hình|câu ghép|dàn ý/i.test(query));
 
     if (isVan) {
       const vc = window.Math8State.getVanContent();
@@ -664,6 +669,13 @@
     const input = document.getElementById("assistant-input");
     const messages = document.getElementById("assistant-messages");
 
+    /* Câu trả lời dùng **đậm** và xuống dòng "\n" kiểu Markdown → chuyển sang HTML để hiển thị đúng. */
+    function formatReply(text) {
+      return String(text == null ? "" : text)
+        .replace(/\*\*([^*\n]+)\*\*/g, "<strong>$1</strong>")
+        .replace(/\n/g, "<br>");
+    }
+
     function appendMsg(html, isUser) {
       const div = document.createElement("div");
       div.className = `msg-bubble ${isUser ? "msg-user" : "msg-bot"}`;
@@ -677,7 +689,7 @@
       if (!text.trim()) return;
       appendMsg(window.Math8Utils.escapeHtml(text), true);
       const reply = getReply(text);
-      setTimeout(() => appendMsg(reply, false), 140);
+      setTimeout(() => appendMsg(formatReply(reply), false), 140);
     };
 
     appendMsg("Xin chào! Mình là <strong>Trợ lý Học tập Lớp 8</strong>. Mình hỗ trợ cả <strong>Toán 8</strong> và <strong>Ngữ văn 8</strong> (giải thích khái niệm, gợi ý dàn ý, sửa lỗi câu, ra câu hỏi thêm)!", false);

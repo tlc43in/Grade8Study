@@ -184,7 +184,7 @@ window.SINH8_DATA.curriculum = [
           question: "Sự trao đổi khí ở phổi và ở tế bào diễn ra theo cơ chế nào?",
           options: ["Khuếch tán từ nơi có nồng độ cao sang nơi có nồng độ thấp", "Co bóp của thành mạch máu", "Thẩm thấu ngược chiều nồng độ", "Hoạt động lọc của thận"],
           answerIndex: 0,
-          explain: "$\text{O}_2$ và $\\text{CO}_2$ khuếch tán thụ động qua màng phế nang – mao mạch và màng tế bào từ nơi có áp suất riêng phần cao đến nơi thấp."
+          explain: "$\\text{O}_2$ và $\\text{CO}_2$ khuếch tán thụ động qua màng phế nang – mao mạch và màng tế bào từ nơi có áp suất riêng phần cao đến nơi thấp."
         }
       }
     ]

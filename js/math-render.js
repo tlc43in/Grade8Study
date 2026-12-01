@@ -8,7 +8,9 @@
             { left: "$$", right: "$$", display: true },
             { left: "$", right: "$", display: false }
           ],
-          throwOnError: false
+          throwOnError: false,
+          strict: "ignore",
+          ignoredClasses: ["no-math"]
         });
       } catch (e) {
         console.warn("KaTeX render warning:", e);
@@ -64,11 +66,12 @@
   }
 
   function escapeHtml(str) {
-    return String(str)
+    return String(str == null ? "" : str)
       .replace(/&/g, "&amp;")
       .replace(/</g, "&lt;")
       .replace(/>/g, "&gt;")
-      .replace(/"/g, "&quot;");
+      .replace(/"/g, "&quot;")
+      .replace(/'/g, "&#39;");
   }
 
   function speakEnglish(text) {

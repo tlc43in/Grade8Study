@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self' data: blob:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'" />
   <title>StudyAI Lớp 8 – Học Tốt &amp; Luyện Thi HSG</title>
   <meta name="theme-color" content="#1d4ed8" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -163,83 +164,16 @@
   <script src="data/advanced.js"></script>
   <script src="data/exams.js"></script>
 
-  <!-- Literature (Ngữ văn 8) Data -->
-  <script src="data/van-curriculum.js"></script>
-  <script src="data/van-exercises.js"></script>
-  <script src="data/van-exams.js"></script>
-
-  <!-- Informatics (Tin học 8) Data -->
-  <script src="data/tin-curriculum.js"></script>
-  <script src="data/tin-exercises.js"></script>
-  <script src="data/tin-exams.js"></script>
-
-  <!-- Civic Education (GDCD 8) Data -->
-  <script src="data/gdcd-curriculum.js"></script>
-  <script src="data/gdcd-exercises.js"></script>
-  <script src="data/gdcd-exams.js"></script>
-
-  <!-- Chemistry (Hóa học 8) Data -->
-  <script src="data/hoa-curriculum.js"></script>
-  <script src="data/hoa-exercises.js"></script>
-  <script src="data/hoa-exams.js"></script>
-
-  <!-- Physics (Vật lý 8) Data -->
-  <script src="data/ly-curriculum.js"></script>
-  <script src="data/ly-exercises.js"></script>
-  <script src="data/ly-exams.js"></script>
-
-  <!-- Biology (Sinh học 8) Data -->
-  <script src="data/sinh-curriculum.js"></script>
-  <script src="data/sinh-exercises.js"></script>
-  <script src="data/sinh-exams.js"></script>
-
-  <!-- Geography (Địa lý 8) Data -->
-  <script src="data/dia-curriculum.js"></script>
-  <script src="data/dia-exercises.js"></script>
-  <script src="data/dia-exams.js"></script>
-
-  <!-- History (Lịch sử 8) Data -->
-  <script src="data/su-curriculum.js"></script>
-  <script src="data/su-exercises.js"></script>
-  <script src="data/su-exams.js"></script>
-
-  <!-- English (Tiếng Anh 8) Data -->
-  <script src="data/eng-curriculum.js"></script>
-  <script src="data/eng-exercises.js"></script>
-  <script src="data/eng-advanced.js"></script>
-  <script src="data/eng-exams.js"></script>
-
-  <!-- Technology (Công nghệ 8) Data -->
-  <script src="data/cn-curriculum.js"></script>
-  <script src="data/cn-exercises.js"></script>
-  <script src="data/cn-exams.js"></script>
+  <!-- Các môn khác được tải theo nhu cầu bởi js/loader.js -->
 
   <!-- Core & Subject Modules -->
+  <script src="js/safety.js"></script>
+  <script src="js/loader.js"></script>
   <script src="js/state.js"></script>
   <script src="js/math-render.js"></script>
   <script src="js/pwa.js"></script>
   <script src="js/simulations.js"></script>
-  <script src="js/van-simulations.js"></script>
-  <script src="js/tin-simulations.js"></script>
-  <script src="js/gdcd-simulations.js"></script>
-  <script src="js/hoa-simulations.js"></script>
-  <script src="js/ly-simulations.js"></script>
-  <script src="js/sinh-simulations.js"></script>
-  <script src="js/dia-simulations.js"></script>
-  <script src="js/su-simulations.js"></script>
-  <script src="js/eng-simulations.js"></script>
-  <script src="js/cn-simulations.js"></script>
   <script src="js/assistant.js"></script>
-  <script src="js/van-app.js"></script>
-  <script src="js/tin-app.js"></script>
-  <script src="js/gdcd-app.js"></script>
-  <script src="js/hoa-app.js"></script>
-  <script src="js/ly-app.js"></script>
-  <script src="js/sinh-app.js"></script>
-  <script src="js/dia-app.js"></script>
-  <script src="js/su-app.js"></script>
-  <script src="js/eng-app.js"></script>
-  <script src="js/cn-app.js"></script>
   <script src="js/app.js"></script>
 </body>
 </html>

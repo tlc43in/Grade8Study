@@ -591,7 +591,7 @@
       if (!incCalc) pool = pool.filter((e) => e.level !== "Tính toán hóa học" && e.type !== "Tính toán hóa học" && e.type !== "Bài toán nồng độ");
 
       if (pool.length === 0) pool = hc.exercises.slice();
-      pool.sort(() => Math.random() - 0.5);
+      window.StudySafety.shuffle(pool);
       const picked = pool.slice(0, Math.min(count, pool.length)).map((e, i) => ({
         id: "hcust-" + i,
         type: Array.isArray(e.options) ? "mcq" : "fill",
@@ -658,9 +658,9 @@
               `).join("")}
             </div>
           ` : q.type === "fill" ? `
-            <input class="input hexam-fill" data-qid="${q.id}" value="${answers[q.id] || ""}" placeholder="Nhập đáp số..." ${submitted ? "disabled" : ""} />
+            <input class="input hexam-fill" data-qid="${q.id}" value="${window.Math8Utils.escapeHtml(answers[q.id] || "")}" placeholder="Nhập đáp số..." ${submitted ? "disabled" : ""} />
           ` : `
-            <textarea class="hexam-essay" data-qid="${q.id}" placeholder="Trình bày lời giải tính toán / phương trình hóa học..." ${submitted ? "disabled" : ""}>${answers[q.id] || ""}</textarea>
+            <textarea class="hexam-essay" data-qid="${q.id}" placeholder="Trình bày lời giải tính toán / phương trình hóa học..." ${submitted ? "disabled" : ""}>${window.Math8Utils.escapeHtml(answers[q.id] || "")}</textarea>
             ${q.rubric ? `<div class="callout mt-1"><strong>📋 Gợi ý chấm tự luận:</strong><ul style="margin:0.3rem 0 0;padding-left:1.2rem">${q.rubric.map((r) => `<li>${r}</li>`).join("")}</ul></div>` : ""}
           `}
           ${submitted ? `<div class="callout callout-success mt-1"><strong>Đáp án &amp; Lời giải:</strong> ${q.solution}</div>` : ""}
@@ -821,7 +821,7 @@
           </div>
           <button id="hcfg-reset" class="btn btn-sm">↩️ Khôi phục mặc định</button>
         </div>
-        <textarea id="hcfg-json" class="mono" style="min-height:240px;font-size:0.82rem">${JSON.stringify(hc.curriculum, null, 2)}</textarea>
+        <textarea id="hcfg-json" class="mono" style="min-height:240px;font-size:0.82rem">${window.Math8Utils.escapeHtml(JSON.stringify(hc.curriculum, null, 2))}</textarea>
         <button id="hcfg-save" class="btn btn-hoa mt-1">💾 Lưu cấu hình Hóa học</button>
       </div>
     `;

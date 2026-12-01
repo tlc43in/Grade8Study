@@ -76,7 +76,7 @@ window.HOA8_DATA.exams = {
         },
         {
           id: "h45-4", type: "fill", topicKey: "phan-ung", points: 2,
-          question: "Đốt $6.4\\text{ g}$ Đồng (Cu) thu được $8.0\\text{ g}$ Đồng(II) oxit ($\text{CuO}$). Khối lượng khí $\\text{O}_2$ đã phản ứng là ____ g.",
+          question: "Đốt $6.4\\text{ g}$ Đồng (Cu) thu được $8.0\\text{ g}$ Đồng(II) oxit ($\\text{CuO}$). Khối lượng khí $\\text{O}_2$ đã phản ứng là ____ g.",
           accepts: ["1.6", "1,6", "1.6g"],
           solution: "Theo ĐLBTKL: $8.0 - 6.4 = 1.6\\text{ g}$."
         },

@@ -590,7 +590,7 @@
       if (!incCalc) pool = pool.filter((e) => e.level !== "Tính toán vật lý" && e.type !== "Tính toán vật lý");
 
       if (pool.length === 0) pool = lc.exercises.slice();
-      pool.sort(() => Math.random() - 0.5);
+      window.StudySafety.shuffle(pool);
       const picked = pool.slice(0, Math.min(count, pool.length)).map((e, i) => ({
         id: "lcust-" + i,
         type: Array.isArray(e.options) ? "mcq" : "fill",
@@ -657,9 +657,9 @@
               `).join("")}
             </div>
           ` : q.type === "fill" ? `
-            <input class="input lexam-fill" data-qid="${q.id}" value="${answers[q.id] || ""}" placeholder="Nhập đáp số..." ${submitted ? "disabled" : ""} />
+            <input class="input lexam-fill" data-qid="${q.id}" value="${window.Math8Utils.escapeHtml(answers[q.id] || "")}" placeholder="Nhập đáp số..." ${submitted ? "disabled" : ""} />
           ` : `
-            <textarea class="lexam-essay" data-qid="${q.id}" placeholder="Trình bày tóm tắt, công thức và lời giải..." ${submitted ? "disabled" : ""}>${answers[q.id] || ""}</textarea>
+            <textarea class="lexam-essay" data-qid="${q.id}" placeholder="Trình bày tóm tắt, công thức và lời giải..." ${submitted ? "disabled" : ""}>${window.Math8Utils.escapeHtml(answers[q.id] || "")}</textarea>
             ${q.rubric ? `<div class="callout mt-1"><strong>📋 Gợi ý chấm tự luận:</strong><ul style="margin:0.3rem 0 0;padding-left:1.2rem">${q.rubric.map((r) => `<li>${r}</li>`).join("")}</ul></div>` : ""}
           `}
           ${submitted ? `<div class="callout callout-success mt-1"><strong>Đáp án &amp; Lời giải:</strong> ${q.solution}</div>` : ""}
@@ -820,7 +820,7 @@
           </div>
           <button id="lcfg-reset" class="btn btn-sm">↩️ Khôi phục mặc định</button>
         </div>
-        <textarea id="lcfg-json" class="mono" style="min-height:240px;font-size:0.82rem">${JSON.stringify(lc.curriculum, null, 2)}</textarea>
+        <textarea id="lcfg-json" class="mono" style="min-height:240px;font-size:0.82rem">${window.Math8Utils.escapeHtml(JSON.stringify(lc.curriculum, null, 2))}</textarea>
         <button id="lcfg-save" class="btn btn-ly mt-1">💾 Lưu cấu hình Vật lý</button>
       </div>
     `;

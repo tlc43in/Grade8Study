@@ -75,12 +75,159 @@
     };
   }
 
+
+  /* ---------- Kiểm tra & làm sạch dữ liệu (chống hỏng trạng thái và XSS qua file nhập / cấu hình) ---------- */
+  const CUSTOM_FIELDS = {
+    customContent: "MATH8_DATA", vanCustomContent: "VAN8_DATA", tinCustomContent: "TIN8_DATA", gdcdCustomContent: "GDCD8_DATA",
+    hoaCustomContent: "HOA8_DATA", lyCustomContent: "LY8_DATA", sinhCustomContent: "SINH8_DATA", diaCustomContent: "DIA8_DATA",
+    suCustomContent: "SU8_DATA", engCustomContent: "ENG8_DATA", cnCustomContent: "CN8_DATA"
+  };
+  const CONTENT_KEYS = ["curriculum", "exercises", "advanced", "exams"];
+  /* Môn chưa được tải (tải theo nhu cầu) → trả về nội dung rỗng thay vì làm lỗi. */
+  const EMPTY_CONTENT = Object.freeze({ curriculum: [], exercises: [], advanced: [], exams: [] });
+  const ccKey = (field) => STORAGE_KEY + "::" + field;
+  const safety = () => window.StudySafety;
+  const isObj = (v) => v !== null && typeof v === "object" && !Array.isArray(v);
+
+  /* Kiểm tra cấu trúc nội dung tùy chỉnh; ném Error với thông báo tiếng Việt nếu sai. Trả về bản đã làm sạch. */
+  function validateCustomContent(c) {
+    if (c == null) return null;
+    if (!isObj(c)) throw new Error("Nội dung phải là một đối tượng JSON {…}.");
+    const out = {};
+    CONTENT_KEYS.forEach((k) => {
+      const v = c[k];
+      if (v == null) return;
+      if (k === "curriculum") {
+        if (!Array.isArray(v)) throw new Error('"curriculum" phải là mảng các chương.');
+        v.forEach((ch, i) => {
+          if (!isObj(ch)) throw new Error(`Chương thứ ${i + 1} không phải đối tượng.`);
+          if (!Array.isArray(ch.lessons)) throw new Error(`Chương thứ ${i + 1} thiếu mảng "lessons".`);
+          ch.lessons.forEach((l, j) => {
+            if (!isObj(l) || typeof l.id !== "string" || !l.id) throw new Error(`Chương ${i + 1}, bài ${j + 1}: thiếu "id".`);
+          });
+        });
+      } else if (k === "exercises") {
+        if (!Array.isArray(v)) throw new Error('"exercises" phải là mảng câu hỏi.');
+        v.forEach((e, i) => {
+          if (!isObj(e) || typeof e.id !== "string" || !e.id) throw new Error(`Bài tập thứ ${i + 1} thiếu "id".`);
+          if (Array.isArray(e.options) && typeof e.answer === "number" && (e.answer < 0 || e.answer >= e.options.length)) {
+            throw new Error(`Bài tập ${e.id}: "answer" nằm ngoài số phương án.`);
+          }
+        });
+      } else if (!Array.isArray(v) && !isObj(v)) {
+        throw new Error(`"${k}" phải là mảng hoặc đối tượng.`);
+      }
+      out[k] = v;
+    });
+    if (!Object.keys(out).length) throw new Error("Không có phần nội dung hợp lệ (curriculum, exercises, advanced, exams).");
+    const clean = safety() ? safety().sanitizeDeep(out) : out;
+    if (safety()) safety().shuffleChoices(clean);
+    return clean;
+  }
+
+
+  /* Nội dung tùy chỉnh thiếu trường (vd. bài học không có "coreKnowledge") sẽ làm giao diện lỗi.
+     Bổ sung giá trị rỗng theo khuôn của dữ liệu gốc; sai kiểu thì báo lỗi. */
+  const shaped = new WeakSet();
+  const kindOf = (v) => Array.isArray(v) ? "array" : typeof v === "string" ? "string" : isObj(v) ? "object" : typeof v === "number" ? "number" : null;
+  function commonShape(list, depth) {
+    depth = depth || 0;
+    const tpl = {};
+    if (!list.length || depth > 3) return tpl;
+    Object.keys(list[0]).forEach((k) => {
+      const t = kindOf(list[0][k]);
+      if (!t || !list.every((x) => x && kindOf(x[k]) === t)) return;
+      tpl[k] = t === "object" ? { kind: t, shape: commonShape(list.map((x) => x[k]), depth + 1) } : { kind: t };
+    });
+    return tpl;
+  }
+  function emptyOf(spec) {
+    if (spec.kind === "array") return [];
+    if (spec.kind === "string") return "";
+    if (spec.kind === "number") return 0;
+    const o = {};
+    Object.keys(spec.shape || {}).forEach((k) => { o[k] = emptyOf(spec.shape[k]); });
+    return o;
+  }
+  function fillShape(items, tpl, label) {
+    items.forEach((it, i) => fillOne(it, tpl, label + " thứ " + (i + 1)));
+  }
+  function fillOne(it, tpl, where) {
+    Object.keys(tpl).forEach((k) => {
+      const spec = tpl[k];
+      if (it[k] === undefined || it[k] === null) it[k] = emptyOf(spec);
+      else if (spec.kind === "string" && typeof it[k] === "number") it[k] = String(it[k]);
+      else if (kindOf(it[k]) !== spec.kind) throw new Error(`${where}: trường "${k}" sai kiểu dữ liệu.`);
+      else if (spec.kind === "object") fillOne(it[k], spec.shape || {}, where + "." + k);
+    });
+  }
+  function shapeLike(custom, base) {
+    if (!custom || !base || shaped.has(custom)) return custom;
+    if (Array.isArray(custom.curriculum) && Array.isArray(base.curriculum) && base.curriculum.length) {
+      const chTpl = commonShape(base.curriculum); delete chTpl.lessons;
+      fillShape(custom.curriculum, chTpl, "Chương");
+      const baseLessons = [].concat(...base.curriculum.map((c) => c.lessons || []));
+      fillShape([].concat(...custom.curriculum.map((c) => c.lessons)), commonShape(baseLessons), "Bài học");
+    }
+    if (Array.isArray(custom.exercises) && Array.isArray(base.exercises) && base.exercises.length) {
+      fillShape(custom.exercises, commonShape(base.exercises), "Bài tập");
+    }
+    shaped.add(custom);
+    return custom;
+  }
+  /* Gọi trong các hàm get…Content(): chuẩn hóa nội dung tùy chỉnh; nếu không dùng được thì bỏ và báo. */
+  function shapeCustom(field, base) {
+    if (!state[field] || base === EMPTY_CONTENT) return;
+    try { shapeLike(state[field], base); } catch (e) {
+      console.warn("Bỏ nội dung tùy chỉnh không dùng được:", field, e.message);
+      state[field] = null; saveState();
+      if (window.Math8Utils && window.Math8Utils.showToast) window.Math8Utils.showToast("Nội dung tùy chỉnh không hợp lệ (" + e.message + ") – đã dùng lại nội dung mặc định.");
+    }
+  }
+
+  /* Gộp có kiểm tra kiểu dữ liệu vào trạng thái mặc định (dùng khi tải và khi nhập file). */
+  function normalizeState(parsed, warnings) {
+    const next = defaultState();
+    if (!isObj(parsed)) return next;
+    const clean = safety() ? safety().sanitizeDeep(parsed) : parsed;
+    Object.keys(next).forEach((k) => {
+      if (!(k in clean)) return;
+      const d = next[k], v = clean[k];
+      if (k in CUSTOM_FIELDS) {
+        try { next[k] = validateCustomContent(v); } catch (e) { next[k] = null; if (warnings) warnings.push(k + ": " + e.message); }
+        return;
+      }
+      if (Array.isArray(d)) { if (Array.isArray(v)) next[k] = v; return; }
+      if (isObj(d)) { if (isObj(v)) next[k] = Object.assign(d, v); return; }
+      if (typeof v === typeof d) next[k] = v;
+    });
+    if (!(typeof next.streak.count === "number" && next.streak.count >= 0)) next.streak.count = 1;
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(String(next.streak.lastDate))) next.streak.lastDate = todayStr();
+    if (next.settings.theme !== "dark" && next.settings.theme !== "light") next.settings.theme = "light";
+    if (typeof next.settings.fontSize !== "string") next.settings.fontSize = "md";
+    Object.keys(next).forEach((k) => {
+      if (/ExerciseHistory$|^exerciseHistory$/.test(k)) {
+        Object.keys(next[k]).forEach((id) => { if (!isObj(next[k][id])) delete next[k][id]; });
+      }
+    });
+    return next;
+  }
+
   function loadState() {
     try {
       const raw = localStorage.getItem(STORAGE_KEY);
       if (!raw) return defaultState();
       const parsed = JSON.parse(raw);
-      return Object.assign(defaultState(), parsed);
+      if (isObj(parsed)) {
+        Object.keys(CUSTOM_FIELDS).forEach((f) => {
+          const cc = localStorage.getItem(ccKey(f));
+          if (cc) { try { parsed[f] = JSON.parse(cc); } catch (e) { parsed[f] = null; } }
+        });
+      }
+      const warnings = [];
+      const st = normalizeState(parsed, warnings);
+      if (warnings.length) console.warn("Bỏ qua nội dung tùy chỉnh không hợp lệ:", warnings);
+      return st;
     } catch (e) {
       console.warn("Không thể đọc localStorage, dùng trạng thái mặc định.", e);
       return defaultState();
@@ -89,16 +236,56 @@
 
   let state = loadState();
 
+  /* Lưu: phần tiến độ một khóa, mỗi nội dung tùy chỉnh một khóa riêng (chỉ ghi khi thay đổi).
+     Trả về false và báo cho người dùng nếu bộ nhớ đầy / bị chặn. */
+  const ccCache = {};
+  let lastSaveWarn = 0;
   function saveState() {
     try {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      const main = {};
+      Object.keys(state).forEach((k) => { if (!(k in CUSTOM_FIELDS)) main[k] = state[k]; });
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(main));
+      Object.keys(CUSTOM_FIELDS).forEach((f) => {
+        const str = state[f] ? JSON.stringify(state[f]) : "";
+        if (ccCache[f] === str) return;
+        if (str) localStorage.setItem(ccKey(f), str); else localStorage.removeItem(ccKey(f));
+        ccCache[f] = str;
+      });
+      return true;
     } catch (e) {
       console.warn("Không thể lưu localStorage:", e);
+      if (Date.now() - lastSaveWarn > 15000) {
+        lastSaveWarn = Date.now();
+        const msg = "Không lưu được tiến độ: bộ nhớ trình duyệt đầy hoặc bị chặn. Hãy vào Cài đặt → Xuất dữ liệu để sao lưu và khôi phục nội dung mặc định cho các môn không cần tùy chỉnh.";
+        if (window.Math8Utils && window.Math8Utils.showToast) window.Math8Utils.showToast(msg);
+      }
+      return false;
     }
+  }
+
+  /* Lưu nội dung tùy chỉnh: kiểm tra cấu trúc, làm sạch, và chỉ giữ phần khác với nội dung gốc. */
+  function setCustom(field, custom) {
+    if (custom == null) { state[field] = null; return saveState(); }
+    if (!isObj(custom)) throw new Error("Nội dung phải là một đối tượng JSON {…}.");
+    const base = window[CUSTOM_FIELDS[field]];  // có thể chưa tải: khi đó lưu toàn bộ phần người dùng gửi
+    let changed = custom;
+    if (base) {
+      changed = {};
+      CONTENT_KEYS.forEach((k) => {
+        if (custom[k] != null && JSON.stringify(custom[k]) !== JSON.stringify(base[k])) changed[k] = custom[k];
+      });
+      if (!Object.keys(changed).length) { state[field] = null; return saveState(); }
+    }
+    const clean = validateCustomContent(changed);
+    if (base) shapeLike(clean, base);
+    state[field] = clean;
+    if (!saveState()) throw new Error("Không lưu được vào trình duyệt (bộ nhớ đầy hoặc bị chặn).");
+    return true;
   }
 
   function touchStreak() {
     const today = todayStr();
+    if (!state.streak || typeof state.streak !== "object") state.streak = { count: 1, lastDate: today };
     if (state.streak.lastDate === today) return;
     const prev = new Date(state.streak.lastDate);
     const curr = new Date(today);
@@ -113,7 +300,8 @@
   }
 
   function getContent() {
-    const base = window.MATH8_DATA;
+    const base = window.MATH8_DATA || EMPTY_CONTENT;
+    shapeCustom("customContent", base);
     if (!state.customContent) return base;
     return {
       curriculum: state.customContent.curriculum || base.curriculum,
@@ -209,15 +397,15 @@
       saveState();
     },
     setCustomContent(custom) {
-      state.customContent = custom;
-      saveState();
+      return setCustom("customContent", custom);
     },
     setActiveSubject(subj) {
       state.activeSubject = subj;
       saveState();
     },
     getVanContent() {
-      const base = window.VAN8_DATA;
+      const base = window.VAN8_DATA || EMPTY_CONTENT;
+      shapeCustom("vanCustomContent", base);
       if (!state.vanCustomContent) return base;
       return {
         curriculum: state.vanCustomContent.curriculum || base.curriculum,
@@ -270,11 +458,11 @@
       saveState();
     },
     setVanCustomContent(custom) {
-      state.vanCustomContent = custom;
-      saveState();
+      return setCustom("vanCustomContent", custom);
     },
     getTinContent() {
-      const base = window.TIN8_DATA;
+      const base = window.TIN8_DATA || EMPTY_CONTENT;
+      shapeCustom("tinCustomContent", base);
       if (!state.tinCustomContent) return base;
       return {
         curriculum: state.tinCustomContent.curriculum || base.curriculum,
@@ -327,11 +515,11 @@
       saveState();
     },
     setTinCustomContent(custom) {
-      state.tinCustomContent = custom;
-      saveState();
+      return setCustom("tinCustomContent", custom);
     },
     getGdcdContent() {
-      const base = window.GDCD8_DATA;
+      const base = window.GDCD8_DATA || EMPTY_CONTENT;
+      shapeCustom("gdcdCustomContent", base);
       if (!state.gdcdCustomContent) return base;
       return {
         curriculum: state.gdcdCustomContent.curriculum || base.curriculum,
@@ -384,11 +572,11 @@
       saveState();
     },
     setGdcdCustomContent(custom) {
-      state.gdcdCustomContent = custom;
-      saveState();
+      return setCustom("gdcdCustomContent", custom);
     },
     getHoaContent() {
-      const base = window.HOA8_DATA;
+      const base = window.HOA8_DATA || EMPTY_CONTENT;
+      shapeCustom("hoaCustomContent", base);
       if (!state.hoaCustomContent) return base;
       return {
         curriculum: state.hoaCustomContent.curriculum || base.curriculum,
@@ -441,11 +629,11 @@
       saveState();
     },
     setHoaCustomContent(custom) {
-      state.hoaCustomContent = custom;
-      saveState();
+      return setCustom("hoaCustomContent", custom);
     },
     getLyContent() {
-      const base = window.LY8_DATA;
+      const base = window.LY8_DATA || EMPTY_CONTENT;
+      shapeCustom("lyCustomContent", base);
       if (!state.lyCustomContent) return base;
       return {
         curriculum: state.lyCustomContent.curriculum || base.curriculum,
@@ -498,11 +686,11 @@
       saveState();
     },
     setLyCustomContent(custom) {
-      state.lyCustomContent = custom;
-      saveState();
+      return setCustom("lyCustomContent", custom);
     },
     getSinhContent() {
-      const base = window.SINH8_DATA;
+      const base = window.SINH8_DATA || EMPTY_CONTENT;
+      shapeCustom("sinhCustomContent", base);
       if (!state.sinhCustomContent) return base;
       return {
         curriculum: state.sinhCustomContent.curriculum || base.curriculum,
@@ -555,11 +743,11 @@
       saveState();
     },
     setSinhCustomContent(custom) {
-      state.sinhCustomContent = custom;
-      saveState();
+      return setCustom("sinhCustomContent", custom);
     },
     getDiaContent() {
-      const base = window.DIA8_DATA;
+      const base = window.DIA8_DATA || EMPTY_CONTENT;
+      shapeCustom("diaCustomContent", base);
       if (!state.diaCustomContent) return base;
       return {
         curriculum: state.diaCustomContent.curriculum || base.curriculum,
@@ -612,11 +800,11 @@
       saveState();
     },
     setDiaCustomContent(custom) {
-      state.diaCustomContent = custom;
-      saveState();
+      return setCustom("diaCustomContent", custom);
     },
     getSuContent() {
-      const base = window.SU8_DATA;
+      const base = window.SU8_DATA || EMPTY_CONTENT;
+      shapeCustom("suCustomContent", base);
       if (!state.suCustomContent) return base;
       return {
         curriculum: state.suCustomContent.curriculum || base.curriculum,
@@ -669,11 +857,11 @@
       saveState();
     },
     setSuCustomContent(custom) {
-      state.suCustomContent = custom;
-      saveState();
+      return setCustom("suCustomContent", custom);
     },
     getEngContent() {
-      const base = window.ENG8_DATA;
+      const base = window.ENG8_DATA || EMPTY_CONTENT;
+      shapeCustom("engCustomContent", base);
       if (!state.engCustomContent) return base;
       return {
         curriculum: state.engCustomContent.curriculum || base.curriculum,
@@ -747,11 +935,11 @@
       saveState();
     },
     setEngCustomContent(custom) {
-      state.engCustomContent = custom;
-      saveState();
+      return setCustom("engCustomContent", custom);
     },
     getCnContent() {
-      const base = window.CN8_DATA;
+      const base = window.CN8_DATA || EMPTY_CONTENT;
+      shapeCustom("cnCustomContent", base);
       if (!state.cnCustomContent) return base;
       return {
         curriculum: state.cnCustomContent.curriculum || base.curriculum,
@@ -804,16 +992,23 @@
       saveState();
     },
     setCnCustomContent(custom) {
-      state.cnCustomContent = custom;
-      saveState();
+      return setCustom("cnCustomContent", custom);
     },
     exportJSON() {
       return JSON.stringify(state, null, 2);
     },
     importJSON(jsonText) {
-      const parsed = JSON.parse(jsonText);
-      state = Object.assign(defaultState(), parsed);
-      saveState();
+      let parsed;
+      try { parsed = JSON.parse(jsonText); } catch (e) { throw new Error("File không phải JSON hợp lệ."); }
+      if (!isObj(parsed)) throw new Error("File không phải bản sao lưu StudyAI (cần một đối tượng {…}).");
+      const defaults = defaultState();
+      if (!Object.keys(defaults).some((k) => k in parsed)) throw new Error("File không chứa dữ liệu học tập StudyAI.");
+      const warnings = [];
+      const next = normalizeState(parsed, warnings);
+      const prev = state;
+      state = next;
+      if (!saveState()) { state = prev; throw new Error("Không lưu được vào trình duyệt (bộ nhớ đầy hoặc bị chặn)."); }
+      if (warnings.length) console.warn("Đã bỏ qua phần không hợp lệ khi nhập:", warnings);
       return state;
     },
     resetAll() {

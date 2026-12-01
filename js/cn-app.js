@@ -245,7 +245,7 @@
           <div class="card">
             <strong>Câu ${i + 1} (${q.points}đ)</strong>
             <p>${q.question}</p>
-            ${q.type === "mcq" ? `<div class="grid grid-2">${q.options.map((o, oi) => `<label style="display:flex;gap:0.4rem;"><input type="radio" name="cq-${q.id}" value="${oi}" ${answers[q.id] === oi ? "checked" : ""} /><span>${o}</span></label>`).join("")}</div>` : q.type === "essay" ? `<textarea class="ce-es" data-qid="${q.id}" rows="3" style="width:100%;">${answers[q.id] || ""}</textarea>` : `<input class="ce-fl" data-qid="${q.id}" type="text" value="${answers[q.id] || ""}" style="width:100%;" />`}
+            ${q.type === "mcq" ? `<div class="grid grid-2">${q.options.map((o, oi) => `<label style="display:flex;gap:0.4rem;"><input type="radio" name="cq-${q.id}" value="${oi}" ${answers[q.id] === oi ? "checked" : ""} /><span>${o}</span></label>`).join("")}</div>` : q.type === "essay" ? `<textarea class="ce-es" data-qid="${q.id}" rows="3" style="width:100%;">${window.Math8Utils.escapeHtml(answers[q.id] || "")}</textarea>` : `<input class="ce-fl" data-qid="${q.id}" type="text" value="${window.Math8Utils.escapeHtml(answers[q.id] || "")}" style="width:100%;" />`}
           </div>
         `).join("")}
       </div>
@@ -299,7 +299,7 @@
     mainEl().innerHTML = `
       <div class="card">
         <h3 style="margin-top:0;">⚙️ Cấu hình nội dung Công nghệ 8 (JSON)</h3>
-        <textarea id="cn-je" rows="12" style="width:100%;font-family:monospace;">${JSON.stringify(cc, null, 2)}</textarea>
+        <textarea id="cn-je" rows="12" style="width:100%;font-family:monospace;">${window.Math8Utils.escapeHtml(JSON.stringify(cc, null, 2))}</textarea>
         <div style="display:flex;gap:0.4rem;margin-top:0.6rem;">
           <button class="btn btn-cn btn-sm" id="cn-sj">💾 Lưu JSON</button>
           <button class="btn btn-outline btn-sm" id="cn-rj">↺ Mặc định</button>

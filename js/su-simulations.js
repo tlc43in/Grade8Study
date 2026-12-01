@@ -96,7 +96,7 @@
       mount(stage) {
         let selectedId = null;
         let placed = {};
-        const shuffled = items.slice().sort(() => Math.random() - 0.5);
+        const shuffled = window.StudySafety.shuffle(items.slice());
 
         const draw = () => {
           stage.innerHTML = `

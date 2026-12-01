@@ -240,7 +240,7 @@ window.MATH8_DATA.exercises = [
     hints: [
       "Xác định dữ kiện: $x \\in \\mathbb{Z}$ và $P = \\frac{5}{x - 2} \\in \\mathbb{Z}$.",
       "Chọn phương pháp: $P$ nguyên khi $x - 2$ là ước của $5$.",
-      "Lập luận: $Ư(5) = \\{\\pm 1; \\pm 5\\}$ gồm $4$ giá trị.",
+      "Lập luận: các ước của 5 là $\\{\\pm 1; \\pm 5\\}$, gồm $4$ giá trị.",
       "Kiểm tra: $x \\in \\{3; 1; 7; -3\\}$ đều thỏa $x \\neq 2$.",
       "Kết luận: Có $4$ giá trị nguyên."
     ],

@@ -276,6 +276,20 @@
       return;
     }
 
+    /* Môn tải theo nhu cầu: nạp mã & dữ liệu lần đầu mở, rồi vẽ lại đúng trang. */
+    const lazySubj = window.StudyLoader && window.StudyLoader.subjectForRoute(route);
+    if (lazySubj && !window.StudyLoader.isLoaded(lazySubj)) {
+      mainEl.innerHTML = `<div class="card" style="text-align:center;padding:2rem 1rem" role="status">⏳ Đang tải nội dung môn học…</div>`;
+      window.StudyLoader.load(lazySubj)
+        .then(() => { if (currentRoute === route) navigate(route, opts); })
+        .catch((err) => {
+          if (currentRoute !== route) return;
+          mainEl.innerHTML = `<div class="card" style="text-align:center;padding:2rem 1rem"><p>Không tải được nội dung môn học (${window.Math8Utils.escapeHtml(err.message)}).</p><button id="lazy-retry" class="btn btn-primary">Thử lại</button></div>`;
+          mainEl.querySelector("#lazy-retry").onclick = () => navigate(route, opts);
+        });
+      return;
+    }
+
     if (route.startsWith("van-")) {
       window.Van8App.render(route, opts);
       updateHeader();
@@ -970,7 +984,7 @@
       if (!includeProof) pool = pool.filter((e) => e.type !== "Chứng minh hình học" && e.type !== "Bài toán thực tế");
 
       if (pool.length === 0) pool = content.exercises.slice();
-      pool.sort(() => Math.random() - 0.5);
+      window.StudySafety.shuffle(pool);
       const picked = pool.slice(0, Math.min(count, pool.length)).map((e, i) => ({
         id: "cust-" + i,
         type: Array.isArray(e.options) ? "mcq" : "fill",
@@ -1059,9 +1073,9 @@
               `).join("")}
             </div>
           ` : q.type === "fill" ? `
-            <input class="input exam-fill" data-qid="${q.id}" value="${answers[q.id] || ""}" placeholder="Nhập đáp số..." ${submitted ? "disabled" : ""} />
+            <input class="input exam-fill" data-qid="${q.id}" value="${window.Math8Utils.escapeHtml(answers[q.id] || "")}" placeholder="Nhập đáp số..." ${submitted ? "disabled" : ""} />
           ` : `
-            <textarea class="exam-essay" data-qid="${q.id}" placeholder="Trình bày lời giải tự luận / chứng minh của bạn..." ${submitted ? "disabled" : ""}>${answers[q.id] || ""}</textarea>
+            <textarea class="exam-essay" data-qid="${q.id}" placeholder="Trình bày lời giải tự luận / chứng minh của bạn..." ${submitted ? "disabled" : ""}>${window.Math8Utils.escapeHtml(answers[q.id] || "")}</textarea>
             ${q.rubric ? `<div class="callout mt-1"><strong>📋 Gợi ý tự chấm tự luận:</strong><ul style="margin:0.3rem 0 0;padding-left:1.2rem">${q.rubric.map((r) => `<li>${r}</li>`).join("")}</ul></div>` : ""}
           `}
           ${submitted ? `<div class="callout callout-success mt-1"><strong>Đáp án &amp; Lời giải:</strong> ${q.solution}</div>` : ""}
@@ -1468,7 +1482,7 @@
             <span class="badge badge-hsg">${q.topic}</span>
           </div>
           <p>${q.question}</p>
-          <textarea class="hsg-ans" data-qid="${q.id}" placeholder="Nháp hoặc trình bày lời giải của bạn..." ${submitted ? "disabled" : ""}>${answers[q.id] || ""}</textarea>
+          <textarea class="hsg-ans" data-qid="${q.id}" placeholder="Nháp hoặc trình bày lời giải của bạn..." ${submitted ? "disabled" : ""}>${window.Math8Utils.escapeHtml(answers[q.id] || "")}</textarea>
           ${submitted ? `
             <div class="callout callout-hsg mt-1">
               <strong>📖 Lời giải chi tiết:</strong><br/>${q.solution}<br/><br/>
@@ -1476,7 +1490,7 @@
             </div>
             <div class="form-row mt-1">
               <label style="font-weight:700">Tự chấm điểm bài này (tối đa ${q.points}đ):</label>
-              <input type="number" min="0" max="${q.points}" step="0.5" class="input hsg-self-score" data-qid="${q.id}" value="${selfScores[q.id] ?? q.points}" style="width:110px" />
+              <input type="number" min="0" max="${q.points}" step="0.5" class="input hsg-self-score" data-qid="${q.id}" value="${selfScores[q.id] ?? 0}" style="width:110px" />
             </div>
           ` : ""}
         </div>
@@ -1501,10 +1515,8 @@
       subBtn.onclick = () => {
         clearInterval(activeHsgTimer);
         activeHsgSession.submitted = true;
-        exam.questions.forEach((q) => {
-          const len = String(activeHsgSession.answers[q.id] || "").trim().length;
-          activeHsgSession.selfScores[q.id] = len >= 20 ? q.points : 0;
-        });
+        /* Không tự cho điểm: học sinh đối chiếu lời giải mẫu rồi tự chấm từng bài (mặc định 0). */
+        exam.questions.forEach((q) => { activeHsgSession.selfScores[q.id] = 0; });
         renderActiveHsgExam();
         window.Math8Utils.renderMath(mainEl);
       };
@@ -1643,7 +1655,7 @@
           <button id="cfg-reset-default" class="btn btn-sm">↩️ Khôi phục nội dung mặc định</button>
         </div>
         <label style="font-weight:600">Chỉnh sửa dữ liệu Chương &amp; Bài học (curriculum JSON):</label>
-        <textarea id="cfg-curriculum-json" class="mono" style="min-height:240px;font-size:0.82rem;margin-top:0.4rem">${JSON.stringify(content.curriculum, null, 2)}</textarea>
+        <textarea id="cfg-curriculum-json" class="mono" style="min-height:240px;font-size:0.82rem;margin-top:0.4rem">${window.Math8Utils.escapeHtml(JSON.stringify(content.curriculum, null, 2))}</textarea>
         <div class="form-row mt-1">
           <button id="cfg-save-btn" class="btn btn-primary">💾 Lưu cấu hình nội dung</button>
         </div>

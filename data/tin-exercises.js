@@ -480,14 +480,14 @@ window.TIN8_DATA.exercises = [
     id: "tex-29", topicKey: "ung-dung", chapter: "Chương 3: Ứng dụng Tin học",
     level: "Vận dụng", type: "Trắc nghiệm",
     question: "Trong bảng tính, địa chỉ ô nào là <strong>địa chỉ tuyệt đối</strong> (không thay đổi khi sao chép công thức)?",
-    options: ["$A$1", "A1", "A$1", "$A1"],
+    options: ["<code>$A$1</code>", "<code>A1</code>", "<code>A$1</code>", "<code>$A1</code>"],
     answer: 0,
     hints: [
       "Xác định yêu cầu: Nhận diện địa chỉ tuyệt đối cả cột và dòng.",
       "Chọn ký hiệu: Có dấu $ trước cả tên cột và số dòng.",
-      "Thực hiện: $A$1.",
-      "Kiểm tra: A$1 và $A1 là địa chỉ hỗn hợp.",
-      "Kết luận: $A$1."
+      "Thực hiện: <code>$A$1</code>.",
+      "Kiểm tra: <code>A$1</code> và <code>$A1</code> là địa chỉ hỗn hợp.",
+      "Kết luận: <code>$A$1</code>."
     ],
     solution: "<code>$A$1</code> cố định cả cột A và hàng 1 khi sao chép công thức."
   },
@@ -565,16 +565,16 @@ window.TIN8_DATA.exercises = [
     id: "tex-34", topicKey: "ung-dung", chapter: "Chương 3: Ứng dụng Tin học",
     level: "Vận dụng", type: "Bài tập bảng tính",
     question: "Tại ô D1 có công thức <code>=A1+$B$1</code>. Khi sao chép công thức này xuống ô D2, công thức tại D2 sẽ là:",
-    options: ["=A2+$B$1", "=A2+$B$2", "=A1+$B$1", "=A2+B2"],
+    options: ["<code>=A2+$B$1</code>", "<code>=A2+$B$2</code>", "<code>=A1+$B$1</code>", "<code>=A2+B2</code>"],
     answer: 0,
     hints: [
       "Xác định yêu cầu: Quy tắc sao chép địa chỉ tương đối và tuyệt đối.",
-      "Chọn quy tắc: A1 (tương đối) đổi thành A2; $B$1 (tuyệt đối) giữ nguyên.",
-      "Thực hiện: =A2+$B$1.",
+      "Chọn quy tắc: A1 (tương đối) đổi thành A2; <code>$B$1</code> (tuyệt đối) giữ nguyên.",
+      "Thực hiện: <code>=A2+$B$1</code>.",
       "Kiểm tra: Chính xác.",
-      "Kết luận: =A2+$B$1."
+      "Kết luận: <code>=A2+$B$1</code>."
     ],
-    solution: "A1 là địa chỉ tương đối nên tăng thành A2, còn $B$1 là địa chỉ tuyệt đối nên giữ nguyên."
+    solution: "A1 là địa chỉ tương đối nên tăng thành A2, còn <code>$B$1</code> là địa chỉ tuyệt đối nên giữ nguyên."
   },
   {
     id: "tex-35", topicKey: "ung-dung", chapter: "Chương 3: Ứng dụng Tin học",

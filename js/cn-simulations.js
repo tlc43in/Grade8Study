@@ -113,7 +113,7 @@
       "4. Chế tạo nguyên mẫu",
       "5. Thử nghiệm, đánh giá & hoàn thiện"
     ];
-    let pool = steps.map((t, i) => ({ t, i })).sort(() => Math.random() - 0.5);
+    let pool = window.StudySafety.shuffle(steps.map((t, i) => ({ t, i })));
     let picked = [];
     const draw = () => {
       root.innerHTML = `
@@ -132,7 +132,7 @@
       `;
       root.querySelectorAll(".cd-add").forEach((b) => b.addEventListener("click", () => { picked.push(pool.splice(Number(b.dataset.idx), 1)[0]); draw(); }));
       root.querySelectorAll(".cd-rem").forEach((b) => b.addEventListener("click", () => { pool.push(picked.splice(Number(b.dataset.idx), 1)[0]); draw(); }));
-      root.querySelector("#cd-rst").addEventListener("click", () => { picked = []; pool = steps.map((t, i) => ({ t, i })).sort(() => Math.random() - 0.5); draw(); });
+      root.querySelector("#cd-rst").addEventListener("click", () => { picked = []; pool = window.StudySafety.shuffle(steps.map((t, i) => ({ t, i }))); draw(); });
       root.querySelector("#cd-chk").addEventListener("click", () => {
         const ok = picked.length === 5 && picked.every((x, idx) => x.i === idx);
         root.querySelector("#cd-fb").innerHTML = `<div class="callout ${ok ? "ok" : "warn"}">${ok ? "Chuẩn xác 5/5 bước!" : "Thứ tự chưa đúng, hãy thử lại."}</div>`;

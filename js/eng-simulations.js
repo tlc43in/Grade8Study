@@ -447,7 +447,7 @@
       mount(stage) {
         let pIdx = 0;
         let picked = [];
-        let pool = puzzles[pIdx].slice().sort(() => Math.random() - 0.5);
+        let pool = window.StudySafety.shuffle(puzzles[pIdx].slice());
         const draw = () => {
           stage.innerHTML = `
             <div class="card" style="background:var(--surface-2);">
@@ -479,12 +479,12 @@
           stage.querySelector("#sc-switch").addEventListener("click", () => {
             pIdx = (pIdx + 1) % puzzles.length;
             picked = [];
-            pool = puzzles[pIdx].slice().sort(() => Math.random() - 0.5);
+            pool = window.StudySafety.shuffle(puzzles[pIdx].slice());
             draw();
           });
         };
         draw();
-        return () => { picked = []; pool = puzzles[pIdx].slice().sort(() => Math.random() - 0.5); draw(); };
+        return () => { picked = []; pool = window.StudySafety.shuffle(puzzles[pIdx].slice()); draw(); };
       }
     });
   }

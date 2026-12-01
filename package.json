@@ -1,0 +1,18 @@
+{
+  "name": "grade8study",
+  "version": "1.1.0",
+  "private": true,
+  "description": "StudyAI Lớp 8 – ứng dụng tự học 11 môn lớp 8, chạy offline (web, PWA, extension).",
+  "scripts": {
+    "build": "node tools/build.js",
+    "test:data": "node tools/test-data.js",
+    "test:app": "node tools/test-app.js",
+    "test": "node tools/test-data.js && node tools/test-app.js"
+  },
+  "devDependencies": {
+    "jsdom": "24.1.3"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
