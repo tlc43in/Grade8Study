@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light" data-font="md">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StudyAI Lớp 8 – Học Tốt &amp; Luyện Thi HSG</title>
+  <meta name="theme-color" content="#1d4ed8" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" type="image/png" href="icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="icons/icon-192.png" />
+  <link rel="stylesheet" href="vendor/katex/katex.min.css" />
+  <script defer src="vendor/katex/katex.min.js"></script>
+  <script defer src="vendor/katex/auto-render.min.js"></script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- Top Header -->
+    <header class="top-header">
+      <div class="brand-wrap">
+        <button id="subject-sidebar-toggle" class="icon-btn mobile-only" aria-label="Mở danh sách môn học">📚</button>
+        <div id="brand-logo" class="brand-logo" aria-hidden="true">📐</div>
+        <div class="brand-text">
+          <h1 id="app-title">Toán Lớp 8</h1>
+          <span id="app-subtitle">Học Tốt, Thực Hành &amp; Luyện Thi HSG</span>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <div class="streak-pill" title="Chuỗi ngày học liên tục">
+          <span>🔥</span>
+          <strong id="header-streak">1</strong>
+          <span>ngày</span>
+        </div>
+        <button id="pwa-install-btn" class="chip-btn" style="display:none;" title="Cài đặt ứng dụng về máy">📲 Cài App</button>
+        <button id="font-size-btn" class="chip-btn" title="Thay đổi cỡ chữ">Aa</button>
+        <button id="theme-toggle-btn" class="chip-btn" title="Chuyển chế độ Sáng / Tối">🌙</button>
+        <button id="assistant-toggle-btn" class="btn btn-primary btn-sm">
+          <span>🤖</span> Trợ lý Học tập
+        </button>
+        <button id="mobile-menu-btn" class="icon-btn mobile-only" aria-label="Mở menu điều hướng">☰</button>
+      </div>
+    </header>
+
+    <!-- Workspace Body: Left Subject Menu + Right Subject Workspace -->
+    <div class="workspace-frame">
+      <aside id="subject-sidebar" class="subject-sidebar" aria-label="Danh sách môn học">
+        <div class="subject-sidebar-title">MÔN HỌC LỚP 8</div>
+        <button class="subject-btn active" data-subject="toan">
+          <span class="subj-icon">📐</span>
+          <span class="subj-info">
+            <strong>Toán học 8</strong>
+            <small>Cơ bản &amp; HSG</small>
+          </span>
+        </button>
+        <button class="subject-btn" data-subject="van">
+          <span class="subj-icon">📖</span>
+          <span class="subj-info">
+            <strong>Ngữ văn 8</strong>
+            <small>Đọc hiểu &amp; Tập làm văn</small>
+          </span>
+        </button>
+        <button class="subject-btn" data-subject="tinhoc">
+          <span class="subj-icon">💻</span>
+          <span class="subj-info">
+            <strong>Tin học 8</strong>
+            <small>Thuật toán &amp; Kỹ năng số</small>
+          </span>
+        </button>
+        <button class="subject-btn" data-subject="gdcd">
+          <span class="subj-icon">⚖️</span>
+          <span class="subj-info">
+            <strong>GDCD 8</strong>
+            <small>Đạo đức, Pháp luật &amp; KNS</small>
+          </span>
+        </button>
+        <button class="subject-btn" data-subject="hoahoc">
+          <span class="subj-icon">⚗️</span>
+          <span class="subj-info">
+            <strong>Hóa học 8</strong>
+            <small>Nguyên tử, Mol &amp; Thí nghiệm</small>
+          </span>
+        </button>
+        <button class="subject-btn" data-subject="vatly">
+          <span class="subj-icon">🧲</span>
+          <span class="subj-info">
+            <strong>Vật lý 8</strong>
+            <small>Cơ học, Áp suất &amp; Nhiệt học</small>
+          </span>
+        </button>
+        <button class="subject-btn" data-subject="sinhhoc">
+          <span class="subj-icon">🧬</span>
+          <span class="subj-info">
+            <strong>Sinh học 8</strong>
+            <small>Cơ thể người &amp; Sức khỏe</small>
+          </span>
+        </button>
+        <button class="subject-btn" data-subject="dialy">
+          <span class="subj-icon">🗺️</span>
+          <span class="subj-info">
+            <strong>Địa lý 8</strong>
+            <small>Tự nhiên, Dân cư &amp; Kinh tế</small>
+          </span>
+        </button>
+        <button class="subject-btn" data-subject="lichsu">
+          <span class="subj-icon">🏺</span>
+          <span class="subj-info">
+            <strong>Lịch sử 8</strong>
+            <small>Thế giới &amp; Việt Nam XVI–XX</small>
+          </span>
+        </button>
+        <button class="subject-btn" data-subject="ngoaingu">
+          <span class="subj-icon">🇬🇧</span>
+          <span class="subj-info">
+            <strong>Tiếng Anh 8</strong>
+            <small>Cơ bản &amp; Luyện thi HSG</small>
+          </span>
+        </button>
+      </aside>
+
+      <div class="subject-workspace">
+        <!-- Primary Navigation (dynamically populated per subject) -->
+        <nav id="main-nav" class="main-nav" aria-label="Điều hướng môn học"></nav>
+
+        <!-- Main Content Area -->
+        <main id="main-content" class="main-content" tabindex="-1"></main>
+      </div>
+    </div>
+
+    <!-- Study Assistant Drawer -->
+    <aside id="assistant-drawer" class="assistant-drawer" aria-hidden="true">
+      <div class="assistant-header">
+        <div>
+          <h3 id="assistant-title">🤖 Trợ lý Học tập Lớp 8</h3>
+          <small id="assistant-sub">Hỗ trợ Toán 8 &amp; Ngữ văn 8</small>
+        </div>
+        <button id="assistant-close-btn" class="icon-btn" aria-label="Đóng trợ lý">✕</button>
+      </div>
+      <div class="assistant-quick-prompts" id="assistant-quick-prompts"></div>
+      <div id="assistant-messages" class="assistant-messages"></div>
+      <form id="assistant-form" class="assistant-form">
+        <input id="assistant-input" type="text" placeholder="Hỏi khái niệm, cách giải, phân tích tác phẩm, lập dàn ý..." autocomplete="off" />
+        <button type="submit" class="btn btn-primary">Gửi</button>
+      </form>
+    </aside>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <!-- Math Data -->
+  <script src="data/curriculum.js"></script>
+  <script src="data/exercises.js"></script>
+  <script src="data/advanced.js"></script>
+  <script src="data/exams.js"></script>
+
+  <!-- Literature (Ngữ văn 8) Data -->
+  <script src="data/van-curriculum.js"></script>
+  <script src="data/van-exercises.js"></script>
+  <script src="data/van-exams.js"></script>
+
+  <!-- Informatics (Tin học 8) Data -->
+  <script src="data/tin-curriculum.js"></script>
+  <script src="data/tin-exercises.js"></script>
+  <script src="data/tin-exams.js"></script>
+
+  <!-- Civic Education (GDCD 8) Data -->
+  <script src="data/gdcd-curriculum.js"></script>
+  <script src="data/gdcd-exercises.js"></script>
+  <script src="data/gdcd-exams.js"></script>
+
+  <!-- Chemistry (Hóa học 8) Data -->
+  <script src="data/hoa-curriculum.js"></script>
+  <script src="data/hoa-exercises.js"></script>
+  <script src="data/hoa-exams.js"></script>
+
+  <!-- Physics (Vật lý 8) Data -->
+  <script src="data/ly-curriculum.js"></script>
+  <script src="data/ly-exercises.js"></script>
+  <script src="data/ly-exams.js"></script>
+
+  <!-- Biology (Sinh học 8) Data -->
+  <script src="data/sinh-curriculum.js"></script>
+  <script src="data/sinh-exercises.js"></script>
+  <script src="data/sinh-exams.js"></script>
+
+  <!-- Geography (Địa lý 8) Data -->
+  <script src="data/dia-curriculum.js"></script>
+  <script src="data/dia-exercises.js"></script>
+  <script src="data/dia-exams.js"></script>
+
+  <!-- History (Lịch sử 8) Data -->
+  <script src="data/su-curriculum.js"></script>
+  <script src="data/su-exercises.js"></script>
+  <script src="data/su-exams.js"></script>
+
+  <!-- English (Tiếng Anh 8) Data -->
+  <script src="data/eng-curriculum.js"></script>
+  <script src="data/eng-exercises.js"></script>
+  <script src="data/eng-advanced.js"></script>
+  <script src="data/eng-exams.js"></script>
+
+  <!-- Core & Subject Modules -->
+  <script src="js/state.js"></script>
+  <script src="js/math-render.js"></script>
+  <script src="js/pwa.js"></script>
+  <script src="js/simulations.js"></script>
+  <script src="js/van-simulations.js"></script>
+  <script src="js/tin-simulations.js"></script>
+  <script src="js/gdcd-simulations.js"></script>
+  <script src="js/hoa-simulations.js"></script>
+  <script src="js/ly-simulations.js"></script>
+  <script src="js/sinh-simulations.js"></script>
+  <script src="js/dia-simulations.js"></script>
+  <script src="js/su-simulations.js"></script>
+  <script src="js/eng-simulations.js"></script>
+  <script src="js/assistant.js"></script>
+  <script src="js/van-app.js"></script>
+  <script src="js/tin-app.js"></script>
+  <script src="js/gdcd-app.js"></script>
+  <script src="js/hoa-app.js"></script>
+  <script src="js/ly-app.js"></script>
+  <script src="js/sinh-app.js"></script>
+  <script src="js/dia-app.js"></script>
+  <script src="js/su-app.js"></script>
+  <script src="js/eng-app.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
