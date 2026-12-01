@@ -4,9 +4,27 @@
   function initPwa() {
     const isHttp = location.protocol === "http:" || location.protocol === "https:";
     if (isHttp && "serviceWorker" in navigator) {
-      navigator.serviceWorker.register("./sw.js").catch((err) => {
-        console.warn("SW registration skipped:", err.message);
+      const hadController = !!navigator.serviceWorker.controller;
+      let refreshing = false;
+
+      navigator.serviceWorker.addEventListener("controllerchange", () => {
+        if (!hadController || refreshing) return;
+        refreshing = true;
+        window.location.reload();
       });
+
+      navigator.serviceWorker.register("./sw.js", { updateViaCache: "none" })
+        .then((reg) => {
+          reg.update().catch(() => {});
+          document.addEventListener("visibilitychange", () => {
+            if (document.visibilityState === "visible") {
+              reg.update().catch(() => {});
+            }
+          });
+        })
+        .catch((err) => {
+          console.warn("SW registration skipped:", err.message);
+        });
     }
 
     const installBtn = document.getElementById("pwa-install-btn");
