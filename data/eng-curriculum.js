@@ -4,9 +4,9 @@ window.ENG8_DATA.curriculum = [
   {
     id: "e-ch1",
     week: "Tuần 1 – 9",
-    title: "Unit 1–2: Leisure, Rural & Urban Life + Phonetics",
+    title: "Module 1 (Global Success U1–U3): Leisure Time, Countryside & Teenagers",
     topicKey: "vocab-phonetics",
-    description: "Ngữ âm (nguyên âm, phụ âm, trọng âm từ), từ vựng cuộc sống nông thôn – thành thị, động từ chỉ sự yêu thích (gerund/to-V) và so sánh hơn/nhất.",
+    description: "Theo SGK Tiếng Anh 8 Global Success (U1: Leisure Time, U2: Life in the Countryside, U3: Teenagers; U4–U12 nằm ở các Module 2–4 kế tiếp).",
     lessons: [
       {
         id: "e-u1",

@@ -64,6 +64,11 @@
       engHsgExamHistory: [],
       engDailySolved: {},
       engCustomContent: null,
+      cnCompletedLessons: [],
+      cnExerciseHistory: {},
+      cnExamHistory: [],
+      cnSavedExams: [],
+      cnCustomContent: null,
       streak: { count: 1, lastDate: todayStr() },
       settings: { theme: "light", fontSize: "md" },
       customContent: null
@@ -743,6 +748,63 @@
     },
     setEngCustomContent(custom) {
       state.engCustomContent = custom;
+      saveState();
+    },
+    getCnContent() {
+      const base = window.CN8_DATA;
+      if (!state.cnCustomContent) return base;
+      return {
+        curriculum: state.cnCustomContent.curriculum || base.curriculum,
+        exercises: state.cnCustomContent.exercises || base.exercises,
+        exams: state.cnCustomContent.exams || base.exams
+      };
+    },
+    getCnStats() {
+      const cc = this.getCnContent();
+      const totalLessons = cc.curriculum.reduce((sum, ch) => sum + ch.lessons.length, 0);
+      const doneLessons = state.cnCompletedLessons.length;
+      const exKeys = Object.keys(state.cnExerciseHistory);
+      const totalEx = cc.exercises.length;
+      const correctEx = exKeys.filter((k) => state.cnExerciseHistory[k].lastCorrect).length;
+      const remainingEx = Math.max(0, totalEx - correctEx);
+      let avgScore = 0;
+      if (state.cnExamHistory.length > 0) {
+        const sum10 = state.cnExamHistory.reduce((acc, ex) => acc + (ex.maxScore > 0 ? (ex.score / ex.maxScore) * 10 : 0), 0);
+        avgScore = Math.round((sum10 / state.cnExamHistory.length) * 10) / 10;
+      } else if (exKeys.length > 0) {
+        avgScore = Math.round((correctEx / exKeys.length) * 10 * 10) / 10;
+      }
+      return { totalLessons, doneLessons, totalEx, correctEx, remainingEx, avgScore, streak: state.streak.count };
+    },
+    toggleCnLessonComplete(lessonId) {
+      touchStreak();
+      const idx = state.cnCompletedLessons.indexOf(lessonId);
+      if (idx >= 0) state.cnCompletedLessons.splice(idx, 1);
+      else state.cnCompletedLessons.push(lessonId);
+      saveState();
+    },
+    recordCnExercise(ex, isCorrect) {
+      touchStreak();
+      const prev = state.cnExerciseHistory[ex.id] || { attempts: 0, correct: 0, topicKey: ex.topicKey, level: ex.level };
+      prev.attempts += 1;
+      if (isCorrect) prev.correct += 1;
+      prev.lastCorrect = isCorrect;
+      prev.timestamp = Date.now();
+      state.cnExerciseHistory[ex.id] = prev;
+      saveState();
+    },
+    recordCnExam(result) {
+      touchStreak();
+      state.cnExamHistory.unshift(result);
+      if (state.cnExamHistory.length > 40) state.cnExamHistory.pop();
+      saveState();
+    },
+    saveCnCustomExam(exam) {
+      state.cnSavedExams.unshift(exam);
+      saveState();
+    },
+    setCnCustomContent(custom) {
+      state.cnCustomContent = custom;
       saveState();
     },
     exportJSON() {

@@ -180,7 +180,7 @@
     ngoaingu: {
       icon: "🇬🇧",
       title: "Tiếng Anh Lớp 8",
-      subtitle: "Cơ Bản 4 Kỹ Năng & Luyện Thi HSG (5 Cấp Độ)",
+      subtitle: "Global Success (12 Units) & Luyện Thi HSG",
       defaultRoute: "eng-home",
       nav: [
         ["eng-home", "🏠", "Trang chủ", false],
@@ -195,6 +195,21 @@
         ["eng-hsg", "🏆", "Luyện thi HSG", true],
         ["eng-progress", "📊", "Tiến độ", false],
         ["eng-settings", "⚙️", "Cài đặt", false],
+      ],
+    },
+    congnghe: {
+      icon: "🛠️",
+      title: "Công Nghệ Lớp 8",
+      subtitle: "Kết Nối Tri Thức (2026–2027)",
+      defaultRoute: "cn-home",
+      nav: [
+        ["cn-home", "🏠", "Trang chủ", false],
+        ["cn-lessons", "📖", "Bài học", false],
+        ["cn-sims", "⚙️", "Mô phỏng", false],
+        ["cn-exercises", "✍️", "Bài tập", false],
+        ["cn-exams", "📝", "Kiểm tra", false],
+        ["cn-progress", "📊", "Tiến độ", false],
+        ["cn-settings", "⚙️", "Cài đặt", false],
       ],
     }
   };
@@ -306,6 +321,11 @@
     }
     if (route.startsWith("eng-")) {
       window.Eng8App.render(route, opts);
+      updateHeader();
+      return;
+    }
+    if (route.startsWith("cn-")) {
+      window.Cn8App.render(route, opts);
       updateHeader();
       return;
     }

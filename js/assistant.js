@@ -388,14 +388,52 @@
     },
   ];
 
+  const CN_RULES = [
+    {
+      keys: ["hình chiếu", "bản vẽ", "khổ giấy", "a4", "nét đứt", "bản vẽ lắp", "bản vẽ nhà"],
+      reply:
+        "📐 **Vẽ kĩ thuật (Công nghệ 8 KNTT)**:\n" +
+        "- Khổ A4 ($210 \\times 297\\text{ mm}$); $A0 = 2A1 = 4A2 = 8A3 = 16A4$.\n" +
+        "- **3 Hình chiếu vuông góc**: Đứng (từ trước), Bằng (từ trên, đặt dưới Đứng), Cạnh (từ trái, đặt phải Đứng).\n" +
+        "- **Bản vẽ lắp** có thêm *Bảng kê* chi tiết; **Bản vẽ nhà** gồm mặt bằng, mặt đứng, mặt cắt.",
+    },
+    {
+      keys: ["cơ khí", "thép", "gang", "kim loại màu", "tỉ số truyền", "bánh răng", "truyền động", "tay quay"],
+      reply:
+        "⚙️ **Cơ khí & Truyền động (Công nghệ 8 KNTT)**:\n" +
+        "- Kim loại đen: Thép ($C \\le 2{,}14\\%$, dẻo dai) và Gang ($C > 2{,}14\\%$, giòn). Kim loại màu: Đồng, Nhôm.\n" +
+        "- **Tỉ số truyền**: $i = \\frac{n_2}{n_1} = \\frac{D_1}{D_2} = \\frac{Z_1}{Z_2}$. Nếu $Z_1 > Z_2$ thì bánh bị dẫn quay nhanh hơn.\n" +
+        "- Cơ cấu *tay quay – con trượt* biến quay tròn thành tịnh tiến.",
+    },
+    {
+      keys: ["an toàn điện", "điện giật", "cảm biến", "mạch điều khiển", "thiết kế kĩ thuật"],
+      reply:
+        "⚡ **Kĩ thuật điện & Thiết kế kĩ thuật**:\n" +
+        "- Cứu người bị điện giật: ngắt ngay cầu dao/aptomat hoặc dùng sào gỗ khô tách dây điện (tuyệt đối không chạm tay trần), sau đó gọi 115.\n" +
+        "- Mạch điều khiển: Nguồn → Cảm biến (ánh sáng, nhiệt độ, độ ẩm) → Xử lí → Phụ tải.\n" +
+        "- 5 bước thiết kế kĩ thuật: Vấn đề → Giải pháp → Bản vẽ → Chế tạo mẫu → Thử nghiệm & hoàn thiện.",
+    },
+  ];
+
   function generatePracticeQuestion(query) {
     const subj = window.Math8State.get().activeSubject;
+    const isCn = subj === "congnghe" || /công nghệ|hình chiếu|tỉ số truyền|cảm biến|bản vẽ|kim loại đen/i.test(query);
     const isEng = subj === "ngoaingu" || /tiếng anh|english|grammar|ngữ pháp|trọng âm|từ vựng|hsg|passive|conditional/i.test(query);
     const isSu = subj === "lichsu" || /lịch sử|cách mạng|tây sơn|quang trung|triều nguyễn|công xã pa-ri|thế chiến|tư liệu/i.test(query);
     const isDia = subj === "dialy" || /địa lý|địa lí|bản đồ|khí hậu|sông ngòi|mật độ dân số|biểu đồ|feralit/i.test(query);
     const isSinh = subj === "sinhhoc" || /sinh học|tế bào|xương|tim|phổi|tiêu hóa|thận|phản xạ|hoocmôn|cận thị/i.test(query);
     const isLy = subj === "vatly" || /vật lý|vận tốc|áp suất|ác-si-mét|công suất|nhiệt lượng|quán tính|đối lưu/i.test(query);
     const isHoa = subj === "hoahoc" || /hóa|nguyên tử|mol|nồng độ|axit|bazơ|phương trình hóa học|cân bằng/i.test(query);
+    if (isCn) {
+      const pool = window.Math8State.getCnContent().exercises;
+      const item = pool[Math.floor(Math.random() * pool.length)];
+      return (
+        `🛠️ **Câu hỏi Công nghệ 8 (KNTT – ${item.level})**:\n\n` +
+        `${item.question}\n\n` +
+        `💡 *Gợi ý*: ${item.hints && item.hints[0] ? item.hints[0] : "Xác định chủ đề và quy chuẩn kĩ thuật."}\n` +
+        `✅ *Đáp án / Lời giải*: ${item.solution}`
+      );
+    }
     if (isEng) {
       const ec = window.Math8State.getEngContent();
       const useHsg = /nâng cao|hsg|khó|cấp/i.test(query);
@@ -507,7 +545,7 @@
       return generatePracticeQuestion(q);
     }
 
-    for (const rule of [...ENG_RULES, ...SU_RULES, ...DIA_RULES, ...SINH_RULES, ...LY_RULES, ...HOA_RULES, ...GDCD_RULES, ...TIN_RULES, ...VAN_RULES, ...MATH_RULES]) {
+    for (const rule of [...CN_RULES, ...ENG_RULES, ...SU_RULES, ...DIA_RULES, ...SINH_RULES, ...LY_RULES, ...HOA_RULES, ...GDCD_RULES, ...TIN_RULES, ...VAN_RULES, ...MATH_RULES]) {
       if (rule.keys.some((k) => q.includes(k))) {
         return rule.reply;
       }
@@ -523,7 +561,15 @@
   function updateQuickPrompts(subject) {
     const box = document.getElementById("assistant-quick-prompts");
     if (!box) return;
-    const prompts = subject === "ngoaingu"
+    const prompts = subject === "congnghe"
+      ? [
+          ["3 Hình chiếu vuông góc", "Giải thích vị trí hình chiếu đứng, bằng, cạnh"],
+          ["Tỉ số truyền cơ khí", "Công thức tính tỉ số truyền i và tốc độ bánh bị dẫn"],
+          ["An toàn điện & Cảm biến", "Cách sơ cứu điện giật và sơ đồ mạch điều khiển cảm biến"],
+          ["5 bước thiết kế KT", "Nêu 5 bước trong quy trình thiết kế kĩ thuật"],
+          ["Tạo câu hỏi Công nghệ", "Cho tôi một câu hỏi luyện tập Công nghệ 8"],
+        ]
+      : subject === "ngoaingu"
       ? [
           ["Bị động & Điều kiện", "Giải thích câu bị động, điều kiện loại 1–2 và mệnh đề quan hệ"],
           ["Quy tắc trọng âm", "Tổng hợp quy tắc trọng âm Tiếng Anh 8 (-tion, -ic, -eer)"],

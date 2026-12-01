@@ -1,4 +1,4 @@
-const CACHE_NAME = "studyai-grade8-v1";
+const CACHE_NAME = "studyai-grade8-v2";
 
 const CORE_ASSETS = [
   "./",
@@ -42,6 +42,9 @@ const CORE_ASSETS = [
   "./data/eng-exercises.js",
   "./data/eng-advanced.js",
   "./data/eng-exams.js",
+  "./data/cn-curriculum.js",
+  "./data/cn-exercises.js",
+  "./data/cn-exams.js",
   "./js/state.js",
   "./js/math-render.js",
   "./js/pwa.js",
@@ -55,6 +58,7 @@ const CORE_ASSETS = [
   "./js/dia-simulations.js",
   "./js/su-simulations.js",
   "./js/eng-simulations.js",
+  "./js/cn-simulations.js",
   "./js/assistant.js",
   "./js/van-app.js",
   "./js/tin-app.js",
@@ -65,6 +69,7 @@ const CORE_ASSETS = [
   "./js/dia-app.js",
   "./js/su-app.js",
   "./js/eng-app.js",
+  "./js/cn-app.js",
   "./js/app.js"
 ];
 
