@@ -452,5 +452,65 @@ window.SINH8_DATA.curriculum = [
         }
       }
     ]
+  },
+  {
+    id: "s-ch6",
+    week: "Tuần 28 – 35",
+    title: "Chương 6: Sinh vật và Môi trường (KHTN 8 KNTT)",
+    topicKey: "sinh-thai",
+    description: "Môi trường và các nhân tố sinh thái, Quần thể, Quần xã, Hệ sinh thái, Chuỗi & Lưới thức ăn và Bảo vệ đa dạng sinh học.",
+    lessons: [
+      {
+        id: "s-ch6-b1",
+        title: "Bài 11: Môi trường, Nhân tố sinh thái & Quần thể – Quần xã sinh vật",
+        objectives: [
+          "Phân biệt được 4 loại môi trường sống và hai nhóm nhân tố sinh thái (vô sinh, hữu sinh).",
+          "Phân biệt được quần thể sinh vật (cùng loài) và quần xã sinh vật (nhiều loài cùng chung sống)."
+        ],
+        coreKnowledge: [
+          "<strong>4 môi trường sống chủ yếu:</strong> Môi trường đất, môi trường nước, môi trường trên cạn và môi trường sinh vật (kí sinh/cộng sinh).",
+          "<strong>Nhân tố sinh thái:</strong> Nhóm vô sinh (ánh sáng, nhiệt độ, độ ẩm, đất, gió) và nhóm hữu sinh (các sinh vật khác và con người).",
+          "<strong>Quần thể sinh vật:</strong> Tập hợp các cá thể <strong>cùng loài</strong>, cùng sống trong một không gian xác định, vào một thời điểm nhất định và có khả năng sinh sản tạo thế hệ mới.",
+          "<strong>Quần xã sinh vật:</strong> Tập hợp nhiều quần thể sinh vật thuộc các loài khác nhau cùng sống trong một không gian xác định và có mối quan hệ gắn bó với nhau."
+        ],
+        realLife: "Rừng ngập mặn Cần Giờ hay Vườn quốc gia Cúc Phương là những quần xã sinh vật phong phú gồm cây rừng, chim, cá, côn trùng cùng chung sống.",
+        simpleExplain: "Quần thể là tập hợp một loài (ví dụ đàn cá chép trong ao), còn Quần xã là cả 'xóm' nhiều loài khác nhau cùng sống chung trong ao đó (cá chép, rong, bèo, ốc, ếch).",
+        advancedAnalysis: "Giới hạn sinh thái là khoảng giá trị của một nhân tố sinh thái mà trong đó sinh vật có thể tồn tại và phát triển ổn định; ngoài giới hạn này sinh vật sẽ yếu dần hoặc chết.",
+        quickCheck: {
+          question: "Tập hợp nào sau đây là một <strong>quần thể sinh vật</strong>?",
+          options: [
+            "Các cây thông mọc tập trung trên một đồi thông ở Đà Lạt",
+            "Các loài cá đang bơi trong một cái ao tự nhiên",
+            "Các loài cây và động vật trong rừng nhiệt đới",
+            "Những con gà bán trong lồng ở chợ"
+          ],
+          answerIndex: 0,
+          explain: "Quần thể gồm các cá thể cùng loài (cây thông) cùng sống trong một không gian tự nhiên xác định và có khả năng sinh sản."
+        }
+      },
+      {
+        id: "s-ch6-b2",
+        title: "Bài 12: Hệ sinh thái, Chuỗi thức ăn & Bảo vệ đa dạng sinh học",
+        objectives: [
+          "Nắm được thành phần cấu trúc của một hệ sinh thái hoàn chỉnh (vô sinh + hữu sinh).",
+          "Viết và phân tích được chuỗi thức ăn, lưới thức ăn; nêu biện pháp bảo vệ đa dạng sinh học và cân bằng tự nhiên."
+        ],
+        coreKnowledge: [
+          "<strong>Hệ sinh thái</strong> gồm quần xã sinh vật và sinh cảnh (môi trường vô sinh) tác động qua lại tạo thành một hệ thống hoàn chỉnh.",
+          "<strong>3 nhóm sinh vật trong hệ sinh thái:</strong> Sinh vật sản xuất (thực vật quang hợp), Sinh vật tiêu thụ (động vật ăn thực vật/ăn thịt) và Sinh vật phân giải (vi khuẩn, nấm phân hủy xác bã).",
+          "<strong>Chuỗi thức ăn:</strong> Một dãy nhiều loài sinh vật có quan hệ dinh dưỡng với nhau (bắt đầu từ sinh vật sản xuất, ví dụ: Cỏ → Châu chấu → Ếch → Rắn → Đại bàng).",
+          "<strong>Cân bằng tự nhiên & Bảo vệ đa dạng sinh học:</strong> Không săn bắt động vật hoang dã, chống chặt phá rừng, giảm ô nhiễm để giữ cân bằng lưới thức ăn."
+        ],
+        realLife: "Nuôi thiên địch (như ong mắt đỏ, bọ rùa) diệt sâu hại lúa giúp bảo vệ mùa màng mà không gây ô nhiễm thuốc trừ sâu.",
+        simpleExplain: "Trong tự nhiên không có rác thải: cây xanh tạo thức ăn (sản xuất) → động vật ăn nhau tạo thành chuỗi → vi khuẩn, nấm dọn dẹp xác chết trả lại chất khoáng cho đất (phân giải).",
+        advancedAnalysis: "Nhiều chuỗi thức ăn có mắt xích chung tạo thành lưới thức ăn; quần xã càng đa dạng loài thì lưới thức ăn càng phức tạp và hệ sinh thái càng ổn định.",
+        quickCheck: {
+          question: "Trong chuỗi thức ăn: <em>Lúa → Chuột → Rắn → Diều hâu</em>, sinh vật nào đóng vai trò là <strong>sinh vật sản xuất</strong>?",
+          options: ["Lúa", "Chuột", "Rắn", "Diều hâu"],
+          answerIndex: 0,
+          explain: "Thực vật (Lúa) có khả năng quang hợp tổng hợp chất hữu cơ từ chất vô cơ là sinh vật sản xuất."
+        }
+      }
+    ]
   }
 ];

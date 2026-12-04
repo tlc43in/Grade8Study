@@ -314,5 +314,88 @@ window.LY8_DATA.curriculum = [
         }
       }
     ]
+  },
+  {
+    id: "l-ch5",
+    week: "Tuần 27 – 35",
+    title: "Chương 5: Khối lượng riêng, Moment lực & Điện học (KHTN 8 KNTT)",
+    topicKey: "dien-hoc",
+    description: "Khối lượng riêng, tác dụng làm quay của lực (moment lực, đòn bẩy), hiện tượng nhiễm điện, dòng điện và mạch điện đơn giản.",
+    lessons: [
+      {
+        id: "l-ch5-b1",
+        title: "Bài 9: Khối lượng riêng & Tác dụng làm quay của lực (Moment lực, Đòn bẩy)",
+        objectives: [
+          "Nắm được công thức tính khối lượng riêng $D = \\frac{m}{V}$ và đơn vị $\\text{kg/m}^3$, $\\text{g/cm}^3$.",
+          "Hiểu khái niệm moment lực, điều kiện cân bằng và ứng dụng của đòn bẩy trong đời sống."
+        ],
+        coreKnowledge: [
+          "<strong>Khối lượng riêng ($D$):</strong> là khối lượng của một đơn vị thể tích chất đó: $D = \\frac{m}{V}$ (đơn vị chuẩn $\\text{kg/m}^3$; $1\\text{ g/cm}^3 = 1000\\text{ kg/m}^3$).",
+          "<strong>Moment lực:</strong> Tác dụng làm quay của lực lên một vật quanh một trục hay một điểm cố định gọi là <strong>moment lực</strong>. Lực càng lớn và giá của lực càng xa trục quay (cánh tay đòn càng lớn) thì moment lực càng lớn.",
+          "<strong>Đòn bẩy:</strong> Dùng đòn bẩy giúp thay đổi hướng hoặc độ lớn của lực tác dụng (kìm, kéo, búa nhổ đinh, xà beng)."
+        ],
+        formulas: [
+          { name: "Khối lượng riêng", expr: "$$D = \\frac{m}{V} \\Rightarrow m = D \\cdot V$$", cond: "$m$: kg, $V$: $\\text{m}^3$, $D$: $\\text{kg/m}^3$" },
+          { name: "Quy đổi đơn vị", expr: "$$1\\text{ g/cm}^3 = 1000\\text{ kg/m}^3$$", cond: "Nước: $D = 1000\\text{ kg/m}^3 = 1\\text{ g/cm}^3$" }
+        ],
+        example: {
+          problem: "Một khối nhôm có thể tích $200\\text{ cm}^3$ và khối lượng $540\\text{ g}$. Tính khối lượng riêng của nhôm theo $\\text{g/cm}^3$ và $\\text{kg/m}^3$.",
+          steps: [
+            "Áp dụng công thức: $D = \\frac{m}{V} = \\frac{540}{200} = 2{,}7\\text{ g/cm}^3$.",
+            "Đổi đơn vị: $2{,}7\\text{ g/cm}^3 = 2700\\text{ kg/m}^3$."
+          ]
+        },
+        realLife: "Tay nắm cửa luôn gắn ở mép xa bản lề để tăng cánh tay đòn, giúp mở cửa nhẹ nhàng hơn; kiểm tra độ tinh khiết của kim loại bằng khối lượng riêng.",
+        safetyNote: "Khi sử dụng đòn bẩy nâng vật nặng, cần đặt điểm tựa vững chắc và đứng ở vị trí an toàn tránh vật trượt rơi.",
+        simpleExplain: "Khối lượng riêng cho biết 'độ đặc' của chất ($1\\text{ cm}^3$ nặng bao nhiêu gam). Còn moment lực giải thích vì sao mở cửa ở tay nắm dễ hơn nhiều so với đẩy sát bản lề!",
+        advancedAnalysis: "Quy tắc cân bằng đòn bẩy: $F_1 \\cdot d_1 = F_2 \\cdot d_2$, trong đó $d_1, d_2$ là khoảng cách từ trục quay tới giá của các lực.",
+        quickCheck: {
+          question: "Một vật có khối lượng $780\\text{ g}$ và thể tích $100\\text{ cm}^3$. Khối lượng riêng của vật là:",
+          options: ["$7{,}8\\text{ g/cm}^3$ ($7800\\text{ kg/m}^3$)", "$78\\text{ g/cm}^3$", "$0{,}78\\text{ g/cm}^3$", "$780\\text{ kg/m}^3$"],
+          answerIndex: 0,
+          explain: "$D = \\frac{m}{V} = \\frac{780}{100} = 7{,}8\\text{ g/cm}^3 = 7800\\text{ kg/m}^3$."
+        }
+      },
+      {
+        id: "l-ch5-b2",
+        title: "Bài 10: Hiện tượng nhiễm điện, Dòng điện & Mạch điện đơn giản",
+        objectives: [
+          "Giải thích được hiện tượng nhiễm điện do cọ xát và phân biệt vật dẫn điện – vật cách điện.",
+          "Nắm được khái niệm dòng điện, chiều quy ước của dòng điện, các tác dụng của dòng điện và cách đo cường độ dòng điện (ampe kế), hiệu điện thế (vôn kế)."
+        ],
+        coreKnowledge: [
+          "<strong>Nhiễm điện do cọ xát:</strong> Vật sau khi cọ xát có khả năng hút các vật nhẹ (như mẩu giấy vụn). Có hai loại điện tích: dương (+) và âm (-); cùng dấu đẩy nhau, khác dấu hút nhau.",
+          "<strong>Dòng điện</strong> là dòng chuyển dời có hướng của các hạt mang điện. Chiều quy ước: từ cực dương (+) qua dây dẫn và các thiết bị điện tới cực âm (-) của nguồn điện.",
+          "<strong>Tác dụng của dòng điện:</strong> tác dụng nhiệt (bàn là, bếp điện), phát sáng (đèn LED), hóa học (mạ điện), sinh lí (châm cứu điện, điện giật).",
+          "<strong>Đo lường điện:</strong> Ampe kế mắc <strong>nối tiếp</strong> để đo cường độ dòng điện ($I$, đơn vị Ampe – A); Vôn kế mắc <strong>song song</strong> để đo hiệu điện thế ($U$, đơn vị Vôn – V)."
+        ],
+        formulas: [
+          { name: "Đổi đơn vị cường độ dòng điện", expr: "$$1\\text{ A} = 1000\\text{ mA}$$", cond: "Đo bằng Ampe kế (mắc nối tiếp)" },
+          { name: "Đổi đơn vị hiệu điện thế", expr: "$$1\\text{ kV} = 1000\\text{ V}; \\quad 1\\text{ V} = 1000\\text{ mV}$$", cond: "Đo bằng Vôn kế (mắc song song)" }
+        ],
+        example: {
+          problem: "Đổi đơn vị: $0{,}25\\text{ A} = ?\\text{ mA}$ và $1500\\text{ mV} = ?\\text{ V}$.",
+          steps: [
+            "$0{,}25\\text{ A} = 0{,}25 \\cdot 1000 = 250\\text{ mA}$.",
+            "$1500\\text{ mV} = 1500 : 1000 = 1{,}5\\text{ V}$."
+          ]
+        },
+        realLife: "Cầu chì hoặc aptomat tự ngắt mạch khi quá tải để phòng cháy nổ; lớp vỏ nhựa của dây điện là chất cách điện bảo vệ người dùng.",
+        safetyNote: "Tuyệt đối không chạm tay ướt vào ổ điện, không tự ý sửa chữa thiết bị đang cắm điện lưới $220\\text{ V}$.",
+        simpleExplain: "Dòng điện giống như dòng nước chảy trong ống: nguồn điện (pin/ắc quy) là máy bơm tạo hiệu điện thế (V), còn cường độ dòng điện (A) là lượng nước chảy qua mỗi giây.",
+        advancedAnalysis: "Trong kim loại, dòng điện là dòng chuyển dời có hướng của các electron tự do (mang điện tích âm) đi từ cực âm sang cực dương, ngược với chiều quy ước của dòng điện.",
+        quickCheck: {
+          question: "Để đo cường độ dòng điện chạy qua một bóng đèn, ta mắc Ampe kế như thế nào vào mạch điện?",
+          options: [
+            "Mắc nối tiếp với bóng đèn (chốt + hướng về cực dương nguồn điện)",
+            "Mắc song song trực tiếp hai đầu nguồn điện",
+            "Không cần nối vào mạch điện",
+            "Mắc ngược cực dương và cực âm"
+          ],
+          answerIndex: 0,
+          explain: "Ampe kế luôn mắc nối tiếp với thiết bị cần đo, chốt (+) hướng về cực dương nguồn điện."
+        }
+      }
+    ]
   }
 ];

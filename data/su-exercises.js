@@ -288,16 +288,16 @@ window.SU8_DATA.exercises = [
     id: "uex-17", topicKey: "viet-nam-xvi-xviii", chapter: "Chương 2: Việt Nam XVI–XVIII",
     level: "Nhận biết", type: "Trắc nghiệm",
     question: "Xung đột Trịnh – Nguyễn (1627–1672) đã chia cắt đất nước Đại Việt thành hai miền Đàng Ngoài và Đàng Trong lấy con sông nào làm ranh giới?",
-    options: ["Sông Gianh (Quảng Bình)", "Sông Bạch Đằng", "Sông Sài Gòn", "Sông Cửu Long"],
+    options: ["Sông Gianh (tỉnh Quảng Trị)", "Sông Bạch Đằng", "Sông Sài Gòn", "Sông Cửu Long"],
     answer: 0,
     hints: [
       "Xác định mốc thời gian: Thế kỉ XVII (1627–1672).",
       "Xác định sự kiện: Họ Trịnh ở phía bắc (Đàng Ngoài), họ Nguyễn ở phía nam (Đàng Trong).",
-      "Đọc bản đồ: Sông Gianh thuộc tỉnh Quảng Bình.",
+      "Đọc bản đồ: Sông Gianh thuộc tỉnh Quảng Trị (khu vực Quảng Bình cũ).",
       "Liên hệ bối cảnh: Chia cắt kéo dài hơn 100 năm cho tới khi Tây Sơn thống nhất.",
       "Kết luận: Sông Gianh."
     ],
-    solution: "Chúa Trịnh và chúa Nguyễn lấy sông Gianh (Quảng Bình) làm giới tuyến chia cắt Đàng Ngoài và Đàng Trong."
+    solution: "Chúa Trịnh và chúa Nguyễn lấy sông Gianh (thuộc tỉnh Quảng Trị, khu vực Quảng Bình cũ) làm giới tuyến chia cắt Đàng Ngoài và Đàng Trong."
   },
   {
     id: "uex-18", topicKey: "viet-nam-xvi-xviii", chapter: "Chương 2: Việt Nam XVI–XVIII",
@@ -609,12 +609,12 @@ window.SU8_DATA.exercises = [
   {
     id: "uex-36", topicKey: "viet-nam-xix", chapter: "Chương 3: Triều Nguyễn & Kỹ năng",
     level: "Nhận biết", type: "Đọc bản đồ và xác định địa điểm",
-    question: "Công trình thủy lợi lớn thời Nguyễn dài gần 100 km nối Châu Đốc (An Giang) ra vịnh Thái Lan (Hà Tiên – Kiên Giang) là:",
+    question: "Công trình thủy lợi lớn thời Nguyễn dài gần 100 km nối Châu Đốc ra vịnh Thái Lan (Hà Tiên, tỉnh An Giang ngày nay) là:",
     options: ["Kênh Vĩnh Tế", "Kênh Nhiêu Lộc", "Sông Tô Lịch", "Đê Quai Vạc"],
     answer: 0,
     hints: [
       "Xác định mốc thời gian: 1819–1824 (thời Gia Long – Minh Mạng).",
-      "Đọc bản đồ: Vùng biên giới Tây Nam Bộ (An Giang – Kiên Giang).",
+      "Đọc bản đồ: Vùng biên giới Tây Nam Bộ (tỉnh An Giang, nối Châu Đốc tới Hà Tiên).",
       "Tìm nhân vật: Thoại Ngọc Hầu chỉ huy đào kênh.",
       "Liên hệ bối cảnh: Vừa thau chua rửa mặn, vừa thuận lợi giao thông và quốc phòng.",
       "Kết luận: Kênh Vĩnh Tế."

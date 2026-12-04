@@ -176,7 +176,7 @@ window.SU8_DATA.exams = {
         },
         {
           id: "uf-4", type: "mcq", topicKey: "viet-nam-xix", points: 1,
-          question: "Kênh đào lớn được triều Nguyễn tổ chức đào ở vùng biên giới Tây Nam Bộ (An Giang – Kiên Giang) là:",
+          question: "Kênh đào lớn được triều Nguyễn tổ chức đào ở vùng biên giới Tây Nam Bộ (tỉnh An Giang, nối Châu Đốc ra Hà Tiên) là:",
           options: ["Kênh Vĩnh Tế", "Kênh Nhiêu Lộc", "Sông Tô Lịch", "Kênh Tân Hóa"],
           answer: 0,
           solution: "Kênh Vĩnh Tế (1819–1824) có giá trị to lớn về thủy lợi, giao thông và quốc phòng vùng Tây Nam Bộ."

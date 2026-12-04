@@ -77,7 +77,7 @@ window.GDCD8_DATA.curriculum = [
     lessons: [
       {
         id: "g-ch2-b1",
-        title: "Bài 3: Bảo vệ môi trường và tài nguyên thiên nhiên (Phần 1 – Nhận thức)",
+        title: "Bài 5: Bảo vệ môi trường và tài nguyên thiên nhiên (Phần 1 – Nhận thức)",
         objectives: [
           "Giải thích được sự cần thiết phải bảo vệ môi trường và tài nguyên thiên nhiên.",
           "Nêu được quy định cơ bản của pháp luật về bảo vệ môi trường, tài nguyên thiên nhiên."
@@ -107,7 +107,7 @@ window.GDCD8_DATA.curriculum = [
       },
       {
         id: "g-ch2-b2",
-        title: "Bài 4: Bảo vệ môi trường và tài nguyên thiên nhiên (Phần 2 – Hành động)",
+        title: "Bài 5 (tiếp): Bảo vệ môi trường và tài nguyên thiên nhiên (Phần 2 – Hành động)",
         objectives: [
           "Thực hiện được những việc làm cụ thể, phù hợp lứa tuổi để bảo vệ môi trường và tài nguyên thiên nhiên.",
           "Phê phán, đấu tranh với các hành vi gây ô nhiễm môi trường, hủy hoại tài nguyên."
@@ -145,7 +145,7 @@ window.GDCD8_DATA.curriculum = [
     lessons: [
       {
         id: "g-ch3-b1",
-        title: "Bài 5: Phòng, chống bạo lực gia đình & Bạo lực học đường",
+        title: "Bài 7: Phòng, chống bạo lực gia đình & Bạo lực học đường",
         objectives: [
           "Nhận diện được các hình thức bạo lực (thể chất, tinh thần, kinh tế, bạo lực mạng).",
           "Biết cách phòng tránh, bảo vệ bản thân và tìm kiếm sự trợ giúp khi gặp hoặc chứng kiến bạo lực."
@@ -170,7 +170,7 @@ window.GDCD8_DATA.curriculum = [
       },
       {
         id: "g-ch3-b2",
-        title: "Bài 6: Quyền và nghĩa vụ công dân trong Gia đình & Lao động",
+        title: "Bài 10: Quyền và nghĩa vụ lao động của công dân",
         objectives: [
           "Nắm được quyền và nghĩa vụ giữa cha mẹ và con cái, ông bà và cháu trong gia đình.",
           "Hiểu quyền và nghĩa vụ lao động của công dân, đặc biệt quy định bảo vệ lao động chưa thành niên."

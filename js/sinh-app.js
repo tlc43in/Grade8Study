@@ -4,7 +4,8 @@
     "tuan-hoan-ho-hap": "Tuần hoàn & Hô hấp",
     "tieu-hoa-trao-doi-chat": "Tiêu hóa & Trao đổi chất",
     "bai-tiet-da": "Bài tiết & Da",
-    "than-kinh-noi-tiet-sinh-san": "Thần kinh, Nội tiết & Sinh sản"
+    "than-kinh-noi-tiet-sinh-san": "Thần kinh, Nội tiết & Sinh sản",
+    "sinh-thai": "Sinh vật & Môi trường"
   };
 
   let selectedLessonId = null;

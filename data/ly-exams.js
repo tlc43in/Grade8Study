@@ -188,6 +188,20 @@ window.LY8_DATA.exams = {
             "Tính đúng $Q = 1.5 \\cdot 4200 \\cdot 80 = 504\\,000\\text{ J}$ ($504\\text{ kJ}$) (1.5 điểm)."
           ],
           solution: "$Q = 1.5 \\cdot 4200 \\cdot (100 - 20) = 504\\,000\\text{ J} = 504\\text{ kJ}$."
+        },
+        {
+          id: "lf-7", type: "mcq", topicKey: "dien-hoc", points: 1,
+          question: "Một khối đá có thể tích $2\\text{ m}^3$ và khối lượng $5200\\text{ kg}$. Khối lượng riêng của đá là:",
+          options: ["$2600\\text{ kg/m}^3$", "$10400\\text{ kg/m}^3$", "$260\\text{ kg/m}^3$", "$5200\\text{ kg/m}^3$"],
+          answer: 0,
+          solution: "$D = \\frac{m}{V} = \\frac{5200}{2} = 2600\\text{ kg/m}^3$."
+        },
+        {
+          id: "lf-8", type: "mcq", topicKey: "dien-hoc", points: 1,
+          question: "Thiết bị nào sau đây hoạt động dựa trên <strong>tác dụng nhiệt</strong> của dòng điện?",
+          options: ["Bàn là điện và ấm siêu tốc", "Chuông điện kêu vang", "Nam châm điện nâng sắt", "Đèn LED báo hiệu không tỏa nhiệt đáng kể"],
+          answer: 0,
+          solution: "Bàn là điện và ấm siêu tốc biến đổi điện năng chủ yếu thành nhiệt năng nhờ tác dụng nhiệt của dòng điện."
         }
       ]
     }

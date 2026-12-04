@@ -230,6 +230,25 @@ window.SINH8_DATA.exams = {
             "Hệ tuần hoàn tăng nhịp tim và lưu lượng máu để vận chuyển nhanh $\\text{O}_2$ từ phổi đến tế bào cơ và mang $\\text{CO}_2$ về phổi thải ra ngoài."
           ],
           solution: "Hệ hô hấp cung cấp $\\text{O}_2$ vào máu và thải $\\text{CO}_2$; hệ tuần hoàn tăng tốc độ bơm máu vận chuyển khí giữa phổi và tế bào cơ dưới sự điều hòa của hệ thần kinh."
+        },
+        {
+          id: "sf-9", type: "mcq", topicKey: "sinh-thai", points: 1,
+          question: "Trong hệ sinh thái, sinh vật nào sau đây thuộc nhóm <strong>sinh vật sản xuất</strong>?",
+          options: ["Cây xanh có khả năng quang hợp", "Nấm hoại sinh", "Sâu ăn lá", "Chim ưng"],
+          answer: 0,
+          solution: "Cây xanh tự tổng hợp chất hữu cơ nhờ quang hợp nên là sinh vật sản xuất."
+        },
+        {
+          id: "sf-10", type: "mcq", topicKey: "sinh-thai", points: 1,
+          question: "Biện pháp nào sau đây giúp bảo vệ đa dạng sinh học và cân bằng hệ sinh thái bền vững?",
+          options: [
+            "Trồng rừng, thành lập vườn quốc gia và nghiêm cấm săn bắt động vật hoang dã",
+            "Đánh bắt thủy sản bằng xung điện và thuốc nổ",
+            "Đốt rừng làm nương rẫy tràn lan",
+            "Xả rác thải nhựa ra sông biển"
+          ],
+          answer: 0,
+          solution: "Bảo vệ rừng, khu bảo tồn và nghiêm cấm săn bắt trái phép giúp duy trì đa dạng sinh học."
         }
       ]
     }

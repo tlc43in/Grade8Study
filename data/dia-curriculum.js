@@ -20,7 +20,7 @@ window.DIA8_DATA.curriculum = [
           "<strong>Vị trí địa lí:</strong> Việt Nam nằm ở rìa phía đông bán đảo Đông Dương, gần trung tâm khu vực Đông Nam Á, vừa gắn với lục địa Á – Âu vừa tiếp giáp Thái Bình Dương (Biển Đông).",
           "<strong>4 điểm cực trên đất liền:</strong> Cực Bắc (Lũng Cú – Tuyên Quang mới sau hợp nhất Hà Giang, $23^\\circ 23'\\text{B}$), Cực Nam (Đất Mũi – Cà Mau, $8^\\circ 34'\\text{B}$), Cực Tây (Sín Thầu – Điện Biên, $102^\\circ 09'\\text{Đ}$), Cực Đông (Mũi Đôi – Khánh Hòa, $109^\\circ 24'\\text{Đ}$).",
           "<strong>Phạm vi lãnh thổ:</strong> Gồm vùng đất (diện tích đất liền và hải đảo ~331.212 km²), vùng biển (rộng khoảng 1 triệu km² trên Biển Đông với hai quần đảo Hoàng Sa, Trường Sa) và vùng trời.",
-          "<strong>Hình dạng chữ S:</strong> Kéo dài theo chiều Bắc – Nam (1.650 km), hẹp ngang (nơi hẹp nhất ở Quảng Bình chưa đầy 50 km), đường bờ biển cong dài 3.260 km."
+          "<strong>Hình dạng chữ S:</strong> Kéo dài theo chiều Bắc – Nam (1.650 km), hẹp ngang (nơi hẹp nhất ở tỉnh Quảng Trị – vùng Quảng Bình cũ – chưa đầy 50 km), đường bờ biển cong dài 3.260 km."
         ],
         svgDiagram: `<svg viewBox="0 0 380 110" width="360" height="104" xmlns="http://www.w3.org/2000/svg">
           <path d="M120 12 Q155 18 145 38 Q125 58 148 75 Q152 95 125 102 Q115 90 128 74 Q108 55 125 38 Q105 24 120 12 Z" fill="#bbf7d0" stroke="#15803d" stroke-width="2"/>
@@ -190,7 +190,7 @@ window.DIA8_DATA.curriculum = [
         </svg>`,
         dataTable: "Đất Feralit: ~65% • Đất Phù sa: ~24% • Đất Mùn núi cao: ~11% • Độ che phủ rừng Việt Nam hiện đạt trên 42%.",
         relationText: "Đất bazan màu mỡ ở Tây Nguyên và Đông Nam Bộ là cơ sở hình thành vùng chuyên canh cà phê, hồ tiêu, cao su lớn; rừng ngập mặn ven biển chắn sóng bão và là nơi sinh sản của thủy sản.",
-        realLife: "Ruộng bậc thang ở Mù Cang Chải (Yên Bái), Sa Pa (Lào Cai) vừa giúp trồng lúa trên sườn núi dốc, vừa giữ nước chống xói mòn đất.",
+        realLife: "Ruộng bậc thang ở Mù Cang Chải (tỉnh Lào Cai, trước đây thuộc Yên Bái) và Sa Pa (Lào Cai) vừa giúp trồng lúa trên sườn núi dốc, vừa giữ nước chống xói mòn đất.",
         simpleExplain: "Đất vùng núi thường có màu đỏ vàng (Feralit) hợp trồng cây công nghiệp như cà phê, chè; đất đồng bằng là Phù sa tơi xốp hợp trồng lúa; rừng cây như chiếc ô che mưa giữ đất khỏi bị lũ cuốn trôi.",
         advancedAnalysis: "Quá trình feralit hóa mạnh ở khí hậu nhiệt đới ẩm mưa nhiều làm rửa trôi các chất bazơ dễ tan ($Ca^{2+}, Mg^{2+}$) và tích tụ oxit sắt, nhôm tạo màu đỏ vàng đặc trưng.",
         quickCheck: {

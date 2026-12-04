@@ -597,22 +597,22 @@ window.VAN8_DATA.exercises = [
   {
     id: "vex-37", topicKey: "doc-hieu", chapter: "Chương 3: Nghị luận & Thông tin",
     level: "Vận dụng", type: "Bài tập thực tiễn đời sống",
-    question: "Từ văn bản <em>Sao băng</em>, hành động nào dưới đây thiết thực nhất mà học sinh lớp 8 có thể làm ngay tại trường?",
+    question: "Từ văn bản thông tin <em>Sao băng</em>, khi muốn quan sát hiện tượng mưa sao băng an toàn và hiệu quả, học sinh cần lưu ý điều gì?",
     options: [
-      "Dùng bình nước cá nhân, hộp đựng thức ăn tái sử dụng và phân loại rác nhựa tại lớp",
-      "Chỉ đọc thuộc lòng số liệu trong sách rồi thôi",
-      "Đốt rác ni-lông ở sân trường",
-      "Mua nhiều túi ni-lông mới để đựng đồ"
+      "Chọn nơi thoáng đãng, ít ô nhiễm ánh sáng, theo dõi dự báo thời tiết và không cần kính viễn vọng đắt tiền",
+      "Nhìn thẳng vào Mặt Trời vào buổi trưa bằng kính lúp",
+      "Đứng dưới đèn đường cao áp thật sáng để dễ nhìn thấy vệt sáng",
+      "Chờ đến khi thiên thạch rơi xuống sân trường để nhặt"
     ],
     answer: 0,
     hints: [
-      "Xác định yêu cầu: Liên hệ thực tiễn hành động bảo vệ môi trường.",
-      "Tìm dẫn chứng: Hạn chế bao bì ni-lông, không đốt nhựa (sinh khí độc đi-ô-xin).",
-      "Chọn ý chính: Dùng đồ tái sử dụng và phân loại rác.",
-      "Diễn đạt: Hành động cụ thể, an toàn và khả thi với học sinh.",
+      "Xác định yêu cầu: Vận dụng tri thức khoa học từ văn bản thông tin 'Sao băng'.",
+      "Tìm dẫn chứng: Sao băng là các mảnh thiên thạch nhỏ bốc cháy khi đi vào khí quyển Trái Đất, có thể quan sát bằng mắt thường vào ban đêm.",
+      "Chọn ý chính: Nơi tối, thoáng, bầu trời quang mây vào ban đêm.",
+      "Diễn đạt: Tránh ánh sáng nhân tạo mạnh để mắt thích nghi với bóng tối.",
       "Kiểm tra lại: Chính xác."
     ],
-    solution: "Dùng bình nước cá nhân, hộp cơm tái sử dụng và phân loại rác là hành động thiết thực, an toàn."
+    solution: "Quan sát mưa sao băng hiệu quả nhất bằng mắt thường vào ban đêm tại nơi ít ánh sáng nhân tạo và bầu trời quang mây."
   },
   {
     id: "vex-38", topicKey: "tieng-viet", chapter: "Chương 4: Tiếng Việt",

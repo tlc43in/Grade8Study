@@ -121,16 +121,16 @@ window.DIA8_DATA.exercises = [
     id: "dex-08", topicKey: "tu-nhien", chapter: "Chương 1: Vị trí & Địa hình",
     level: "Thông hiểu", type: "Trắc nghiệm",
     question: "Nơi hẹp nhất theo chiều Đông – Tây của phần đất liền Việt Nam (< 50 km) thuộc tỉnh nào?",
-    options: ["Quảng Bình", "Nghệ An", "Thanh Hóa", "Bình Định"],
+    options: ["Quảng Trị", "Nghệ An", "Thanh Hóa", "Gia Lai"],
     answer: 0,
     hints: [
       "Xác định yêu cầu: Tìm tỉnh có chiều ngang hẹp nhất.",
       "Đọc bản đồ: Quan sát dải đất miền Trung khu vực Bắc Trung Bộ.",
-      "Tìm mối liên hệ: Từ biên giới Lào ra Biển Đông ở Quảng Bình chưa đầy 50 km.",
+      "Tìm mối liên hệ: Từ biên giới Lào ra Biển Đông ở tỉnh Quảng Trị (khu vực Quảng Bình cũ) chưa đầy 50 km.",
       "Giải thích: Do dãy Trường Sơn ăn sát ra biển.",
-      "Kết luận: Quảng Bình."
+      "Kết luận: Quảng Trị."
     ],
-    solution: "Quảng Bình là nơi lãnh thổ đất liền nước ta hẹp ngang nhất (chưa đầy 50 km)."
+    solution: "Tỉnh Quảng Trị (khu vực Quảng Bình cũ) là nơi lãnh thổ đất liền nước ta hẹp ngang nhất (chưa đầy 50 km)."
   },
   {
     id: "dex-09", topicKey: "tu-nhien", chapter: "Chương 1: Vị trí & Địa hình",

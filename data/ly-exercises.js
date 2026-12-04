@@ -991,5 +991,106 @@ window.LY8_DATA.exercises = [
       "Kết luận: Đồng."
     ],
     solution: "Vì $\\Delta t = \\frac{Q}{m\\cdot c}$, chất có nhiệt dung riêng $c$ nhỏ nhất (Đồng) sẽ tăng nhiệt độ nhiều nhất."
+  },
+  {
+    id: "lex-63", topicKey: "dien-hoc", chapter: "Chương 5: Khối lượng riêng, Moment lực & Điện học",
+    level: "Thông hiểu", type: "Tính toán vật lý",
+    question: "Một khối đồng có thể tích $50\\text{ cm}^3$ và khối lượng $445\\text{ g}$. Khối lượng riêng của đồng là bao nhiêu $\\text{g/cm}^3$?",
+    answerText: "8.9",
+    accepts: ["8.9", "8,9", "8.9 g/cm3", "8,9 g/cm3"],
+    hints: [
+      "Xác định dữ kiện: $m = 445\\text{ g}, V = 50\\text{ cm}^3$.",
+      "Chọn công thức: $D = \\frac{m}{V}$.",
+      "Thay số: $D = 445 : 50 = 8{,}9$.",
+      "Kiểm tra đơn vị: $\\text{g/cm}^3$.",
+      "Kết luận: $8{,}9\\text{ g/cm}^3$."
+    ],
+    solution: "$D = \\frac{m}{V} = \\frac{445}{50} = 8{,}9\\text{ g/cm}^3$ ($8900\\text{ kg/m}^3$)."
+  },
+  {
+    id: "lex-64", topicKey: "dien-hoc", chapter: "Chương 5: Khối lượng riêng, Moment lực & Điện học",
+    level: "Thông hiểu", type: "Trắc nghiệm",
+    question: "Khi dùng tay mở cánh cửa phòng học, tại sao ta thường đặt tay ở tay nắm phía xa bản lề thay vì đẩy vào vị trí sát bản lề?",
+    options: [
+      "Vì khoảng cách từ giá của lực đến trục quay (bản lề) lớn nhất giúp tạo moment lực lớn nhất với lực đẩy nhỏ nhất",
+      "Vì đẩy sát bản lề làm cánh cửa nặng hơn",
+      "Vì tay nắm có lực từ trường hút tay người",
+      "Vì gần bản lề không có ma sát"
+    ],
+    answer: 0,
+    hints: [
+      "Xác định hiện tượng: Tác dụng làm quay của lực (moment lực).",
+      "Lập luận: Cánh tay đòn càng lớn thì moment lực càng lớn.",
+      "Kiểm tra: Đáp án 1.",
+      "Kết luận: Tăng khoảng cách tới trục quay giúp mở cửa nhẹ nhàng."
+    ],
+    solution: "Đặt lực xa trục quay (bản lề) làm tăng moment lực, giúp mở cửa dễ dàng hơn nhiều."
+  },
+  {
+    id: "lex-65", topicKey: "dien-hoc", chapter: "Chương 5: Khối lượng riêng, Moment lực & Điện học",
+    level: "Nhận biết", type: "Trắc nghiệm",
+    question: "Vật nào sau đây là <strong>vật dẫn điện</strong> ở điều kiện bình thường?",
+    options: ["Lõi dây đồng", "Ống nhựa PVC", "Thước gỗ khô", "Mảnh thủy tinh khô"],
+    answer: 0,
+    hints: [
+      "Xác định dữ kiện: Phân biệt vật dẫn điện và vật cách điện.",
+      "Lập luận: Kim loại (đồng, nhôm, sắt...) dẫn điện tốt; nhựa, gỗ khô, thủy tinh cách điện.",
+      "Kiểm tra: Lõi dây đồng.",
+      "Kết luận: Đáp án 1."
+    ],
+    solution: "Đồng là kim loại có nhiều electron tự do nên dẫn điện rất tốt; nhựa, gỗ khô và thủy tinh là chất cách điện."
+  },
+  {
+    id: "lex-66", topicKey: "dien-hoc", chapter: "Chương 5: Khối lượng riêng, Moment lực & Điện học",
+    level: "Thông hiểu", type: "Trắc nghiệm",
+    question: "Theo quy ước quốc tế, chiều dòng điện trong mạch điện kín đi từ đâu đến đâu?",
+    options: [
+      "Từ cực dương (+) qua dây dẫn và các thiết bị điện tới cực âm (-) của nguồn điện",
+      "Từ cực âm (-) qua dây dẫn tới cực dương (+)",
+      "Chỉ chạy qua bóng đèn rồi dừng lại",
+      "Chạy luân phiên đổi chiều ngẫu nhiên trong pin"
+    ],
+    answer: 0,
+    hints: [
+      "Xác định dữ kiện: Quy ước chiều dòng điện.",
+      "Lập luận: Chiều quy ước từ cực (+) → dây dẫn → thiết bị → cực (-).",
+      "Kiểm tra: Đáp án 1.",
+      "Kết luận: Cực dương sang cực âm."
+    ],
+    solution: "Quy ước chiều dòng điện đi từ cực dương qua dây dẫn và các dụng cụ điện tới cực âm của nguồn điện."
+  },
+  {
+    id: "lex-67", topicKey: "dien-hoc", chapter: "Chương 5: Khối lượng riêng, Moment lực & Điện học",
+    level: "Vận dụng", type: "Điền vào chỗ trống",
+    question: "Một ampe kế chỉ giá trị cường độ dòng điện là $0{,}45\\text{ A}$. Đổi sang đơn vị miliampe (mA), giá trị này bằng ____ mA.",
+    answerText: "450",
+    accepts: ["450", "450 mA"],
+    hints: [
+      "Xác định dữ kiện: $I = 0{,}45\\text{ A}$.",
+      "Chọn hệ số đổi: $1\\text{ A} = 1000\\text{ mA}$.",
+      "Thay số: $0{,}45 \\cdot 1000 = 450$.",
+      "Kiểm tra đơn vị: mA.",
+      "Kết luận: 450 mA."
+    ],
+    solution: "$0{,}45\\text{ A} = 0{,}45 \\cdot 1000 = 450\\text{ mA}$."
+  },
+  {
+    id: "lex-68", topicKey: "dien-hoc", chapter: "Chương 5: Khối lượng riêng, Moment lực & Điện học",
+    level: "Thông hiểu", type: "Trắc nghiệm",
+    question: "Để đo hiệu điện thế giữa hai đầu một bóng đèn đang sáng, ta phải mắc Vôn kế như thế nào?",
+    options: [
+      "Mắc song song với hai đầu bóng đèn",
+      "Mắc nối tiếp với bóng đèn",
+      "Chỉ chạm một đầu dây vào cực âm",
+      "Nối tắt hai cực của pin bằng dây đồng"
+    ],
+    answer: 0,
+    hints: [
+      "Xác định dụng cụ: Vôn kế đo hiệu điện thế.",
+      "Lập luận: Vôn kế mắc song song với đoạn mạch cần đo (chốt + về phía cực dương nguồn).",
+      "Kiểm tra: Đáp án 1.",
+      "Kết luận: Mắc song song."
+    ],
+    solution: "Vôn kế được mắc song song vào hai điểm cần đo hiệu điện thế (chốt + nối về phía cực dương nguồn điện)."
   }
 ];

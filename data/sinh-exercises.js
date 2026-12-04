@@ -1069,5 +1069,72 @@ window.SINH8_DATA.exercises = [
       "Kết luận: Tổng hợp thành đoạn văn mạch lạc."
     ],
     solution: "Để phòng chống cận thị học đường, học sinh cần ngồi học thẳng lưng nơi đủ ánh sáng và giữ khoảng cách từ mắt đến sách vở khoảng 30–35 cm. Khi sử dụng máy tính hoặc điện thoại, nên áp dụng quy tắc 20-20-20 để mắt được thư giãn, tránh điều tiết quá lâu. Ngoài ra cần bổ sung thực phẩm giàu vitamin A (cà rốt, bí đỏ, cá) và khám mắt định kỳ."
+  },
+  {
+    id: "sex-63", topicKey: "sinh-thai", chapter: "Chương 6: Sinh vật và Môi trường",
+    level: "Nhận biết", type: "Trắc nghiệm",
+    question: "Nhóm nhân tố nào sau đây thuộc <strong>nhân tố sinh thái vô sinh</strong>?",
+    options: [
+      "Ánh sáng, nhiệt độ, độ ẩm và không khí",
+      "Vi khuẩn phân giải và nấm đất",
+      "Động vật ăn cỏ và động vật ăn thịt",
+      "Con người và cây xanh"
+    ],
+    answer: 0,
+    hints: [
+      "Xác định khái niệm: Nhân tố vô sinh là các yếu tố không sống của môi trường.",
+      "Chọn đáp án: Ánh sáng, nhiệt độ, độ ẩm, không khí.",
+      "Kết luận: Đáp án 1."
+    ],
+    solution: "Ánh sáng, nhiệt độ, độ ẩm và không khí là các yếu tố không sống (nhân tố vô sinh)."
+  },
+  {
+    id: "sex-64", topicKey: "sinh-thai", chapter: "Chương 6: Sinh vật và Môi trường",
+    level: "Thông hiểu", type: "Trắc nghiệm",
+    question: "Điểm khác biệt cơ bản giữa <strong>quần thể sinh vật</strong> và <strong>quần xã sinh vật</strong> là gì?",
+    options: [
+      "Quần thể gồm các cá thể cùng một loài; quần xã gồm nhiều quần thể thuộc các loài khác nhau cùng chung sống",
+      "Quần thể chỉ sống dưới nước, quần xã chỉ sống trên cạn",
+      "Quần thể có nhiều loài hơn quần xã",
+      "Cả hai đều chỉ gồm một cá thể duy nhất"
+    ],
+    answer: 0,
+    hints: [
+      "Xác định khái niệm: Quần thể = 1 loài; Quần xã = nhiều loài.",
+      "Chọn đáp án: Đáp án 1.",
+      "Kết luận: Chính xác."
+    ],
+    solution: "Quần thể sinh vật tập hợp các cá thể cùng loài, còn quần xã sinh vật tập hợp nhiều quần thể thuộc các loài khác nhau."
+  },
+  {
+    id: "sex-65", topicKey: "sinh-thai", chapter: "Chương 6: Sinh vật và Môi trường",
+    level: "Vận dụng", type: "Trắc nghiệm",
+    question: "Trong một hệ sinh thái đồng cỏ có chuỗi thức ăn: <em>Cỏ → Sâu → Chim sâu → Rắn</em>. Nếu con người dùng thuốc trừ sâu tiêu diệt toàn bộ sâu, điều gì sẽ xảy ra trước tiên?",
+    options: [
+      "Chim sâu thiếu nguồn thức ăn nên số lượng giảm mạnh, ảnh hưởng đến cả chuỗi thức ăn",
+      "Chim sâu tăng số lượng đột biến",
+      "Cỏ chết sạch ngay lập tức",
+      "Rắn chuyển sang ăn cỏ"
+    ],
+    answer: 0,
+    hints: [
+      "Xác định mắt xích: Chim sâu ăn sâu.",
+      "Lập luận: Mất mắt xích 'Sâu' làm chim sâu mất nguồn thức ăn trực tiếp → giảm số lượng.",
+      "Kết luận: Đáp án 1."
+    ],
+    solution: "Khi mất mắt xích sâu, chim sâu thiếu thức ăn trực tiếp nên số lượng suy giảm, kéo theo mất cân bằng hệ sinh thái."
+  },
+  {
+    id: "sex-66", topicKey: "sinh-thai", chapter: "Chương 6: Sinh vật và Môi trường",
+    level: "Thông hiểu", type: "Điền vào chỗ trống",
+    question: "Trong hệ sinh thái, nhóm sinh vật gồm vi khuẩn và nấm có vai trò phân hủy xác chết, chất thải của sinh vật khác thành chất vô cơ trả lại môi trường gọi là sinh vật ____.",
+    answerText: "phân giải",
+    accepts: ["phân giải", "sinh vật phân giải"],
+    hints: [
+      "Xác định vai trò: Phân hủy chất hữu cơ thành chất vô cơ.",
+      "Chọn thuật ngữ: Sinh vật phân giải.",
+      "Kết luận: phân giải."
+    ],
+    solution: "Vi khuẩn và nấm đóng vai trò là <strong>sinh vật phân giải</strong> trong hệ sinh thái."
   }
 ];

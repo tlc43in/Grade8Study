@@ -1,4 +1,4 @@
-const CACHE_NAME = "studyai-grade8-1.1.0-b7be824e";
+const CACHE_NAME = "studyai-grade8-1.1.0-5465b0c3";
 
 const CORE_ASSETS = [
   "./",

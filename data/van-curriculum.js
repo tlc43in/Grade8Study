@@ -242,7 +242,7 @@ window.VAN8_DATA.curriculum = [
         simpleExplain: "Từ tượng hình vẽ ra hình ảnh trong đầu (như 'lẻo khẻo'), từ tượng thanh bắt chước âm thanh (như 'ào ào'). Nói quá là phóng đại cho ấn tượng, còn nói giảm là nói khéo cho đỡ đau lòng.",
         advancedAnalysis: "Trong văn bản văn học, từ tượng hình/tượng thanh thường đi cùng phép điệp và nhân hóa tạo nhịp điệu riêng cho câu văn.",
         quickCheck: {
-          question: "Trong câu <em>'Tiếng suối trong như tiếng hát xa / Trăng lồng cổ thụ bóng lồng hoa'</em>, từ nào sau đây là từ tượng thanh? (Hoặc xét: <em>'Mưa rơi lộp độp trên mái tôn'</em> — từ tượng thanh là:)",
+          question: "Trong câu <em>'Mưa rơi lộp độp trên mái tôn'</em>, từ nào là từ tượng thanh?",
           options: ["lộp độp", "mái tôn", "rơi", "trên"],
           answerIndex: 0,
           explain: "'lộp độp' mô phỏng âm thanh của hạt mưa rơi xuống mái tôn."

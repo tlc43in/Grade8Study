@@ -144,7 +144,7 @@ window.MATH8_DATA.advanced = {
       title: "Hệ số bất định cho đa thức bậc 4",
       question: "Phân tích $x^4 - 6x^3 + 11x^2 - 6x + 1$ thành nhân tử.",
       hint: "Nhẩm nghiệm hoặc viết dưới dạng $(x^2 + ax + 1)(x^2 + bx + 1)$ hoặc $(x^2 + ax - 1)(x^2 + bx - 1)$.",
-      solution: "Thử $(x^2 + ax - 1)(x^2 + bx - 1) = x^4 + (a+b)x^3 + (ab-2)x^2 - (a+b)x + 1$. So sánh hệ số: $a+b=-6$ (không khớp $-6x$ vì $-(a+b)=+6$). Thử $(x^2+ax+1)(x^2+bx+1) \\Rightarrow a+b=-6, ab+2=11 \\Rightarrow ab=9 \\Rightarrow a=b=-3$. Vậy $(x^2-3x+1)^2$.",
+      solution: "Đặt nhân tử dạng $(x^2 + ax + 1)(x^2 + bx + 1) = x^4 + (a+b)x^3 + (ab+2)x^2 + (a+b)x + 1$. Đồng nhất hệ số với đa thức đã cho, ta có $a + b = -6$ và $ab + 2 = 11 \\Rightarrow ab = 9$. Suy ra $a = b = -3$. Vậy đa thức phân tích thành $(x^2 - 3x + 1)^2$.",
       techniqueNote: "Phương pháp hệ số bất định rất mạnh cho đa thức bậc 4 không có nghiệm hữu tỉ."
     },
     {
@@ -462,9 +462,9 @@ window.MATH8_DATA.advanced = {
     {
       id: "adv-bdt-10", topicId: "bdt", level: 5,
       title: "BĐT hoán vị vòng quanh có điều kiện",
-      question: "Cho $a, b, c > 0$ thỏa mãn $ab + bc + ca = 3$. Chứng minh $\\frac{1}{1+a^2} + \\frac{1}{1+b^2} + \\frac{1}{1+c^2} \\ge \\frac{3}{2}$? (Lưu ý: thử $a=b=c=1$ cho $3/2$, thử $a,b \\to 0$ thì không thỏa $ab+bc+ca=3$, thử $c \\to \\infty, a=b$ nhỏ: $a^2 + 2ac = 3 \\Rightarrow 1 + 1 + 0 = 2 > 3/2$! Vậy BĐT đúng!).",
-      hint: "Dùng $\\frac{1}{1+a^2} = 1 - \\frac{a^2}{1+a^2}$ hoặc quy đồng trực tiếp.",
-      solution: "Đặt $ab+bc+ca=3$. Quy đồng hoặc dùng đánh giá: $\\frac{1}{1+a^2} + \\frac{1}{1+b^2} \\ge \\frac{2}{1+ab}$ khi $ab \\le 1$. Nếu không, biến đổi tương đương $(a-b)^2$ để chứng minh.",
+      question: "Cho $a, b, c > 0$ thỏa mãn $ab + bc + ca = 3$. Chứng minh $\\frac{1}{1+a^2} + \\frac{1}{1+b^2} + \\frac{1}{1+c^2} \\ge \\frac{3}{2}$.",
+      hint: "Vì $ab+bc+ca=3$ nên tồn tại hai số có tích $\\ge 1$, giả sử $ab \\ge 1$; dùng $\\frac{1}{1+a^2} + \\frac{1}{1+b^2} \\ge \\frac{2}{1+ab}$.",
+      solution: "Vì $ab + bc + ca = 3$ nên không thể có cả $ab, bc, ca < 1$; giả sử $ab \\ge 1$ (đặt $t = ab$, suy ra $1 \\le t < 3$). Ta có $\\frac{1}{1+a^2} + \\frac{1}{1+b^2} - \\frac{2}{1+ab} = \\frac{(ab-1)(a-b)^2}{(1+a^2)(1+b^2)(1+ab)} \\ge 0 \\Rightarrow \\frac{1}{1+a^2} + \\frac{1}{1+b^2} \\ge \\frac{2}{1+t}$. Mặt khác $c(a+b) = 3 - t$ và $a+b \\ge 2\\sqrt{t}$ nên $c \\le \\frac{3-t}{2\\sqrt{t}} \\Rightarrow \\frac{1}{1+c^2} \\ge \\frac{4t}{t^2 - 2t + 9}$. Khi đó $\\frac{2}{1+t} + \\frac{4t}{t^2 - 2t + 9} - \\frac{3}{2} = \\frac{3(t-1)^2(3-t)}{2(1+t)(t^2 - 2t + 9)} \\ge 0$. Vậy BĐT được chứng minh, dấu '=' xảy ra khi $a = b = c = 1$.",
       techniqueNote: "Kiểm tra điều kiện biên trước khi áp dụng BĐT phụ."
     },
     {
@@ -564,8 +564,8 @@ window.MATH8_DATA.advanced = {
     {
       id: "adv-ct-09", topicId: "cuc-tri", level: 5,
       title: "GTNN biểu thức đối xứng 3 biến",
-      question: "Cho $a, b, c > 0$ và $a + b + c = 3$. Tìm GTNN của $P = a^2 + b^2 + c^2 + \\frac{ab+bc+ca}{a^2b + b^2c + c^2a}$? (Biến thể chuẩn: $P = a^2+b^2+c^2 + \\frac{3}{abc}$).",
-      hint: "Với $P = a^2+b^2+c^2 + \\frac{3}{abc}$: dùng $a^2+b^2+c^2 \\ge 3$ và $abc \\le 1$.",
+      question: "Cho $a, b, c > 0$ và $a + b + c = 3$. Tìm GTNN của $P = a^2 + b^2 + c^2 + \\frac{3}{abc}$.",
+      hint: "Dùng đánh giá $a^2+b^2+c^2 \\ge \\frac{(a+b+c)^2}{3}$ và $abc \\le \\left(\\frac{a+b+c}{3}\\right)^3$.",
       solution: "Vì $a+b+c=3 \\Rightarrow a^2+b^2+c^2 \\ge \\frac{(a+b+c)^2}{3} = 3$ và $abc \\le \\left(\\frac{a+b+c}{3}\\right)^3 = 1 \\Rightarrow \\frac{3}{abc} \\ge 3$. Vậy $P \\ge 6$, dấu '=' tại $a=b=c=1$.",
       techniqueNote: "Đánh giá độc lập từng thành phần cùng đạt dấu '=' tại $a=b=c=1$."
     },
@@ -574,7 +574,7 @@ window.MATH8_DATA.advanced = {
       title: "Cực trị hình học trên hình vuông",
       question: "Cho hình vuông $ABCD$ cạnh $a$. Điểm $M$ di động trên $BC$, $N$ trên $CD$ sao cho $\\widehat{MAN} = 45^\\circ$. Tìm GTNN của diện tích $\\triangle AMN$.",
       hint: "Trên tia đối $CB$ lấy $E$ sao cho $BE = DN$, chứng minh $\\triangle ABE = \\triangle ADN$ và $\\triangle AEM = \\triangle ANM$.",
-      solution: "$S_{AMN} = S_{AEM} = \\frac{1}{2} a \\cdot EM = \\frac{1}{2} a (BM + DN)$. Đặt $CM = x, CN = y$, ta có $MN = BM+DN = 2a - x - y$ và $x^2+y^2 = (2a-x-y)^2$. Dùng BĐT chứng minh $MN \\ge 2(\\sqrt{2}-1)a \\Rightarrow \\min S_{AMN} = (\\sqrt{2}-1)a^2$.",
+      solution: "Trên tia đối của tia $CB$ lấy điểm $E$ sao cho $BE = DN$. Xét $\\triangle ABE$ và $\\triangle ADN$ có $AB = AD$, $\\widehat{ABE} = \\widehat{ADN} = 90^\\circ$, $BE = DN \\Rightarrow \\triangle ABE = \\triangle ADN$ (c.g.c), suy ra $AE = AN$ và $\\widehat{BAE} = \\widehat{DAN}$. Do đó $\\widehat{EAM} = \\widehat{EAB} + \\widehat{BAM} = \\widehat{DAN} + \\widehat{BAM} = 90^\\circ - 45^\\circ = 45^\\circ = \\widehat{NAM}$. Suy ra $\\triangle AEM = \\triangle ANM$ (c.g.c), nên $MN = EM = BM + DN$ và $S_{AMN} = S_{AEM} = \\frac{1}{2}a \\cdot MN$. Đặt $CM = x, CN = y$ ($0 < x, y < a$), ta có $MN = BM + DN = 2a - (x+y)$ và $MN^2 = x^2 + y^2 \\ge \\frac{(x+y)^2}{2} = \\frac{(2a - MN)^2}{2} \\Rightarrow MN\\sqrt{2} \\ge 2a - MN \\Rightarrow MN \\ge 2(\\sqrt{2}-1)a$. Vậy $\\min S_{AMN} = \\frac{1}{2}a \\cdot 2(\\sqrt{2}-1)a = (\\sqrt{2}-1)a^2$, đạt được khi $BM = DN = (\\sqrt{2}-1)a$.",
       techniqueNote: "Kỹ thuật quay hình (dựng tam giác phụ bằng nhau) biến đổi góc $45^\\circ$."
     },
     {

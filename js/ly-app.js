@@ -3,7 +3,8 @@
     "co-hoc": "Cơ học (Chuyển động, Vận tốc, Lực)",
     "ap-suat": "Áp suất & Lực đẩy Ác-si-mét",
     "cong-co-nang": "Công, Công suất & Cơ năng",
-    "nhiet-hoc": "Nhiệt học & Thực hành"
+    "nhiet-hoc": "Nhiệt học & Thực hành",
+    "dien-hoc": "Khối lượng riêng, Moment lực & Điện học"
   };
 
   let selectedLessonId = null;
