@@ -3,125 +3,76 @@ window.VAN8_DATA = window.VAN8_DATA || {};
 window.VAN8_DATA.exercises = [
   // === NHẬN BIẾT (14 bài) ===
   {
-    id: "vex-01", topicKey: "doc-hieu", chapter: "Chương 1: Truyện hiện đại",
-    level: "Nhận biết", type: "Trắc nghiệm đọc hiểu",
-    question: "Tác giả của truyện ngắn <em>Tôi đi học</em> là ai?",
-    options: ["Thanh Tịnh", "Nguyên Hồng", "Nam Cao", "Ngô Tất Tố"],
+    id: "vex-01", topicKey: "doc-hieu", chapter: "Chương 1: Câu chuyện lịch sử & Truyện (KNTT)",
+    level: "Nhận biết", type: "Trắc nghiệm",
+    question: "Tác giả của tiểu thuyết lịch sử <em>Lá cờ thêu sáu chữ vàng</em> là ai?",
+    options: ["Nguyễn Huy Tưởng", "Ngô Tất Tố", "Nam Cao", "Tô Hoài"],
     answer: 0,
-    hints: [
-      "Xác định yêu cầu: Tìm tên tác giả truyện ngắn 'Tôi đi học'.",
-      "Tìm dẫn chứng: Nhớ lại phần giới thiệu tác giả – tác phẩm Bài 1.",
-      "Chọn ý chính: Tác giả nổi tiếng với tập truyện ngắn 'Quê mẹ' (1941).",
-      "Diễn đạt: Thanh Tịnh là tác giả của 'Tôi đi học'.",
-      "Kiểm tra lại: Nguyên Hồng viết 'Trong lòng mẹ', Nam Cao viết 'Lão Hạc', Ngô Tất Tố viết 'Tắt đèn'."
-    ],
-    solution: "Thanh Tịnh là tác giả của truyện ngắn <em>Tôi đi học</em> (in trong tập <em>Quê mẹ</em>, 1941).",
-    similarGroup: "author-match"
+    hints: ["Nhà văn nổi tiếng viết truyện lịch sử về thiếu niên anh hùng Trần Quốc Toản.", "Nguyễn Huy Tưởng."],
+    solution: "Nguyễn Huy Tưởng là tác giả của tác phẩm lịch sử <em>Lá cờ thêu sáu chữ vàng</em>."
   },
   {
-    id: "vex-02", topicKey: "doc-hieu", chapter: "Chương 1: Truyện hiện đại",
-    level: "Nhận biết", type: "Trắc nghiệm đọc hiểu",
-    question: "Đoạn trích <em>Trong lòng mẹ</em> được rút ra từ tác phẩm nào của Nguyên Hồng?",
-    options: ["Hồi ký <em>Những ngày thơ ấu</em>", "Tiểu thuyết <em>Tắt đèn</em>", "Truyện ngắn <em>Lão Hạc</em>", "Tập thơ <em>Từ ấy</em>"],
+    id: "vex-02", topicKey: "doc-hieu", chapter: "Chương 1: Câu chuyện lịch sử & Truyện (KNTT)",
+    level: "Nhận biết", type: "Trắc nghiệm",
+    question: "Đoạn trích <em>Quang Trung đại phá quân Thanh</em> được rút ra từ tác phẩm nào?",
+    options: ["Hoàng Lê nhất thống chí (Ngô gia văn phái)", "Truyện Kiều", "Dế Mèn phiêu lưu ký", "Bình Ngô đại cáo"],
     answer: 0,
-    hints: [
-      "Xác định yêu cầu: Tìm xuất xứ đoạn trích 'Trong lòng mẹ'.",
-      "Tìm dẫn chứng: Chương IV tác phẩm hồi ký viết năm 1938.",
-      "Chọn ý chính: 'Những ngày thơ ấu'.",
-      "Diễn đạt: Đoạn trích nằm ở chương IV hồi ký 'Những ngày thơ ấu'.",
-      "Kiểm tra lại: Khớp hoàn toàn với tiểu sử văn bản."
-    ],
-    solution: "<em>Trong lòng mẹ</em> trích chương IV hồi ký <em>Những ngày thơ ấu</em> của Nguyên Hồng."
+    hints: ["Tiểu thuyết lịch sử viết bằng chữ Hán vào cuối thời Lê.", "Hoàng Lê nhất thống chí."],
+    solution: "<em>Quang Trung đại phá quân Thanh</em> trích hồi 14 tác phẩm <em>Hoàng Lê nhất thống chí</em>."
   },
   {
-    id: "vex-03", topicKey: "doc-hieu", chapter: "Chương 1: Truyện hiện đại",
+    id: "vex-03", topicKey: "doc-hieu", chapter: "Chương 1: Câu chuyện lịch sử & Truyện (KNTT)",
     level: "Nhận biết", type: "Đúng/sai",
-    question: "Khẳng định sau đúng hay sai? Nhân vật chị Dậu trong đoạn trích <em>Tức nước vỡ bờ</em> từ đầu đến cuối chỉ biết nhẫn nhục chịu đựng, không hề phản kháng.",
+    question: "Khẳng định sau đúng hay sai? Trong truyện ngắn <em>Chiếc lá cuối cùng</em> (O. Hen-ri), chiếc lá thường xuân cuối cùng trên tường là chiếc lá thật còn sót lại qua đêm bão.",
     options: ["Đúng", "Sai"],
     answer: 1,
-    hints: [
-      "Xác định yêu cầu: Kiểm tra diễn biến tâm lý, hành động của chị Dậu.",
-      "Tìm dẫn chứng: Đoạn chị Dậu quát 'Mày trói ngay chồng bà đi, bà cho mày xem!' và quật ngã tên cai lệ.",
-      "Chọn ý chính: Chị Dậu có sự chuyển biến từ nhẫn nhục sang vùng lên phản kháng mạnh mẽ.",
-      "Diễn đạt: Khẳng định trên là Sai.",
-      "Kiểm tra lại: Tên đoạn trích 'Tức nước vỡ bờ' cũng nói lên sự phản kháng tất yếu."
-    ],
-    solution: "Sai. Ban đầu chị Dậu nhẫn nhục van xin, nhưng khi cai lệ xông vào đánh trói anh Dậu, chị đã vùng lên đánh ngã cả cai lệ và người nhà lí trưởng."
+    hints: ["Cụ họa sĩ già Bơ-men đã làm gì trong đêm mưa tuyết?", "Đó là chiếc lá do cụ Bơ-men vẽ lên tường."],
+    solution: "Sai. Chiếc lá cuối cùng đó là bức vẽ tuyệt tác của cụ Bơ-men nhằm giữ lại hi vọng sống cho Giôn-xi."
   },
   {
-    id: "vex-04", topicKey: "doc-hieu", chapter: "Chương 1: Truyện hiện đại",
-    level: "Nhận biết", type: "Điền vào chỗ trống",
-    question: "Trong truyện ngắn <em>Lão Hạc</em>, con chó mà lão Hạc hết mực yêu quý nhưng đành phải bán đi tên là ____.",
-    answerText: "cậu vàng",
-    accepts: ["cậu vàng", "vàng", "con vàng"],
-    hints: [
-      "Xác định yêu cầu: Tên chú chó của Lão Hạc.",
-      "Tìm dẫn chứng: Lão Hạc gọi nó thân mật như con cháu trong nhà.",
-      "Chọn ý chính: Cậu Vàng.",
-      "Diễn đạt: Điền 'Cậu Vàng'.",
-      "Kiểm tra lại: Chính xác theo văn bản Nam Cao."
-    ],
-    solution: "Lão Hạc gọi chú chó là <strong>Cậu Vàng</strong> (kỷ vật của người con trai đi đồn điền cao su để lại)."
+    id: "vex-04", topicKey: "doc-hieu", chapter: "Chương 1: Câu chuyện lịch sử & Truyện (KNTT)",
+    level: "Thông hiểu", type: "Điền vào chỗ trống",
+    question: "Trong tác phẩm <em>Mắt sói</em> (Đa-ni-en Pen-nắc), cậu bé có ánh nhìn đồng cảm sâu sắc với con sói Lam tên là ____.",
+    answerText: "Phi Châu",
+    accepts: ["Phi Châu", "phi châu"],
+    hints: ["Tên cậu bé trùng với tên một châu lục.", "Phi Châu."],
+    solution: "Cậu bé tên là <strong>Phi Châu</strong>."
   },
   {
-    id: "vex-05", topicKey: "doc-hieu", chapter: "Chương 2: Thơ trữ tình",
-    level: "Nhận biết", type: "Trắc nghiệm đọc hiểu",
-    question: "Bài thơ <em>Đập đá ở Côn Lôn</em> của Phan Châu Trinh được viết theo thể thơ nào?",
-    options: ["Thất ngôn bát cú Đường luật", "Lục bát", "Ngũ ngôn", "Thơ 8 chữ"],
+    id: "vex-05", topicKey: "tho-ca", chapter: "Chương 2: Thơ Đường luật & Hiện đại (KNTT)",
+    level: "Nhận biết", type: "Trắc nghiệm",
+    question: "Bài thơ <em>Thu điếu</em> của Nguyễn Khuyến và <em>Qua Đèo Ngang</em> của Bà Huyện Thanh Quan được viết theo thể thơ nào?",
+    options: ["Thất ngôn bát cú Đường luật", "Lục bát", "Song thất lục bát", "Thơ tự do"],
     answer: 0,
-    hints: [
-      "Xác định yêu cầu: Xác định thể thơ bài 'Đập đá ở Côn Lôn'.",
-      "Tìm dẫn chứng: Đếm số câu (8 câu) và số chữ mỗi câu (7 chữ).",
-      "Chọn ý chính: Thất ngôn bát cú Đường luật.",
-      "Diễn đạt: Thể thất ngôn bát cú Đường luật.",
-      "Kiểm tra lại: Bài thơ có cấu trúc Đề – Thực – Luận – Kết chuẩn Đường luật."
-    ],
-    solution: "Bài thơ gồm 8 câu, mỗi câu 7 chữ theo niêm luật Đường luật → Thể thất ngôn bát cú Đường luật."
+    hints: ["Mỗi bài gồm 8 câu, mỗi câu 7 chữ.", "Thất ngôn bát cú Đường luật."],
+    solution: "Cả hai bài thơ đều viết theo thể thất ngôn bát cú Đường luật."
   },
   {
-    id: "vex-06", topicKey: "doc-hieu", chapter: "Chương 2: Thơ trữ tình",
-    level: "Nhận biết", type: "Trắc nghiệm đọc hiểu",
-    question: "Bài thơ <em>Ông đồ</em> của Vũ Đình Liên gắn liền với hình ảnh mùa nào trong năm?",
-    options: ["Mùa xuân (mỗi độ hoa đào nở, dịp Tết)", "Mùa hạ (tiếng ve kêu)", "Mùa thu (trăng rằm)", "Mùa đông giá rét"],
+    id: "vex-06", topicKey: "tho-ca", chapter: "Chương 2: Thơ Đường luật & Hiện đại (KNTT)",
+    level: "Nhận biết", type: "Trắc nghiệm",
+    question: "Bài thơ <em>Bếp lửa</em> của Bằng Việt gắn liền với tình cảm sâu nặng giữa nhân vật 'cháu' với ai?",
+    options: ["Người bà tần tảo, giàu đức hi sinh", "Người bạn cùng lớp", "Người lính biên phòng", "Người thầy giáo cũ"],
     answer: 0,
-    hints: [
-      "Xác định yêu cầu: Tìm thời điểm xuất hiện của ông đồ.",
-      "Tìm dẫn chứng: Câu mở đầu 'Mỗi năm hoa đào nở / Lại thấy ông đồ già'.",
-      "Chọn ý chính: Mùa xuân (dịp Tết cổ truyền).",
-      "Diễn đạt: Hoa đào nở báo hiệu mùa xuân.",
-      "Kiểm tra lại: Rõ ràng theo hai câu thơ đầu."
-    ],
-    solution: "Hình ảnh 'hoa đào nở' gợi không khí mùa xuân, dịp Tết cổ truyền."
+    hints: ["'Nhóm bếp lửa nghĩ thương bà khó nhọc...'", "Người bà."],
+    solution: "<em>Bếp lửa</em> ca ngợi tình bà cháu thiêng liêng và đức hi sinh thầm lặng của người bà."
   },
   {
-    id: "vex-07", topicKey: "doc-hieu", chapter: "Chương 3: Nghị luận & Thông tin",
-    level: "Nhận biết", type: "Trắc nghiệm đọc hiểu",
-    question: "<em>Chiếu dời đô</em> được Lý Công Uẩn ban hành vào năm nào để dời đô từ Hoa Lư về thành Đại La?",
-    options: ["Năm 1010", "Năm 1077", "Năm 1285", "Năm 1428"],
+    id: "vex-07", topicKey: "nghi-luan-thong-tin", chapter: "Chương 3: Nghị luận & Thông tin (KNTT)",
+    level: "Nhận biết", type: "Trắc nghiệm",
+    question: "Tác phẩm <em>Hịch tướng sĩ</em> do danh tướng nào soạn thảo trước cuộc kháng chiến chống quân Nguyên Mông lần thứ hai (1285)?",
+    options: ["Trần Quốc Tuấn (Trần Hưng Đạo)", "Lý Thường Kiệt", "Nguyễn Trãi", "Lê Lợi"],
     answer: 0,
-    hints: [
-      "Xác định yêu cầu: Năm ban hành Chiếu dời đô.",
-      "Tìm dẫn chứng: Sự kiện dời đô về Thăng Long (Hà Nội) đầu thời Lý.",
-      "Chọn ý chính: Năm 1010.",
-      "Diễn đạt: Năm 1010 (Canh Tuất).",
-      "Kiểm tra lại: 1428 là năm của Bình Ngô đại cáo."
-    ],
-    solution: "Năm 1010, vua Lý Thái Tổ (Lý Công Uẩn) ban hành <em>Chiếu dời đô</em>."
+    hints: ["Vị Quốc công tiết chế chỉ huy quân dân nhà Trần.", "Trần Quốc Tuấn."],
+    solution: "Trần Quốc Tuấn (Hưng Đạo Vương) viết <em>Hịch tướng sĩ</em> để khích lệ tinh thần tướng sĩ."
   },
   {
-    id: "vex-08", topicKey: "doc-hieu", chapter: "Chương 3: Nghị luận & Thông tin",
+    id: "vex-08", topicKey: "nghi-luan-thong-tin", chapter: "Chương 3: Nghị luận & Thông tin (KNTT)",
     level: "Nhận biết", type: "Đúng/sai",
-    question: "Văn bản <em>Thông tin về Ngày Trái Đất năm 2000</em> chủ yếu kêu gọi mọi người hạn chế sử dụng bao bì ni-lông. Đúng hay sai?",
+    question: "Văn bản thông tin <em>Sao băng</em> giải thích sao băng là một ngôi sao thật bị rơi xuống Trái Đất. Đúng hay sai?",
     options: ["Đúng", "Sai"],
-    answer: 0,
-    hints: [
-      "Xác định yêu cầu: Kiểm tra nội dung chính của văn bản thông tin.",
-      "Tìm dẫn chứng: Thông điệp 'Một ngày không sử dụng bao bì ni-lông'.",
-      "Chọn ý chính: Đúng.",
-      "Diễn đạt: Đúng trọng tâm văn bản.",
-      "Kiểm tra lại: Chính xác."
-    ],
-    solution: "Đúng. Văn bản phân tích tác hại của bao bì ni-lông và kêu gọi giảm sử dụng để bảo vệ môi trường."
+    answer: 1,
+    hints: ["Theo khoa học thiên văn, sao băng là thiên thạch nhỏ bốc cháy trong khí quyển.", "Sai."],
+    solution: "Sai. Sao băng thực chất là các mảnh thiên thạch nhỏ bay vào khí quyển và bốc cháy do ma sát."
   },
   {
     id: "vex-09", topicKey: "tieng-viet", chapter: "Chương 4: Tiếng Việt",
@@ -221,64 +172,64 @@ window.VAN8_DATA.exercises = [
 
   // === THÔNG HIỂU (16 bài) ===
   {
-    id: "vex-15", topicKey: "doc-hieu", chapter: "Chương 1: Truyện hiện đại",
+    id: "vex-15", topicKey: "doc-hieu", chapter: "Chương 3: Nghị luận & Thông tin",
     level: "Thông hiểu", type: "Nối tác giả – tác phẩm – nội dung",
-    question: "Ghép đúng cặp Tác phẩm – Giá trị nội dung: Tác phẩm <em>Nước Đại Việt ta</em> (Nguyễn Trãi) có nội dung cốt lõi là:",
+    question: "Ghép đúng cặp Tác phẩm – Giá trị nội dung: Văn bản nghị luận <em>Tinh thần yêu nước của nhân dân ta</em> (Hồ Chí Minh) có nội dung cốt lõi là:",
     options: [
-      "Khẳng định chân lý độc lập dân tộc và tư tưởng nhân nghĩa",
-      "Kể lại buổi tựu trường đầu tiên của cậu bé",
-      "Miêu tả cảnh làng chài ra khơi đánh cá",
-      "Phản ánh cảnh tù đày ở Côn Lôn"
+      "Khẳng định lòng yêu nước là truyền thống quý báu, mạnh mẽ của dân tộc Việt Nam từ xưa đến nay",
+      "Kể lại trận chiến của cậu bé Trần Quốc Toản ở bến Bình Than",
+      "Miêu tả cảnh làng quê mùa thu yên tĩnh qua góc nhìn ao thu",
+      "Thuyết minh về nguyên nhân hình thành hiện tượng sao băng"
     ],
     answer: 0,
     hints: [
-      "Xác định yêu cầu: Nối đúng tác phẩm 'Nước Đại Việt ta' với nội dung.",
-      "Tìm dẫn chứng: Đoạn đầu 'Bình Ngô đại cáo'.",
-      "Chọn ý chính: Nhân nghĩa + Độc lập dân tộc.",
-      "Diễn đạt: Chân lý chủ quyền qua văn hiến, bờ cõi, phong tục, lịch sử.",
+      "Xác định yêu cầu: Nối đúng văn bản 'Tinh thần yêu nước của nhân dân ta' với nội dung.",
+      "Tìm dẫn chứng: 'Dân ta có một lòng nồng nàn yêu nước. Đó là một truyền thống quý báu của ta.'",
+      "Chọn ý chính: Khẳng định truyền thống yêu nước bất khuất của dân tộc.",
+      "Diễn đạt: Chứng minh qua lịch sử (Bà Trưng, Bà Triệu, Trần Hưng Đạo, Lê Lợi, Quang Trung...) và các tầng lớp nhân dân.",
       "Kiểm tra lại: Chính xác."
     ],
-    solution: "<em>Nước Đại Việt ta</em> khẳng định tư tưởng nhân nghĩa và chân lý độc lập dân tộc trên 5 phương diện."
+    solution: "<em>Tinh thần yêu nước của nhân dân ta</em> khẳng định lòng yêu nước nồng nàn là truyền thống quý báu và sức mạnh to lớn của dân tộc."
   },
   {
     id: "vex-16", topicKey: "doc-hieu", chapter: "Chương 1: Truyện hiện đại",
     level: "Thông hiểu", type: "Nối tác giả – tác phẩm – nội dung",
-    question: "Cặp nối nào sau đây ĐÚNG về tác giả và tác phẩm?",
+    question: "Cặp nối nào sau đây ĐÚNG về tác giả và tác phẩm trong chương trình Ngữ văn 8 Kết nối tri thức?",
     options: [
-      "Tế Hanh – <em>Quê hương</em>",
-      "Vũ Đình Liên – <em>Khi con tu hú</em>",
-      "Tố Hữu – <em>Ông đồ</em>",
-      "Phan Bội Châu – <em>Đập đá ở Côn Lôn</em>"
+      "Bằng Việt – <em>Bếp lửa</em>",
+      "Lưu Trọng Lư – <em>Thu điếu</em>",
+      "Nguyễn Khuyến – <em>Qua Đèo Ngang</em>",
+      "O. Hen-ri – <em>Mắt sói</em>"
     ],
     answer: 0,
     hints: [
       "Xác định yêu cầu: Kiểm tra từng cặp Tác giả – Tác phẩm.",
-      "Tìm dẫn chứng: 'Quê hương' của Tế Hanh; 'Ông đồ' của Vũ Đình Liên; 'Khi con tu hú' của Tố Hữu; 'Đập đá ở Côn Lôn' của Phan Châu Trinh.",
-      "Chọn ý chính: Tế Hanh – Quê hương.",
-      "Diễn đạt: Các đáp án còn lại bị tráo tên tác giả.",
+      "Tìm dẫn chứng: 'Bếp lửa' của Bằng Việt; 'Thu điếu' của Nguyễn Khuyến; 'Qua Đèo Ngang' của Bà Huyện Thanh Quan; 'Mắt sói' của Đa-ni-en Pen-nắc; 'Chiếc lá cuối cùng' của O. Hen-ri.",
+      "Chọn ý chính: Bằng Việt – Bếp lửa.",
+      "Diễn đạt: Các phương án còn lại bị tráo tên tác giả.",
       "Kiểm tra lại: Chính xác."
     ],
-    solution: "Đáp án đúng: <strong>Tế Hanh – Quê hương</strong>."
+    solution: "Đáp án đúng: <strong>Bằng Việt – Bếp lửa</strong>."
   },
   {
     id: "vex-17", topicKey: "doc-hieu", chapter: "Chương 2: Thơ trữ tình",
     level: "Thông hiểu", type: "Xác định biện pháp tu từ và tác dụng",
-    question: "Trong hai câu thơ: <em>'Cánh buồm giương to như mảnh hồn làng / Rướn thân trắng bao la thâu góp gió'</em> (Tế Hanh), tác dụng của phép so sánh và nhân hóa là gì?",
+    question: "Trong hai câu thơ bài <em>Thu điếu</em> (Nguyễn Khuyến): <em>'Tầng mây lơ lửng trời xanh ngắt / Ngõ trúc quanh co khách vắng teo'</em>, các từ láy <strong>lơ lửng, quanh co</strong> và cụm từ <strong>vắng teo</strong> góp phần gợi lên điều gì?",
     options: [
-      "Biến cánh buồm vô tri thành biểu tượng sống động, thiêng liêng mang linh hồn của cả làng chài",
-      "Chê trách con thuyền đi quá chậm trên biển",
-      "Chỉ tả kích thước thực tế của tấm vải buồm",
-      "Thể hiện nỗi buồn chia ly"
+      "Không gian thu cao rộng, tĩnh lặng, thanh sơ nhưng đượm nỗi cô đơn, vắng vẻ",
+      "Cảnh phố xá tấp nập, ồn ào người qua lại",
+      "Cơn bão lớn sắp ập đến vùng đồng bằng",
+      "Không khí lễ hội rộn ràng ngày mùa"
     ],
     answer: 0,
     hints: [
-      "Xác định yêu cầu: Phân tích tác dụng của 'như mảnh hồn làng' (so sánh) và 'rướn thân trắng... thâu góp gió' (nhân hóa).",
-      "Tìm dẫn chứng: Cánh buồm mang cả 'hồn làng', biết 'rướn thân'.",
-      "Chọn ý chính: Cánh buồm trở nên có hồn, thể hiện sức sống mạnh mẽ của làng chài.",
-      "Diễn đạt: Gắn hình ảnh vật thể với đời sống tinh thần quê hương.",
-      "Kiểm tra lại: Phù hợp tinh thần bài thơ Quê hương."
+      "Xác định yêu cầu: Cảm nhận giá trị biểu đạt của hình ảnh và từ láy trong hai câu luận bài 'Thu điếu'.",
+      "Tìm dẫn chứng: Bầu trời 'xanh ngắt', mây 'lơ lửng', ngõ trúc 'quanh co', 'khách vắng teo'.",
+      "Chọn ý chính: Vẻ đẹp tĩnh lặng, trong trẻo nhưng cô quạnh của làng quê Bắc Bộ.",
+      "Diễn đạt: Tả cảnh ngụ tình – ngoại cảnh tĩnh lặng phản chiếu tâm trạng trầm tư của nhà thơ.",
+      "Kiểm tra lại: Phù hợp tinh thần bài thơ Thu điếu."
     ],
-    solution: "Phép so sánh và nhân hóa giúp cánh buồm trở thành biểu tượng thiêng liêng, mang linh hồn và khát vọng vươn khơi của người dân chài."
+    solution: "Các từ láy và chi tiết đối xứng gợi không gian mùa thu đồng bằng Bắc Bộ trong trẻo, tĩnh mịch, đồng thời bộc lộ nỗi cô đơn sâu lắng của Nguyễn Khuyến."
   },
   {
     id: "vex-18", topicKey: "tieng-viet", chapter: "Chương 4: Tiếng Việt",
@@ -373,62 +324,62 @@ window.VAN8_DATA.exercises = [
   {
     id: "vex-23", topicKey: "doc-hieu", chapter: "Chương 1: Truyện hiện đại",
     level: "Thông hiểu", type: "Trắc nghiệm đọc hiểu",
-    question: "Vì sao bà cô trong <em>Trong lòng mẹ</em> lại cười hỏi bé Hồng: <em>'Mày có muốn vào Thanh Hóa chơi với mẹ mày không?'</em>",
+    question: "Trong truyện ngắn <em>Chiếc lá cuối cùng</em> (O. Hen-ri), vì sao cụ Bơ-men lại lặng lẽ vẽ chiếc lá thường xuân lên bức tường gạch trong đêm mưa tuyết?",
     options: [
-      "Vì bà cô giả nhân giả nghĩa, cố tình khơi gợi nỗi đau để làm tổn thương bé Hồng",
-      "Vì bà cô thực sự thương bé Hồng và muốn mua vé tàu cho cháu",
-      "Vì bà cô chuẩn bị đi du lịch cùng mẹ bé Hồng",
-      "Vì bé Hồng nhờ bà cô hỏi hộ"
+      "Vì cụ thương Giôn-xi đang tuyệt vọng và muốn giữ lại cho cô niềm tin, hi vọng sống",
+      "Vì cụ muốn bán bức tranh đó lấy tiền trả nợ",
+      "Vì Xiu ra lệnh cho cụ phải vẽ ngay trong đêm",
+      "Vì cụ muốn thử nghiệm loại sơn mới mua"
     ],
     answer: 0,
     hints: [
-      "Xác định yêu cầu: Hiểu bản chất nhân vật người cô.",
-      "Tìm dẫn chứng: Giọng nói ngọt ngào nhưng ánh mắt 'long lanh chằm chặp nhìn tôi', sau đó lại nói xấu mẹ Hồng.",
-      "Chọn ý chính: Giả dối, cay nghiệt, muốn gieo rắc nghi ngờ.",
-      "Diễn đạt: Bé Hồng nhận ra ngay 'rắp tâm tanh bẩn' của cô.",
+      "Xác định yêu cầu: Hiểu động cơ cao đẹp đằng sau hành động của cụ Bơ-men.",
+      "Tìm dẫn chứng: Giôn-xi tin rằng khi chiếc lá cuối cùng rụng xuống thì cô cũng sẽ chết.",
+      "Chọn ý chính: Tình yêu thương và sự hi sinh thầm lặng để cứu sống Giôn-xi.",
+      "Diễn đạt: Chiếc lá vẽ trên tường trở thành 'kiệt tác' vì nó cứu sống một mạng người.",
       "Kiểm tra lại: Chính xác."
     ],
-    solution: "Bà cô cố tình tỏ vẻ quan tâm giả tạo để châm chọc nỗi đau mất cha, xa mẹ của bé Hồng."
+    solution: "Cụ Bơ-men bất chấp mưa tuyết giá rét để vẽ chiếc lá cuối cùng nhằm thắp lại niềm tin sống cho Giôn-xi, thể hiện tấm lòng nhân hậu và sự hi sinh cao cả."
   },
   {
     id: "vex-24", topicKey: "doc-hieu", chapter: "Chương 2: Thơ trữ tình",
     level: "Thông hiểu", type: "Trắc nghiệm đọc hiểu",
-    question: "Sự thay đổi ở cuối bài thơ <em>Ông đồ</em> ('Năm nay đào lại nở / Không thấy ông đồ xưa') nói lên điều gì?",
+    question: "Hai câu kết bài thơ <em>Thu điếu</em> (Nguyễn Khuyến): <em>'Tựa gối buông cần lâu chẳng được / Cá đâu đớp động dưới chân bèo'</em> thể hiện điều gì về tâm trạng nhân vật trữ tình?",
     options: [
-      "Nỗi xót xa trước sự mai một của chữ Nho và một nét đẹp văn hóa truyền thống",
-      "Ông đồ đã chuyển sang nghề bán hoa đào",
-      "Người dân không còn tổ chức Tết nữa",
-      "Hoa đào năm nay nở muộn hơn mọi năm"
+      "Tâm thế trầm tư, lặng lẽ, hướng nội; tiếng cá đớp mồi khẽ làm xao động mặt ao tĩnh lặng",
+      "Sự bực bội, nóng nảy vì cả buổi không câu được con cá nào",
+      "Niềm vui ồn ào khi bắt được mẻ cá lớn",
+      "Sự vội vã thu dọn đồ đạc để ra về"
     ],
     answer: 0,
     hints: [
-      "Xác định yêu cầu: Hiểu ý nghĩa hai khổ cuối bài thơ 'Ông đồ'.",
-      "Tìm dẫn chứng: Cảnh thiên nhiên vẫn tuần hoàn ('đào lại nở') nhưng con người vắng bóng ('không thấy ông đồ xưa').",
-      "Chọn ý chính: Nỗi ngậm ngùi trước sự tàn phai của giá trị văn hóa cũ.",
-      "Diễn đạt: Kết cấu đầu cuối tương ứng làm nổi bật sự đối lập.",
+      "Xác định yêu cầu: Hiểu nghệ thuật 'lấy động tả tĩnh' và tâm trạng nhà thơ ở hai câu kết.",
+      "Tìm dẫn chứng: Tư thế 'tựa gối buông cần lâu chẳng được' và âm thanh rất khẽ 'cá đâu đớp động'.",
+      "Chọn ý chính: Sự yên tĩnh tuyệt đối của không gian và nỗi ưu tư sâu kín của nhà thơ.",
+      "Diễn đạt: Đi câu cá thực chất là cái cớ để suy ngẫm trước cảnh thu.",
       "Kiểm tra lại: Chính xác."
     ],
-    solution: "Thiên nhiên vẫn lặp lại nhưng ông đồ bị lãng quên, gợi niềm thương cảm sâu sắc cho một giá trị văn hóa dần tàn phai."
+    solution: "Tiếng cá đớp động khẽ dưới chân bèo càng tô đậm sự tĩnh lặng của không gian và chiều sâu tâm trạng trầm tư, ưu ái của Nguyễn Khuyến."
   },
   {
     id: "vex-25", topicKey: "doc-hieu", chapter: "Chương 3: Nghị luận & Thông tin",
     level: "Thông hiểu", type: "Trắc nghiệm đọc hiểu",
-    question: "Trong <em>Chiếu dời đô</em>, Lý Công Uẩn nêu hai triều đại nhà Thương, nhà Chu ở Trung Quốc làm gì?",
+    question: "Trong <em>Hịch tướng sĩ</em>, Trần Quốc Tuấn nêu gương các trung thần nghĩa sĩ như Kỉ Tín, Do Vu, Dự Nhượng, Kính Đức... nhằm mục đích gì?",
     options: [
-      "Làm tiền lệ lịch sử chứng minh việc dời đô là hợp quy luật để mưu tính nghiệp lớn",
-      "Để khoe kiến thức lịch sử với thần dân",
-      "Để chê bai các vua đời trước",
-      "Để xin ý kiến sang Trung Quốc"
+      "Khích lệ lòng trung nghĩa, tinh thần sẵn sàng xả thân vì chủ tướng và đất nước của các tướng sĩ",
+      "Để khoe kiến thức sử sách Trung Quốc với triều đình",
+      "Để chê bai tài năng của các tướng sĩ nhà Trần",
+      "Để kể lại một câu chuyện giải trí trước giờ ra trận"
     ],
     answer: 0,
     hints: [
-      "Xác định yêu cầu: Xác định vai trò của dẫn chứng lịch sử trong văn nghị luận.",
-      "Tìm dẫn chứng: Nhà Thương 5 lần dời đô, nhà Chu 3 lần dời đô đều vì 'mưu toan nghiệp lớn'.",
-      "Chọn ý chính: Tạo cơ sở thuyết phục không thể bác bỏ.",
-      "Diễn đạt: Khẳng định dời đô là theo quy luật phát triển.",
+      "Xác định yêu cầu: Xác định vai trò của dẫn chứng lịch sử trong đoạn mở đầu 'Hịch tướng sĩ'.",
+      "Tìm dẫn chứng: Các trung thần xưa đều quên mình cứu chủ, lưu danh sử sách.",
+      "Chọn ý chính: Nêu gương sáng để khích lệ tinh thần trung quân ái quốc.",
+      "Diễn đạt: Tạo điểm tựa thuyết phục trước khi tố cáo tội ác giặc và phê phán thói hưởng lạc.",
       "Kiểm tra lại: Chính xác."
     ],
-    solution: "Nêu tiền lệ lịch sử nhằm tạo điểm tựa thuyết phục cho quyết định dời đô về Đại La."
+    solution: "Trần Quốc Tuấn nêu gương trung thần nghĩa sĩ xưa nhằm khơi dậy lòng tự trọng và ý chí sẵn sàng hi sinh vì nước ở các tướng sĩ."
   },
   {
     id: "vex-26", topicKey: "viet", chapter: "Chương 5: Thực hành viết",
@@ -513,22 +464,22 @@ window.VAN8_DATA.exercises = [
   {
     id: "vex-30", topicKey: "doc-hieu", chapter: "Chương 2: Thơ trữ tình",
     level: "Thông hiểu", type: "Trắc nghiệm đọc hiểu",
-    question: "Bài thơ <em>Khi con tu hú</em> của Tố Hữu được chia làm 2 phần rõ rệt: 6 câu đầu và 4 câu cuối. Sự chuyển biến giữa hai phần là gì?",
+    question: "Trong bài thơ <em>Bếp lửa</em> (Bằng Việt), mạch cảm xúc của nhân vật trữ tình 'cháu' vận động theo trình tự nào?",
     options: [
-      "Từ bức tranh mùa hè rực rỡ, tràn đầy sức sống ngoài trời sang tâm trạng uất ức, khao khát tự do trong phòng giam",
-      "Từ mùa đông sang mùa xuân",
-      "Từ cảnh biển sang cảnh núi rừng",
-      "Từ buồn bã sang thờ ơ"
+      "Từ hình ảnh bếp lửa gợi nhớ kỉ niệm tuổi thơ bên bà → hồi tưởng những năm tháng gian khổ → suy ngẫm về cuộc đời bà và lời tri ân",
+      "Từ cảnh mùa hè ngoài đồng → tâm trạng uất ức trong phòng giam",
+      "Từ cảnh chia tay ở sân ga → niềm vui ngày hội làng",
+      "Từ miêu tả phong cảnh biển → tả cảnh người dân chài đánh cá"
     ],
     answer: 0,
     hints: [
-      "Xác định yêu cầu: Nắm mạch cảm xúc bài thơ 'Khi con tu hú'.",
-      "Tìm dẫn chứng: 6 câu đầu tả lúa chiêm, ve ngân, diều sáo; 4 câu cuối 'Ta nghe hè dậy bên lòng / Mà chân muốn đạp tan phòng, hè ôi!'.",
-      "Chọn ý chính: Ngoại cảnh tự do đối lập nội tâm tù túng.",
-      "Diễn đạt: Càng cảm nhận thiên nhiên đẹp, người tù càng khao khát tự do.",
+      "Xác định yêu cầu: Nắm mạch cảm xúc bài thơ 'Bếp lửa' (Bằng Việt).",
+      "Tìm dẫn chứng: 'Một bếp lửa chờn vờn sương sớm...' → kí ức lên bốn, tám năm giặc đốt làng → 'Giờ cháu đã đi xa... Nhưng vẫn chẳng lúc nào quên nhắc nhở'.",
+      "Chọn ý chính: Từ hồi ức cụ thể đến suy ngẫm triết lí sâu sắc về tình bà cháu.",
+      "Diễn đạt: Bếp lửa vừa là hình ảnh thực vừa là biểu tượng tình bà ấm áp.",
       "Kiểm tra lại: Chính xác."
     ],
-    solution: "6 câu đầu là bức tranh mùa hè sống động; 4 câu cuối là tiếng lòng ngột ngạt và khát vọng đập tan xiềng xích của người chiến sĩ."
+    solution: "Mạch cảm xúc đi từ hiện tại (nhớ bếp lửa) → quá khứ (tuổi thơ sống cùng bà) → hiện tại (trưởng thành, suy ngẫm và tri ân)."
   },
 
   // === VẬN DỤNG & SỬA LỖI (16 bài) ===
@@ -537,20 +488,20 @@ window.VAN8_DATA.exercises = [
     level: "Vận dụng", type: "Trắc nghiệm đọc hiểu",
     question: "Câu nào dưới đây mắc lỗi <strong>thiếu chủ ngữ</strong>?",
     options: [
-      "Qua tác phẩm <em>Lão Hạc</em>, đã cho ta thấy tấm lòng nhân hậu của người nông dân.",
-      "Tác phẩm <em>Lão Hạc</em> đã cho ta thấy tấm lòng nhân hậu của người nông dân.",
-      "Qua tác phẩm <em>Lão Hạc</em>, Nam Cao đã khắc họa tấm lòng nhân hậu của người nông dân.",
-      "Người nông dân trong <em>Lão Hạc</em> rất giàu lòng tự trọng."
+      "Qua tác phẩm <em>Mắt sói</em>, đã cho ta thấy tình cảm gia đình thiêng liêng và sự đồng cảm giữa con người với thiên nhiên.",
+      "Tác phẩm <em>Mắt sói</em> đã cho ta thấy tình cảm gia đình thiêng liêng và sự đồng cảm giữa con người với thiên nhiên.",
+      "Qua tác phẩm <em>Mắt sói</em>, Đa-ni-en Pen-nắc đã gửi gắm thông điệp sâu sắc về tình bạn và thiên nhiên.",
+      "Cậu bé Phi Châu trong <em>Mắt sói</em> có khả năng lắng nghe câu chuyện bằng ánh mắt."
     ],
     answer: 0,
     hints: [
       "Xác định yêu cầu: Tìm câu sai ngữ pháp do thiếu Chủ ngữ.",
-      "Tìm dẫn chứng: 'Qua tác phẩm Lão Hạc' là trạng ngữ, phần sau bắt đầu ngay bằng động từ 'đã cho ta thấy' (thiếu ai/cái gì làm chủ ngữ).",
+      "Tìm dẫn chứng: 'Qua tác phẩm Mắt sói' là trạng ngữ, phần sau bắt đầu ngay bằng động từ 'đã cho ta thấy' (thiếu chủ ngữ).",
       "Chọn ý chính: Câu 1.",
       "Diễn đạt: Sửa bằng cách bỏ 'Qua' hoặc thêm chủ ngữ 'tác giả'.",
       "Kiểm tra lại: Ba câu còn lại đều đủ C–V."
     ],
-    solution: "Câu 1 thiếu chủ ngữ vì 'Qua tác phẩm Lão Hạc' là trạng ngữ, phía sau chưa có chủ ngữ."
+    solution: "Câu 1 thiếu chủ ngữ vì 'Qua tác phẩm Mắt sói' là trạng ngữ, phía sau chưa có chủ ngữ."
   },
   {
     id: "vex-32", topicKey: "tieng-viet", chapter: "Chương 4: Tiếng Việt",
@@ -570,22 +521,22 @@ window.VAN8_DATA.exercises = [
   {
     id: "vex-33", topicKey: "tieng-viet", chapter: "Chương 4: Tiếng Việt",
     level: "Vận dụng", type: "Xác định biện pháp tu từ và tác dụng",
-    question: "Tìm và nêu tác dụng của từ tượng hình trong câu: <em>'Mặt lão đột nhiên co rúm lại. Những vết nhăn xô lại với nhau, ép cho nước mắt chảy ra.'</em> (Nam Cao)",
+    question: "Tìm và nêu tác dụng của từ tượng hình trong hai câu thơ bài <em>Qua Đèo Ngang</em> (Bà Huyện Thanh Quan): <em>'Lom khom dưới núi, tiều vài chú / Lác đác bên sông, chợ mấy nhà.'</em>",
     options: [
-      "Từ 'co rúm' gợi tả sinh động khuôn mặt đau đớn tột cùng của Lão Hạc khi phải bán cậu Vàng",
-      "Từ 'nước mắt' là từ tượng thanh",
-      "Từ 'đột nhiên' là từ tượng hình",
-      "Không có từ tượng hình nào trong câu"
+      "Các từ 'lom khom', 'lác đác' gợi hình dáng nhỏ bé, thưa thớt, tô đậm vẻ hoang sơ, vắng vẻ của cảnh Đèo Ngang",
+      "Các từ 'dưới núi', 'bên sông' là từ tượng thanh",
+      "Từ 'tiều' và 'chợ' là từ tượng hình",
+      "Hai câu thơ không sử dụng từ tượng hình"
     ],
     answer: 0,
     hints: [
-      "Xác định yêu cầu: Nhận diện từ tượng hình và tác dụng biểu cảm.",
-      "Tìm dẫn chứng: 'co rúm' tả hình dáng khuôn mặt nhăn nhúm lại.",
-      "Chọn ý chính: Khắc họa nỗi đau xót nghẹn ngào của Lão Hạc.",
-      "Diễn đạt: Gợi hình ảnh cụ thể và lay động lòng người đọc.",
+      "Xác định yêu cầu: Nhận diện từ tượng hình và tác dụng gợi tả cảnh vật.",
+      "Tìm dẫn chứng: 'lom khom' tả dáng người tiều phu cúi xuống; 'lác đác' tả mật độ nhà cửa thưa thớt.",
+      "Chọn ý chính: Gợi sự nhỏ bé, thưa vắng, hiu hắt của bức tranh thiên nhiên và con người.",
+      "Diễn đạt: Làm nổi bật nỗi buồn cô đơn của người lữ khách.",
       "Kiểm tra lại: Chính xác."
     ],
-    solution: "Từ tượng hình <strong>co rúm</strong> khắc họa chân thực nỗi đau đớn, dằn vặt của Lão Hạc khi bán chú chó yêu quý."
+    solution: "Hai từ tượng hình <strong>lom khom</strong> và <strong>lác đác</strong> (kết hợp đảo ngữ) gợi tả dáng người nhỏ bé, xóm chợ thưa thớt giữa núi rừng hoang sơ."
   },
   {
     id: "vex-34", topicKey: "viet", chapter: "Chương 5: Thực hành viết",
@@ -630,23 +581,23 @@ window.VAN8_DATA.exercises = [
   {
     id: "vex-36", topicKey: "viet", chapter: "Chương 5: Thực hành viết",
     level: "Vận dụng", type: "Viết đoạn văn ngắn",
-    question: "Viết đoạn văn (5–7 câu) trình bày cảm nhận của em về chi tiết <strong>bé Hồng sà vào lòng mẹ</strong> trong <em>Trong lòng mẹ</em> (Nguyên Hồng). Gợi ý: Chú ý nêu câu chủ đề, dẫn chứng hình ảnh/cảm giác và ý nghĩa tình mẫu tử.",
+    question: "Viết đoạn văn (5–7 câu) trình bày cảm nhận của em về chi tiết <strong>chiếc lá thường xuân cuối cùng vẫn bám trụ sau đêm mưa tuyết</strong> trong <em>Chiếc lá cuối cùng</em> (O. Hen-ri). Gợi ý: Chú ý nêu câu chủ đề, ý nghĩa của bức vẽ và tấm lòng cụ Bơ-men.",
     typeWriteCheck: true,
-    answerText: "tình mẫu tử",
-    accepts: ["tình mẫu tử", "mẹ", "hạnh phúc", "hồng"],
+    answerText: "hi vọng",
+    accepts: ["hi vọng", "hy vọng", "bơ-men", "kiệt tác", "sự sống"],
     hints: [
-      "Xác định yêu cầu: Viết đoạn văn ngắn 5–7 câu (hoặc nhập từ khóa trọng tâm nếu kiểm tra nhanh, khuyến khích viết đầy đủ).",
-      "Tìm dẫn chứng: Bé Hồng chạy theo xe, 'thở hồng hộc, trán đẫm mồ hôi', 'hơi quần áo mẹ và những hơi thở ở khuôn miệng xinh xắn nhai trầu phả ra thơm tho lạ thường'.",
-      "Chọn ý chính: Niềm hạnh phúc vỡ òa xua tan mọi lời cay nghiệt của bà cô.",
-      "Diễn đạt: Mở đoạn bằng câu chủ đề → phân tích chi tiết → kết đoạn khẳng định giá trị tình mẫu tử.",
+      "Xác định yêu cầu: Viết đoạn văn ngắn 5–7 câu cảm nhận chi tiết nghệ thuật đắt giá.",
+      "Tìm dẫn chứng: Chiếc lá xanh sẫm ở cuống, rìa lá vàng úa vẫn bám chặt trên tường gạch.",
+      "Chọn ý chính: Không chỉ là bức vẽ giống như thật mà là 'kiệt tác' thắp lại niềm tin sống cho Giôn-xi.",
+      "Diễn đạt: Mở đoạn bằng câu chủ đề → phân tích chi tiết → kết đoạn ngợi ca tình người ấm áp.",
       "Kiểm tra lại: Đọc lại chính tả và dấu câu."
     ],
-    solution: "<strong>Đoạn văn tham khảo:</strong> Khoảnh khắc bé Hồng được sà vào lòng mẹ trong đoạn trích <em>Trong lòng mẹ</em> thật xúc động và thiêng liêng. Sau bao ngày tháng xa cách và chịu đựng lời nói cay nghiệt của người cô, vừa thoáng thấy bóng mẹ, Hồng đã chạy theo với tất cả nỗi khao khát cháy bỏng. Khi được ngồi bên mẹ, áp mặt vào bầu sữa nóng, cảm nhận hơi ấm và mùi thơm quen thuộc, mọi tủi hờn trong em bỗng tan biến hết. Ngòi bút tinh tế của Nguyên Hồng đã diễn tả trọn vẹn niềm hạnh phúc ngây ngất của đứa trẻ thiếu thốn tình thương. Qua đó, đoạn trích khẳng định sức mạnh kỳ diệu của tình mẫu tử – thứ tình cảm thiêng liêng không gì có thể chia cắt."
+    solution: "<strong>Đoạn văn tham khảo:</strong> Chi tiết chiếc lá thường xuân cuối cùng vẫn kiên cường bám trụ sau đêm mưa tuyết trong truyện ngắn <em>Chiếc lá cuối cùng</em> của O. Hen-ri mang ý nghĩa nhân văn sâu sắc. Khi Giôn-xi tuyệt vọng gắn sự sống của mình với chiếc lá cuối cùng, hình ảnh chiếc lá không rụng đã giúp cô nhận ra 'muốn chết là một tội' và hồi sinh nghị lực sống. Thực chất, đó là bức tranh do người họa sĩ già Bơ-men âm thầm vẽ lên tường trong đêm giá rét, đánh đổi bằng chính mạng sống của mình. Ngòi bút tài hoa của O. Hen-ri đã tạo nên một cái kết bất ngờ mà xúc động, biến chiếc lá vẽ thành một 'kiệt tác' đích thực. Qua đó, tác phẩm ngợi ca sức mạnh kỳ diệu của tình yêu thương và nghệ thuật chân chính vì con người."
   },
   {
     id: "vex-37", topicKey: "doc-hieu", chapter: "Chương 3: Nghị luận & Thông tin",
     level: "Vận dụng", type: "Bài tập thực tiễn đời sống",
-    question: "Từ văn bản <em>Thông tin về Ngày Trái Đất năm 2000</em>, hành động nào dưới đây thiết thực nhất mà học sinh lớp 8 có thể làm ngay tại trường?",
+    question: "Từ văn bản <em>Sao băng</em>, hành động nào dưới đây thiết thực nhất mà học sinh lớp 8 có thể làm ngay tại trường?",
     options: [
       "Dùng bình nước cá nhân, hộp đựng thức ăn tái sử dụng và phân loại rác nhựa tại lớp",
       "Chỉ đọc thuộc lòng số liệu trong sách rồi thôi",
@@ -681,22 +632,22 @@ window.VAN8_DATA.exercises = [
   {
     id: "vex-39", topicKey: "doc-hieu", chapter: "Chương 2: Thơ trữ tình",
     level: "Vận dụng", type: "Trắc nghiệm đọc hiểu",
-    question: "Trong bài thơ <em>Vào nhà ngục Quảng Đông cảm tác</em>, câu <em>'Vẫn là hào kiệt, vẫn phong lưu / Chạy mỏi chân thì hãy ở tù'</em> thể hiện thái độ gì của Phan Bội Châu?",
+    question: "Trong bài thơ <em>Qua Đèo Ngang</em> (Bà Huyện Thanh Quan), hai câu kết <em>'Dừng chân đứng lại: trời, non, nước / Một mảnh tình riêng, ta với ta'</em> thể hiện tâm trạng gì của tác giả?",
     options: [
-      "Thái độ ung dung, lạc quan, xem nhà tù như chốn nghỉ chân của bậc anh hùng",
-      "Sự sợ hãi, tuyệt vọng khi bị bắt giam",
-      "Sự hối hận vì đã tham gia cứu nước",
-      "Thái độ thờ ơ với vận mệnh đất nước"
+      "Nỗi cô đơn thầm lặng, trống trải trước thiên nhiên mênh mông khi đối diện với chính mình",
+      "Niềm vui náo nức khi gặp được đông đảo bạn bè đồng hương",
+      "Sự phấn khởi vì sắp đến kinh thành dự lễ hội",
+      "Thái độ thờ ơ, vô cảm trước cảnh đẹp đất nước"
     ],
     answer: 0,
     hints: [
-      "Xác định yêu cầu: Cảm nhận giọng điệu và tinh thần hai câu thơ.",
-      "Tìm dẫn chứng: 'Vẫn là hào kiệt', 'chạy mỏi chân thì hãy ở tù'.",
-      "Chọn ý chính: Lạc quan, hóm hỉnh, hiên ngang.",
-      "Diễn đạt: Biến hoàn cảnh tù đày khắc nghiệt thành nơi nghỉ ngơi.",
+      "Xác định yêu cầu: Cảm nhận chiều sâu tâm trạng ở hai câu kết bài 'Qua Đèo Ngang'.",
+      "Tìm dẫn chứng: Đối lập giữa không gian bao la ('trời, non, nước') và con người nhỏ bé ('một mảnh tình riêng, ta với ta').",
+      "Chọn ý chính: Nỗi cô đơn tuyệt đối giữa cảnh trời rộng đất dài.",
+      "Diễn đạt: Cụm từ 'ta với ta' chỉ sự tự đối thoại với chính lòng mình.",
       "Kiểm tra lại: Chính xác."
     ],
-    solution: "Giọng thơ khẩu khí, hóm hỉnh thể hiện tinh thần lạc quan, ung dung và khí phách bất khuất của người chí sĩ."
+    solution: "Sự tương phản giữa cái vô hạn của 'trời, non, nước' với 'một mảnh tình riêng, ta với ta' khắc họa nỗi cô đơn sâu thẳm của nữ sĩ."
   },
   {
     id: "vex-40", topicKey: "noi-nghe", chapter: "Chương 6: Nói & Nghe",
@@ -723,77 +674,77 @@ window.VAN8_DATA.exercises = [
   {
     id: "vex-41", topicKey: "cam-thu", chapter: "Chương 1: Truyện hiện đại",
     level: "Cảm thụ và phân tích văn học", type: "Trắc nghiệm đọc hiểu",
-    question: "Tại sao Nam Cao lại để nhân vật 'tôi' (ông giáo) là người kể chuyện trong <em>Lão Hạc</em>?",
+    question: "Trong đoạn trích <em>Mắt sói</em> (Đa-ni-en Pen-nắc), việc tác giả sử dụng cấu trúc truyện lồng truyện qua ánh mắt đối thoại giữa cậu bé Phi Châu và sói Lam có tác dụng gì?",
     options: [
-      "Để tạo điểm nhìn khách quan mà vẫn giàu lòng trắc ẩn, giúp nhân vật ông giáo thấu hiểu và chiêm nghiệm về nhân phẩm con người",
-      "Vì ông giáo là người giàu nhất làng",
-      "Vì Lão Hạc không biết nói chuyện",
-      "Để làm câu chuyện ngắn lại"
+      "Kết nối tự nhiên hai thế giới con người và loài vật, giúp người đọc thấu hiểu số phận và kí ức của từng nhân vật",
+      "Làm cho câu chuyện trở nên rời rạc, khó theo dõi",
+      "Chỉ để miêu tả ngoại hình con sói trong vườn thú",
+      "Chứng minh sói Lam không có tình cảm gia đình"
     ],
     answer: 0,
     hints: [
-      "Xác định yêu cầu: Phân tích vai trò ngôi kể thứ nhất (ông giáo).",
-      "Tìm dẫn chứng: Ông giáo vừa là người chứng kiến, vừa là tri âm duy nhất của Lão Hạc.",
-      "Chọn ý chính: Kết nối hiện thực đau xót với triết lý nhân sinh sâu sắc.",
-      "Diễn đạt: Câu nói 'Chao ôi! Đối với những người ở quanh ta...'.",
+      "Xác định yêu cầu: Phân tích nghệ thuật kể chuyện (truyện lồng truyện) trong 'Mắt sói'.",
+      "Tìm dẫn chứng: Nhìn vào mắt nhau, câu chuyện quá khứ ở Bắc Cực và châu Phi lần lượt hiện ra.",
+      "Chọn ý chính: Tạo sự đồng cảm sâu sắc vượt qua ranh giới ngôn ngữ và giống loài.",
+      "Diễn đạt: Ánh mắt trở thành chiếc cầu nối tâm hồn.",
       "Kiểm tra lại: Chính xác."
     ],
-    solution: "Ngôi kể qua nhân vật ông giáo tạo sự tin cậy, đồng thời thể hiện cái nhìn thấu cảm, nhân đạo sâu sắc của nhà văn Nam Cao."
+    solution: "Nghệ thuật truyện lồng truyện qua giao tiếp bằng ánh mắt giúp kết nối kí ức quá khứ với hiện tại, khơi gợi sự thấu cảm giữa con người và thiên nhiên."
   },
   {
     id: "vex-42", topicKey: "cam-thu", chapter: "Chương 2: Thơ trữ tình",
     level: "Cảm thụ và phân tích văn học", type: "Trắc nghiệm đọc hiểu",
-    question: "Hình ảnh <em>'Giấy đỏ buồn không thắm / Mực đọng trong nghiên sầu'</em> (Vũ Đình Liên) gợi lên điều gì đặc biệt?",
+    question: "Hình ảnh màu <em>'áo đỏ'</em> của người mẹ trong bài thơ <em>Nắng mới</em> (Lưu Trọng Lư) có ý nghĩa nghệ thuật gì?",
     options: [
-      "Nỗi buồn dường như thấm vào cả đồ vật vô tri, tô đậm sự cô đơn và hiu hắt của ông đồ",
-      "Chất lượng giấy và mực năm đó không tốt",
-      "Trời mưa nên mực bị loãng",
-      "Ông đồ thích dùng mực màu tối"
+      "Là điểm sáng rực rỡ nhất trong kí ức tuổi thơ, gợi nhớ dáng vẻ dịu dàng, tươi vui và tình thương của người mẹ đã khuất",
+      "Chỉ một bộ trang phục đắt tiền mới mua ngoài chợ",
+      "Tượng trưng cho ngọn lửa cháy rừng dữ dội",
+      "Thể hiện sự giận dữ của người mẹ"
     ],
     answer: 0,
     hints: [
-      "Xác định yêu cầu: Cảm thụ nghệ thuật tả cảnh ngụ tình và nhân hóa.",
-      "Tìm dẫn chứng: 'buồn không thắm', 'nghiên sầu'.",
-      "Chọn ý chính: Cảnh vật mang tâm trạng con người.",
-      "Diễn đạt: Phép nhân hóa làm nỗi buồn lan tỏa ra không gian.",
+      "Xác định yêu cầu: Cảm thụ giá trị biểu tượng của hình ảnh 'nét cười đen nhánh sau tay áo' và 'áo đỏ' trong 'Nắng mới'.",
+      "Tìm dẫn chứng: 'Tôi nhớ mẹ tôi thuở thiếu thời / Lúc người còn sống tôi lên mười / Mỗi lần nắng mới reo ngoài nội / Áo đỏ người đưa trước giậu phơi.'",
+      "Chọn ý chính: Sắc đỏ ấm áp làm bừng sáng hoài niệm về mẹ.",
+      "Diễn đạt: Gắn màu nắng mới với kí ức đẹp đẽ, không thể phai mờ.",
       "Kiểm tra lại: Chính xác."
     ],
-    solution: "Qua phép nhân hóa, giấy và mực như cũng biết buồn cùng ông đồ trước sự thờ ơ của dòng người qua lại."
+    solution: "Sắc 'áo đỏ' hòa cùng 'nắng mới' trở thành điểm nhấn rực rỡ, ấm áp trong kí ức tuổi thơ, khắc họa nỗi nhớ mẹ dịu dàng mà da diết."
   },
   {
     id: "vex-43", topicKey: "cam-thu", chapter: "Chương 3: Nghị luận & Thông tin",
     level: "Vận dụng cao", type: "Trắc nghiệm đọc hiểu",
-    question: "Trong <em>Nước Đại Việt ta</em>, việc Nguyễn Trãi đặt các triều đại Việt Nam ('Triệu, Đinh, Lý, Trần') ngang hàng với các triều đại Trung Quốc ('Hán, Đường, Tống, Nguyên') có ý nghĩa gì?",
+    question: "Trong bài <em>Tinh thần yêu nước của nhân dân ta</em>, việc Hồ Chí Minh dùng phép so sánh <em>'Lòng yêu nước của ta cũng như các thứ của quý. Có khi được trưng bày trong tủ kính, trong bình pha lê, rõ ràng dễ thấy...'</em> có tác dụng gì?",
     options: [
-      "Khẳng định vị thế bình đẳng, ngang hàng của dân tộc Đại Việt với phương Bắc về lịch sử và chủ quyền",
-      "Kể tên các vị vua theo thứ tự ngẫu nhiên",
-      "Cho thấy nước ta phụ thuộc vào phương Bắc",
-      "So sánh dân số hai nước"
+      "Cụ thể hóa một khái niệm trừu tượng (lòng yêu nước) thành hình ảnh gần gũi, dễ hiểu, đồng thời khẳng định trách nhiệm biến tinh thần thành hành động",
+      "Chỉ để miêu tả các đồ vật trang trí trong nhà",
+      "Chứng minh lòng yêu nước chỉ có ở những người giàu có",
+      "Làm bài văn dài hơn mà không có ý nghĩa mới"
     ],
     answer: 0,
     hints: [
-      "Xác định yêu cầu: Phân tích nghệ thuật lập luận sóng đôi trong câu văn biền ngẫu.",
-      "Tìm dẫn chứng: 'Từ Triệu, Đinh, Lý, Trần bao đời gây nền độc lập / Cùng Hán, Đường, Tống, Nguyên mỗi bên xưng đế một phương'.",
-      "Chọn ý chính: Tư thế ngang hàng, bình đẳng ('mỗi bên xưng đế một phương').",
-      "Diễn đạt: Lòng tự tôn dân tộc mãnh liệt.",
+      "Xác định yêu cầu: Phân tích hiệu quả của phép so sánh trong văn nghị luận Hồ Chí Minh.",
+      "Tìm dẫn chứng: 'trưng bày trong tủ kính' (bộc lộ rõ) và 'cất giấu kín đáo trong rương, trong hòm' (tiềm tàng).",
+      "Chọn ý chính: Giúp người đọc hình dung sinh động hai trạng thái của lòng yêu nước.",
+      "Diễn đạt: Từ đó rút ra nhiệm vụ phải giải thích, tuyên truyền để mọi người đem lòng yêu nước thực hành vào công việc kháng chiến.",
       "Kiểm tra lại: Chính xác."
     ],
-    solution: "Phép đối sóng đôi khẳng định tư thế độc lập, ngang hàng tuyệt đối giữa Đại Việt và các triều đại phong kiến phương Bắc."
+    solution: "Phép so sánh giản dị mà sâu sắc giúp cụ thể hóa hai biểu hiện của lòng yêu nước (tiềm ẩn và bộc lộ), làm cơ sở cho lời kêu gọi biến tình cảm thành hành động."
   },
   {
     id: "vex-44", topicKey: "cam-thu", chapter: "Chương 1: Truyện hiện đại",
     level: "Vận dụng cao", type: "Đúng/sai",
-    question: "Trong <em>Tức nước vỡ bờ</em>, chi tiết chị Dậu xưng 'cháu – ông' rồi chuyển sang 'bà – mày' cho thấy sự thay đổi đột ngột về vị thế và tâm lý từ nhẫn nhục sang phản kháng quyết liệt. Đúng hay sai?",
+    question: "Trong đoạn trích <em>Quang Trung đại phá quân Thanh</em> (Ngô gia văn phái), lời phủ dụ của vua Quang Trung trước giờ xuất quân vừa khẳng định chủ quyền dân tộc, vừa nghiêm minh kỷ luật, qua đó khơi dậy ý chí quyết chiến quyết thắng của ba quân. Đúng hay sai?",
     options: ["Đúng", "Sai"],
     answer: 0,
     hints: [
-      "Xác định yêu cầu: Phân tích sự thay đổi cách xưng hô trong đối thoại.",
-      "Tìm dẫn chứng: Lúc đầu 'Cháu van ông', sau đó 'Chồng tôi đau ốm, ông không được phép hành hạ!', cuối cùng 'Mày trói ngay chồng bà đi...'.",
+      "Xác định yêu cầu: Đánh giá vai trò lời phủ dụ của vua Quang Trung.",
+      "Tìm dẫn chứng: 'Đánh cho để dài tóc, đánh cho để đen răng... Đánh cho sử tri Nam quốc anh hùng chi hữu chủ'.",
       "Chọn ý chính: Đúng.",
-      "Diễn đạt: Cách xưng hô phản ánh trực tiếp sự bùng nổ của sức phản kháng.",
+      "Diễn đạt: Lời hịch ngắn gọn, đanh thép, giàu sức cổ vũ tinh thần.",
       "Kiểm tra lại: Chính xác."
     ],
-    solution: "Đúng. Sự chuyển đổi xưng hô ('cháu – ông' → 'tôi – ông' → 'bà – mày') khắc họa cực kỳ sắc nét diễn biến tâm lý của chị Dậu."
+    solution: "Đúng. Lời phủ dụ hào sảng của vua Quang Trung kết hợp lý lẽ giữ nước và khí phách anh hùng, tạo sức mạnh đoàn kết to lớn cho nghĩa quân Tây Sơn."
   },
   {
     id: "vex-45", topicKey: "tieng-viet", chapter: "Chương 4: Tiếng Việt",
@@ -813,22 +764,22 @@ window.VAN8_DATA.exercises = [
   {
     id: "vex-46", topicKey: "doc-hieu", chapter: "Chương 2: Thơ trữ tình",
     level: "Thông hiểu", type: "Trắc nghiệm đọc hiểu",
-    question: "Câu thơ <em>'Tôi thấy tôi thương những chiếc thuyền / Ngồi im nghe chất muối thấm dần trong thớ vỏ'</em> (Tế Hanh) sử dụng nghệ thuật gì nổi bật?",
+    question: "Hai câu thơ <em>'Nhóm bếp lửa ấp iu nồng đượm / Nhóm niềm yêu thương, khoai sắn ngọt bùi'</em> (<em>Bếp lửa</em> – Bằng Việt) sử dụng biện pháp tu từ nào nổi bật?",
     options: [
-      "Nhân hóa kết hợp ẩn dụ chuyển đổi cảm giác",
+      "Điệp ngữ ('nhóm') kết hợp ẩn dụ (từ ngọn lửa vật chất đến ngọn lửa tinh thần)",
       "Nói quá",
       "Chơi chữ",
-      "Điệp ngữ"
+      "Liệt kê tên địa danh"
     ],
     answer: 0,
     hints: [
-      "Xác định yêu cầu: Phân tích nghệ thuật trong hai câu thơ bài 'Quê hương'.",
-      "Tìm dẫn chứng: Thuyền biết 'ngồi im nghe', 'chất muối thấm dần' (xúc giác/vị giác chuyển sang thính giác 'nghe').",
-      "Chọn ý chính: Nhân hóa + chuyển đổi cảm giác.",
-      "Diễn đạt: Con thuyền mang hồn người lao động biển.",
+      "Xác định yêu cầu: Phân tích nghệ thuật trong khổ thơ 'Nhóm bếp lửa...' của Bằng Việt.",
+      "Tìm dẫn chứng: Từ 'nhóm' được lặp lại đầu các dòng thơ, đi cùng đối tượng trừu tượng như 'niềm yêu thương', 'tâm tình tuổi nhỏ'.",
+      "Chọn ý chính: Điệp ngữ + ẩn dụ.",
+      "Diễn đạt: Người bà không chỉ nhóm lửa sưởi ấm mà còn thắp lên tình thương và niềm tin.",
       "Kiểm tra lại: Chính xác."
     ],
-    solution: "Con thuyền được nhân hóa ('ngồi im nghe') và kết hợp chuyển đổi cảm giác tinh tế ('nghe chất muối thấm dần')."
+    solution: "Điệp ngữ <strong>nhóm</strong> kết hợp phép ẩn dụ chuyển ý nghĩa từ hành động nhóm lửa cụ thể sang việc bà nhóm dậy yêu thương, kí ức và niềm tin."
   },
   {
     id: "vex-47", topicKey: "tieng-viet", chapter: "Chương 4: Tiếng Việt",
@@ -868,38 +819,38 @@ window.VAN8_DATA.exercises = [
   {
     id: "vex-49", topicKey: "viet", chapter: "Chương 5: Thực hành viết",
     level: "Vận dụng", type: "Viết đoạn văn ngắn",
-    question: "Viết đoạn văn ngắn (5–6 câu) nêu suy nghĩ của em về <strong>lòng tự trọng</strong> qua nhân vật Lão Hạc. (Nhập bài viết của bạn để kiểm tra gợi ý).",
+    question: "Viết đoạn văn ngắn (5–6 câu) nêu suy nghĩ của em về <strong>lòng dũng cảm và tình yêu thương gia đình</strong> qua nhân vật sói Lam trong <em>Mắt sói</em> (Đa-ni-en Pen-nắc). (Nhập bài viết của bạn để kiểm tra gợi ý).",
     typeWriteCheck: true,
-    answerText: "tự trọng",
-    accepts: ["tự trọng", "lão hạc", "ông giáo", "nhân phẩm"],
+    answerText: "dũng cảm",
+    accepts: ["dũng cảm", "sói lam", "gia đình", "hi sinh", "bảo vệ"],
     hints: [
-      "Xác định yêu cầu: Nêu suy nghĩ về lòng tự trọng gắn với dẫn chứng Lão Hạc.",
-      "Tìm dẫn chứng: Lão Hạc từ chối sự giúp đỡ của ông giáo, gửi tiền lo ma chay cho mình.",
-      "Chọn ý chính: Nghèo khó về vật chất nhưng không đánh mất nhân cách.",
-      "Diễn đạt: Diễn dịch (nêu khái niệm → dẫn chứng Lão Hạc → bài học cho bản thân).",
+      "Xác định yêu cầu: Nêu suy nghĩ về lòng dũng cảm và tình thân gắn với dẫn chứng sói Lam.",
+      "Tìm dẫn chứng: Sói Lam lao vào giải cứu em gái Ánh Vàng khỏi bầy người thợ săn, chấp nhận bị thương và bị bắt giam.",
+      "Chọn ý chính: Sẵn sàng hi sinh vì người thân yêu.",
+      "Diễn đạt: Diễn dịch (nêu khái niệm → dẫn chứng sói Lam → bài học cho bản thân).",
       "Kiểm tra lại: Đủ 5–6 câu, liên kết mạch lạc."
     ],
-    solution: "<strong>Đoạn văn tham khảo:</strong> Nhân vật Lão Hạc của Nam Cao là biểu tượng đẹp đẽ về lòng tự trọng. Dù cuộc sống cùng quẫn đến mức phải ăn củ chuối, sung luộc, lão vẫn nhất quyết từ chối sự giúp đỡ của ông giáo vì sợ phiền người khác. Thậm chí trước lúc ra đi, lão còn gửi lại 30 đồng bạc để lo ma chay cho chính mình. Hành động ấy cho thấy dù nghèo đói bủa vây, người nông dân vẫn giữ gìn nhân phẩm trong sạch. Là học sinh, em hiểu rằng lòng tự trọng giúp ta sống ngay thẳng, biết tự lập và đáng tin cậy."
+    solution: "<strong>Đoạn văn tham khảo:</strong> Nhân vật sói Lam trong đoạn trích <em>Mắt sói</em> của Đa-ni-en Pen-nắc để lại bài học sâu sắc về lòng dũng cảm và tình yêu thương gia đình. Khi em gái Ánh Vàng rơi vào lưới bẫy của thợ săn, sói Lam đã không ngần ngại lao ra chiến đấu để cứu em thoát thân. Dù phải đánh đổi tự do và mang vết thương suốt đời, chú sói vẫn giữ trọn tình nghĩa với đàn sói và kí ức quê hương Bắc Cực. Hành động ấy cho thấy tình thân là sức mạnh giúp ta vượt qua nỗi sợ hãi để bảo vệ những người mình yêu quý. Là học sinh, em học được cách sống trách nhiệm, biết quan tâm và sẵn sàng bênh vực điều đúng đắn."
   },
   {
     id: "vex-50", topicKey: "cam-thu", chapter: "Chương 1: Truyện hiện đại",
     level: "Cảm thụ và phân tích văn học", type: "Trắc nghiệm đọc hiểu",
-    question: "Chi tiết <em>'Mẹ tôi lấy vạt áo nâu thấm nước mắt cho tôi rồi xốc nách tôi lên xe'</em> (Nguyên Hồng) gợi cho em cảm xúc gì?",
+    question: "Chi tiết <em>'Một cái gì đó rất mới mẻ, gần như một niềm hi vọng'</em> nảy sinh trong lòng Giôn-xi khi nhìn thấy chiếc lá thường xuân cuối cùng (<em>Chiếc lá cuối cùng</em> – O. Hen-ri) gợi cho em cảm xúc gì?",
     options: [
-      "Sự dịu dàng, chở che và tình yêu thương vô bờ bến của người mẹ dành cho con",
-      "Sự vội vã muốn bỏ con lại",
-      "Sự tức giận của người mẹ",
-      "Cảm giác lạnh lẽo, xa cách"
+      "Niềm xúc động trước sức sống mãnh liệt và khả năng đánh thức nghị lực của tình thương con người",
+      "Sự thất vọng vì chiếc lá chưa chịu rụng",
+      "Cảm giác lạnh lẽo, tuyệt vọng hơn trước",
+      "Sự thờ ơ của Giôn-xi đối với cuộc sống"
     ],
     answer: 0,
     hints: [
-      "Xác định yêu cầu: Cảm thụ hành động của người mẹ.",
-      "Tìm dẫn chứng: 'thấm nước mắt cho tôi', 'xốc nách tôi lên xe'.",
-      "Chọn ý chính: Dịu dàng, âu yếm, che chở.",
-      "Diễn đạt: Xóa tan mọi đau khổ của bé Hồng.",
+      "Xác định yêu cầu: Cảm thụ sự chuyển biến tâm lý của nhân vật Giôn-xi.",
+      "Tìm dẫn chứng: Giôn-xi đòi ăn cháo, soi gương, muốn vẽ vịnh Na-plơ trở lại.",
+      "Chọn ý chính: Sự hồi sinh từ tuyệt vọng sang hi vọng sống.",
+      "Diễn đạt: Khẳng định ý nghĩa cứu rỗi của chiếc lá vẽ và tấm lòng cụ Bơ-men.",
       "Kiểm tra lại: Chính xác."
     ],
-    solution: "Hành động âu yếm của người mẹ thể hiện tình mẫu tử ấm áp, bao dung và chở che."
+    solution: "Chi tiết đánh dấu bước ngoặt hồi sinh của Giôn-xi, cho thấy sức mạnh kì diệu của niềm tin và tình yêu thương."
   },
   {
     id: "vex-51", topicKey: "tieng-viet", chapter: "Chương 4: Tiếng Việt",
@@ -979,22 +930,22 @@ window.VAN8_DATA.exercises = [
   {
     id: "vex-55", topicKey: "cam-thu", chapter: "Chương 2: Thơ trữ tình",
     level: "Cảm thụ và phân tích văn học", type: "Trắc nghiệm đọc hiểu",
-    question: "Nét đặc sắc nhất trong nghệ thuật bài thơ <em>Quê hương</em> của Tế Hanh là gì?",
+    question: "Nét đặc sắc nhất trong nghệ thuật tả cảnh mùa thu của bài thơ <em>Thu điếu</em> (Nguyễn Khuyến) là gì?",
     options: [
-      "Ngôn ngữ bình dị mà giàu sức gợi, hình ảnh thơ lãng mạn, khỏe khoắn thấm đẫm hồn quê biển",
-      "Sử dụng nhiều điển tích cổ Trung Quốc",
-      "Viết theo thể thơ bốn chữ ngắt nhịp gấp gáp",
-      "Hoàn toàn không sử dụng biện pháp tu từ"
+      "Bút pháp lấy động tả tĩnh, từ ngữ giản dị mà tinh tế, gieo vần 'eo' tài tình gợi không gian thanh sơ",
+      "Sử dụng nhiều từ ngữ phóng đại, ồn ào, náo nhiệt",
+      "Viết theo thể thơ tự do không theo niêm luật",
+      "Hoàn toàn không sử dụng yếu tố màu sắc và âm thanh"
     ],
     answer: 0,
     hints: [
-      "Xác định yêu cầu: Khái quát giá trị nghệ thuật bài thơ 'Quê hương'.",
-      "Tìm dẫn chứng: Hình ảnh cánh buồm, con thuyền, người dân chài 'làn da ngăm rám nắng'.",
-      "Chọn ý chính: Giàu sức gợi, lãng mạn mà chân thực.",
-      "Diễn đạt: Thấm đẫm tình yêu quê hương.",
+      "Xác định yêu cầu: Khái quát giá trị nghệ thuật bài thơ 'Thu điếu'.",
+      "Tìm dẫn chứng: Điểm nhìn từ chiếc thuyền câu, vần 'eo' (trong veo, teo, vèo, bèo), 'cá đâu đớp động'.",
+      "Chọn ý chính: Lấy động tả tĩnh, ngôn ngữ thuần Việt tinh tế.",
+      "Diễn đạt: Vẽ nên bức tranh thu đặc trưng của đồng bằng Bắc Bộ.",
       "Kiểm tra lại: Chính xác."
     ],
-    solution: "Tế Hanh kết hợp hài hòa giữa nét vẽ chân thực, khỏe khoắn và cảm hứng lãng mạn bay bổng về làng chài ven biển."
+    solution: "Nguyễn Khuyến vận dụng điêu luyện bút pháp lấy động tả tĩnh, ngôn ngữ thuần Việt tinh tế và vần 'eo' độc đáo để khắc họa hồn thu đồng bằng Bắc Bộ."
   },
   {
     id: "vex-56", topicKey: "tieng-viet", chapter: "Chương 4: Tiếng Việt",
@@ -1019,22 +970,22 @@ window.VAN8_DATA.exercises = [
   {
     id: "vex-57", topicKey: "doc-hieu", chapter: "Chương 1: Truyện hiện đại",
     level: "Thông hiểu", type: "Trắc nghiệm đọc hiểu",
-    question: "Cụm từ <em>'Mấy cành hoa tươi mỉm cười giữa bầu trời quang đãng'</em> trong <em>Tôi đi học</em> diễn tả tâm trạng gì của nhân vật 'tôi'?",
+    question: "Chi tiết Trần Quốc Toản <em>bóp nát quả cam</em> trong tác phẩm <em>Lá cờ thêu sáu chữ vàng</em> (Nguyễn Huy Tưởng) thể hiện điều gì về nhân vật?",
     options: [
-      "Niềm vui trong sáng, hân hoan, náo nức khi cảm nhận sự đổi mới của buổi tựu trường",
-      "Nỗi sợ hãi khi phải rời xa mẹ",
-      "Sự mệt mỏi vì đường xa",
-      "Cảm giác chán nản"
+      "Lòng căm thù giặc sâu sắc và nỗi uất ức khi còn nhỏ tuổi chưa được tham gia bàn việc nước",
+      "Sự tức giận vì bị mọi người tranh mất phần cam ngon",
+      "Thái độ kiêu ngạo, coi thường các bậc trưởng thượng",
+      "Sự sợ hãi khi nhìn thấy quân giặc ở bến Bình Than"
     ],
     answer: 0,
     hints: [
-      "Xác định yêu cầu: Hiểu ý nghĩa hình ảnh so sánh trong bài 'Tôi đi học'.",
-      "Tìm dẫn chứng: 'Những cảm giác ấy nảy nở trong lòng tôi như mấy cành hoa tươi...'.",
-      "Chọn ý chính: Niềm vui tươi mới, trong trẻo.",
-      "Diễn đạt: Cảm xúc bỡ ngỡ nhưng đầy hứng khởi.",
+      "Xác định yêu cầu: Hiểu ý nghĩa chi tiết 'bóp nát quả cam' ở bến Bình Than.",
+      "Tìm dẫn chứng: Vua ban cam quý nhưng Trần Quốc Toản vẫn hờn tủi vì mình còn nhỏ không được dự bàn việc đánh giặc.",
+      "Chọn ý chính: Lòng yêu nước nồng nàn và khát vọng lập công cứu nước.",
+      "Diễn đạt: Chi tiết giàu kịch tính khắc họa khí phách người anh hùng thiếu niên.",
       "Kiểm tra lại: Chính xác."
     ],
-    solution: "Hình ảnh so sánh giàu chất thơ diễn tả niềm vui hân hoan, trong sáng của cậu bé lần đầu đi học."
+    solution: "Chi tiết bóp nát quả cam thể hiện nỗi uất ức hào hùng, lòng căm thù giặc và ý chí quyết tâm đánh giặc cứu nước của Hoài Văn Hầu Trần Quốc Toản."
   },
   {
     id: "vex-58", topicKey: "viet", chapter: "Chương 5: Thực hành viết",
@@ -1077,20 +1028,20 @@ window.VAN8_DATA.exercises = [
     solution: "Dấu hai chấm báo hiệu phần liệt kê (hoặc giải thích) đứng ngay sau nó."
   },
   {
-    id: "vex-60", topicKey: "cam-thu", chapter: "Chương 1: Truyện hiện đại",
+    id: "vex-60", topicKey: "cam-thu", chapter: "Chương 2: Thơ trữ tình",
     level: "Cảm thụ và phân tích văn học", type: "Viết đoạn văn ngắn",
-    question: "Viết đoạn văn ngắn (4–6 câu) nêu bài học em rút ra từ bài thơ <em>Đập đá ở Côn Lôn</em> (Phan Châu Trinh).",
+    question: "Viết đoạn văn ngắn (4–6 câu) nêu cảm nhận của em về bức tranh thiên nhiên và tâm trạng tác giả trong bài thơ <em>Qua Đèo Ngang</em> (Bà Huyện Thanh Quan).",
     typeWriteCheck: true,
-    answerText: "ý chí",
-    accepts: ["ý chí", "kiên cường", "khó khăn", "vượt khó", "bản lĩnh"],
+    answerText: "cô đơn",
+    accepts: ["cô đơn", "hoang sơ", "nhớ nước", "đèo ngang", "ta với ta"],
     hints: [
-      "Xác định yêu cầu: Liên hệ bài học bản thân từ khí phách người chí sĩ.",
-      "Tìm dẫn chứng: 'Những kẻ vá trời khi lỡ bước / Gian nan chi kể việc con con'.",
-      "Chọn ý chính: Tinh thần lạc quan, bản lĩnh vượt qua thử thách.",
-      "Diễn đạt: Gắn với việc học tập và rèn luyện của học sinh lớp 8.",
-      "Kiểm tra lại: Diễn đạt gãy gọn, tích cực."
+      "Xác định yêu cầu: Cảm nhận cảnh và tình trong 'Qua Đèo Ngang' (Bà Huyện Thanh Quan).",
+      "Tìm dẫn chứng: Cảnh 'bóng xế tà', 'cỏ cây chen đá', 'lom khom... tiều vài chú', 'nhớ nước đau lòng', 'ta với ta'.",
+      "Chọn ý chính: Cảnh hoang sơ, hiu hắt gợi nỗi nhớ nước thương nhà và niềm cô đơn thầm lặng.",
+      "Diễn đạt: Gắn nghệ thuật tả cảnh ngụ tình với cảm xúc bản thân.",
+      "Kiểm tra lại: Diễn đạt gãy gọn, đúng tác giả Bà Huyện Thanh Quan."
     ],
-    solution: "<strong>Đoạn văn tham khảo:</strong> Bài thơ <em>Đập đá ở Côn Lôn</em> của Phan Châu Trinh để lại cho em bài học sâu sắc về bản lĩnh và ý chí vượt khó. Dù bị giam cầm và phải lao động khổ sai, người chí sĩ vẫn giữ tư thế hiên ngang, coi gian nan chỉ là 'việc con con'. Khí phách ấy nhắc nhở thế hệ trẻ chúng em không được nản lòng trước những thất bại nhỏ trong học tập hay cuộc sống. Khi gặp bài toán khó hay thử thách mới, sự kiên trì và tinh thần lạc quan sẽ giúp ta từng bước chinh phục mục tiêu."
+    solution: "<strong>Đoạn văn tham khảo:</strong> Bài thơ <em>Qua Đèo Ngang</em> của Bà Huyện Thanh Quan đã vẽ nên một bức tranh thiên nhiên hoang sơ mà đượm buồn nơi đèo cao lúc xế tà. Dưới ngòi bút tài hoa của nữ sĩ, cảnh vật hiện lên thưa thớt với 'cỏ cây chen đá', vài chú tiều 'lom khom' và mấy nếp nhà 'lác đác' bên sông. Tiếng chim quốc 'nhớ nước', tiếng gia gia 'thương nhà' hòa vào không gian mênh mông càng làm nổi bật tâm trạng hoài cổ của người lữ khách. Khép lại bài thơ là nỗi cô đơn thầm lặng qua cụm từ 'ta với ta' trước trời, non, nước rộng lớn. Tác phẩm giúp em thêm trân trọng vẻ đẹp cổ điển của thơ Đường luật và tình yêu quê hương đất nước sâu lắng."
   },
   {
     id: "vex-61", topicKey: "tieng-viet", chapter: "Chương 4: Tiếng Việt",
@@ -1110,7 +1061,7 @@ window.VAN8_DATA.exercises = [
   {
     id: "vex-62", topicKey: "noi-nghe", chapter: "Chương 6: Nói & Nghe",
     level: "Vận dụng cao", type: "Bài tập thực tiễn đời sống",
-    question: "Khi kể lại một câu chuyện văn học (như <em>Lão Hạc</em>) bằng lời của mình, điều gì giúp phần trình bày truyền cảm nhất?",
+    question: "Khi kể lại một câu chuyện văn học (như <em>Mắt sói</em>) bằng lời của mình, điều gì giúp phần trình bày truyền cảm nhất?",
     options: [
       "Thay đổi ngữ điệu phù hợp với lời dẫn và lời thoại nhân vật, nhấn giọng ở các chi tiết cao trào",
       "Đọc thật nhanh một mạch cho xong",

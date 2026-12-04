@@ -216,7 +216,6 @@ window.SINH8_DATA.exercises = [
     id: "sex-13", topicKey: "khai-quat-van-dong", chapter: "Chương 1: Khái quát & Vận động",
     level: "Vận dụng", type: "Viết đoạn văn ngắn",
     question: "Viết đoạn văn ngắn (3–4 câu) giải thích nguyên nhân hiện tượng mỏi cơ khi chạy bền quá sức và cách khắc phục nhanh.",
-    answerText: "tự luận",
     isOpenEnded: true,
     sampleKeywords: ["axit lactic", "thiếu ôxi", "nghỉ ngơi", "xoa bóp", "hít thở"],
     hints: [
@@ -444,7 +443,6 @@ window.SINH8_DATA.exercises = [
     id: "sex-27", topicKey: "tuan-hoan-ho-hap", chapter: "Chương 2: Tuần hoàn & Hô hấp",
     level: "Vận dụng", type: "Viết đoạn văn ngắn",
     question: "Viết đoạn văn ngắn (3–4 câu) giải thích tác hại của khói thuốc lá và bụi mịn đối với hệ hô hấp của học sinh.",
-    answerText: "tự luận",
     isOpenEnded: true,
     sampleKeywords: ["lông rung", "phế nang", "nicotin", "ôxi", "viêm phế quản"],
     hints: [
@@ -672,7 +670,6 @@ window.SINH8_DATA.exercises = [
     id: "sex-40", topicKey: "tieu-hoa-trao-doi-chat", chapter: "Chương 3: Tiêu hóa & Trao đổi chất",
     level: "Vận dụng", type: "Viết đoạn văn ngắn",
     question: "Viết đoạn văn ngắn (3–4 câu) đề xuất thực đơn một bữa trưa cân đối cho học sinh lớp 8 và giải thích vì sao cần đa dạng thực phẩm.",
-    answerText: "tự luận",
     isOpenEnded: true,
     sampleKeywords: ["tinh bột", "đạm", "rau", "vitamin", "cân đối"],
     hints: [
@@ -845,7 +842,6 @@ window.SINH8_DATA.exercises = [
     id: "sex-50", topicKey: "bai-tiet-da", chapter: "Chương 4: Bài tiết & Da",
     level: "Vận dụng", type: "Viết đoạn văn ngắn",
     question: "Viết đoạn văn ngắn (3–4 câu) hướng dẫn cách chăm sóc da sạch khỏe ở tuổi dậy thì và xử lí an toàn khi bị xây xát nhẹ.",
-    answerText: "tự luận",
     isOpenEnded: true,
     sampleKeywords: ["rửa mặt", "không nặn mụn", "nước sạch", "sát trùng", "bảo vệ"],
     hints: [
@@ -1063,7 +1059,6 @@ window.SINH8_DATA.exercises = [
     id: "sex-62", topicKey: "than-kinh-noi-tiet-sinh-san", chapter: "Chương 5: Thần kinh, Nội tiết & Sinh sản",
     level: "Vận dụng", type: "Viết đoạn văn ngắn",
     question: "Viết đoạn văn ngắn (3–4 câu) trình bày các biện pháp phòng chống tật cận thị học đường cho học sinh lớp 8.",
-    answerText: "tự luận",
     isOpenEnded: true,
     sampleKeywords: ["ánh sáng", "30", "tư thế", "20-20-20", "nghỉ ngơi"],
     hints: [

@@ -112,7 +112,7 @@ window.SU8_DATA.curriculum = [
           question: "Chiến thắng nào của nghĩa quân Tây Sơn năm 1785 đã đập tan mưu đồ xâm lược của quân Xiêm ở Đàng Trong?",
           options: ["Trận Rạch Gầm – Xoài Mút", "Trận Ngọc Hồi – Đống Đa", "Trận Chi Lăng – Xương Giang", "Trận Bạch Đằng"],
           answerIndex: 0,
-          explain: "Tháng 1/1785, Nguyễn Huệ đặt trận địa mai phục trên sông Tiền (Rạch Gầm – Xoài Mút, Tiền Giang), tiêu diệt gọn 5 vạn quân Xiêm."
+          explain: "Tháng 1/1785, Nguyễn Huệ đặt trận địa mai phục trên sông Tiền (Rạch Gầm – Xoài Mút, Đồng Tháp), tiêu diệt gọn 5 vạn quân Xiêm."
         }
       },
       {

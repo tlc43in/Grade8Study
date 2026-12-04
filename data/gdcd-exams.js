@@ -71,22 +71,27 @@ window.GDCD8_DATA.exams = {
       questions: [
         {
           id: "g45-1", type: "mcq", topicKey: "phap-luat", points: 1.5,
-          question: "Quyền quyết định bán, tặng, cho tài sản thuộc sở hữu của mình gọi là:",
-          options: ["Quyền định đoạt", "Quyền chiếm hữu", "Quyền sử dụng", "Quyền bảo quản"],
+          question: "Hành động nào sau đây góp phần bảo vệ môi trường và tài nguyên thiên nhiên?",
+          options: [
+            "Phân loại rác thải tại nguồn và tiết kiệm điện, nước",
+            "Đốt rác thải nhựa ở khu dân cư",
+            "Xả nước thải sinh hoạt chưa xử lý ra sông hồ",
+            "Chặt phá cây xanh nơi công cộng"
+          ],
           answer: 0,
-          solution: "Quyền định đoạt cho phép chủ sở hữu chuyển giao hoặc từ bỏ quyền sở hữu."
+          solution: "Phân loại rác và sử dụng tiết kiệm điện, nước là hành động thiết thực bảo vệ môi trường và tài nguyên."
         },
         {
           id: "g45-2", type: "mcq", topicKey: "phap-luat", points: 1.5,
-          question: "Hoạt động nào dưới đây là mê tín dị đoan?",
+          question: "Trong gia đình, hành vi nào dưới đây là biểu hiện của <strong>bạo lực gia đình</strong>?",
           options: [
-            "Tin thầy bói bỏ thuốc chữa bệnh để cúng giải hạn",
-            "Thắp hương ngày giỗ tổ tiên",
-            "Đi chùa cầu bình an đầu xuân văn minh",
-            "Chúc mừng ngày lễ của bạn theo tôn giáo khác"
+            "Thường xuyên chửi mắng, xúc phạm danh dự hoặc đánh đập người thân",
+            "Cùng nhau chia sẻ công việc nhà",
+            "Lắng nghe và tôn trọng ý kiến của con cái",
+            "Chăm sóc ông bà khi ốm đau"
           ],
           answer: 0,
-          solution: "Mê tín dị đoan là tin vào điều nhảm nhí gây hại cho sức khỏe và tài sản."
+          solution: "Xúc phạm danh dự, nhân phẩm và đánh đập người thân là hành vi bạo lực tinh thần và thể chất trong gia đình."
         },
         {
           id: "g45-3", type: "mcq", topicKey: "phap-luat", points: 1.5,
@@ -115,23 +120,23 @@ window.GDCD8_DATA.exams = {
     },
     {
       id: "gdcd-chuong",
-      title: "Đề ôn tập Chương 3 & 4 – Gia đình, Lao động, Pháp luật & Kĩ năng sống",
+      title: "Đề ôn tập Chương 3 & 4 – Bảo vệ môi trường, Gia đình, Lao động & Kĩ năng sống",
       mode: "chapter",
       durationMin: 30,
       level: "Khá",
-      description: "Ôn tập trọng tâm quyền và nghĩa vụ trong gia đình, lao động, pháp luật – kỷ luật và kỹ năng sống.",
+      description: "Ôn tập trọng tâm bảo vệ môi trường, quyền và nghĩa vụ trong gia đình – lao động, phòng ngừa tai nạn và kỹ năng sống.",
       questions: [
         {
           id: "gc-1", type: "mcq", topicKey: "phap-luat", points: 2,
-          question: "Quy định nào dưới đây là <strong>Pháp luật</strong> (không chỉ là Kỷ luật)?",
+          question: "Khi lập kế hoạch chi tiêu cá nhân, nguyên tắc nào giúp học sinh quản lý tiền hiệu quả nhất?",
           options: [
-            "Người đi mô tô, xe gắn máy phải đội mũ bảo hiểm",
-            "Học sinh mặc đồng phục vào thứ Hai",
-            "Trực nhật lớp trước khi vào tiết 1",
-            "Không ăn quà vặt trong lớp"
+            "Ưu tiên khoản thiết yếu, dành một phần tiết kiệm dự phòng trước khi chi cho sở thích",
+            "Tiêu hết ngay số tiền hiện có cho trò chơi giải trí",
+            "Vay mượn bạn bè để mua đồ đắt tiền không cần thiết",
+            "Không cần ghi chép các khoản thu chi"
           ],
           answer: 0,
-          solution: "Đội mũ bảo hiểm là quy định của Luật Giao thông đường bộ do Nhà nước ban hành."
+          solution: "Lập kế hoạch chi tiêu hợp lý cần phân biệt nhu cầu thiết yếu với mong muốn và duy trì thói quen tiết kiệm."
         },
         {
           id: "gc-2", type: "mcq", topicKey: "phap-luat", points: 2,

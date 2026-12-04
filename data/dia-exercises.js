@@ -22,7 +22,7 @@ window.DIA8_DATA.exercises = [
     level: "Nhận biết", type: "Nối địa danh – đặc điểm – vùng",
     question: "Nối đúng 4 điểm cực trên đất liền Việt Nam: (1) Lũng Cú – (2) Đất Mũi – (3) Sín Thầu – (4) Mũi Đôi:",
     options: [
-      "1-Cực Bắc (Hà Giang); 2-Cực Nam (Cà Mau); 3-Cực Tây (Điện Biên); 4-Cực Đông (Khánh Hòa)",
+      "1-Cực Bắc (Tuyên Quang (Lũng Cú)); 2-Cực Nam (Cà Mau); 3-Cực Tây (Điện Biên); 4-Cực Đông (Khánh Hòa)",
       "1-Cực Nam; 2-Cực Bắc; 3-Cực Đông; 4-Cực Tây",
       "1-Cực Tây; 2-Cực Đông; 3-Cực Bắc; 4-Cực Nam",
       "1-Cực Bắc; 2-Cực Đông; 3-Cực Nam; 4-Cực Tây"
@@ -30,12 +30,12 @@ window.DIA8_DATA.exercises = [
     answer: 0,
     hints: [
       "Xác định yêu cầu: Ghép 4 địa danh cực Bắc – Nam – Tây – Đông.",
-      "Đọc bản đồ: Hà Giang ở phía bắc; Cà Mau ở mũi cực nam; Điện Biên sát biên giới Tây; Khánh Hòa nhô ra biển Đông.",
+      "Đọc bản đồ: Tuyên Quang (Lũng Cú) ở phía bắc; Cà Mau ở mũi cực nam; Điện Biên sát biên giới Tây; Khánh Hòa nhô ra biển Đông.",
       "Tìm mối liên hệ: Vĩ độ từ $8^\\circ 34'\\text{B}$ đến $23^\\circ 23'\\text{B}$; kinh độ $102^\\circ 09'\\text{Đ}$ đến $109^\\circ 24'\\text{Đ}$.",
       "Giải thích: Đối chiếu từng tỉnh trên bản đồ hành chính.",
       "Kết luận: Đáp án A."
     ],
-    solution: "Bắc: Lũng Cú (Hà Giang); Nam: Đất Mũi (Cà Mau); Tây: Sín Thầu (Điện Biên); Đông: Mũi Đôi (Khánh Hòa)."
+    solution: "Bắc: Lũng Cú (Tuyên Quang (Lũng Cú)); Nam: Đất Mũi (Cà Mau); Tây: Sín Thầu (Điện Biên); Đông: Mũi Đôi (Khánh Hòa)."
   },
   {
     id: "dex-03", topicKey: "tu-nhien", chapter: "Chương 1: Vị trí & Địa hình",
@@ -55,7 +55,7 @@ window.DIA8_DATA.exercises = [
   {
     id: "dex-04", topicKey: "tu-nhien", chapter: "Chương 1: Vị trí & Địa hình",
     level: "Nhận biết", type: "Điền vào chỗ trống",
-    question: "Đường bờ biển hình chữ S của Việt Nam kéo dài từ Móng Cái (Quảng Ninh) đến Hà Tiên (Kiên Giang) có chiều dài ____ km.",
+    question: "Đường bờ biển hình chữ S của Việt Nam kéo dài từ Móng Cái (Quảng Ninh) đến Hà Tiên (An Giang) có chiều dài ____ km.",
     answerText: "3260",
     accepts: ["3260", "3.260", "3260km", "3.260 km"],
     hints: [
@@ -237,7 +237,6 @@ window.DIA8_DATA.exercises = [
     id: "dex-15", topicKey: "tu-nhien", chapter: "Chương 1: Vị trí & Địa hình",
     level: "Vận dụng", type: "Viết đoạn văn ngắn",
     question: "Viết đoạn văn ngắn (3–4 câu) phân tích ảnh hưởng của địa hình đồi núi chiếm 3/4 diện tích đến phát triển kinh tế – xã hội nước ta.",
-    answerText: "tự luận",
     isOpenEnded: true,
     sampleKeywords: ["thủy điện", "lâm nghiệp", "cây công nghiệp", "giao thông", "xói mòn"],
     hints: [
@@ -446,17 +445,17 @@ window.DIA8_DATA.exercises = [
   {
     id: "dex-27", topicKey: "khi-hau-thuy-van", chapter: "Chương 2: Khí hậu & Thủy văn",
     level: "Thông hiểu", type: "Đọc bản đồ và xác định vị trí",
-    question: "Trên bản đồ thủy văn Việt Nam, hồ tự nhiên lớn nằm ở vùng núi Đông Bắc (tỉnh Bắc Kạn) là:",
+    question: "Trên bản đồ thủy văn Việt Nam, hồ tự nhiên lớn nằm ở vùng núi Đông Bắc (tỉnh Thái Nguyên) là:",
     options: ["Hồ Ba Bể", "Hồ Dầu Tiếng", "Hồ Trị An", "Hồ Lắk"],
     answer: 0,
     hints: [
       "Xác định yêu cầu: Tìm hồ tự nhiên ở Đông Bắc.",
       "Đọc bản đồ: Dầu Tiếng và Trị An là hồ nhân tạo ở Đông Nam Bộ; Hồ Lắk ở Tây Nguyên (Đắk Lắk).",
-      "Tìm mối liên hệ: Vườn quốc gia Ba Bể thuộc tỉnh Bắc Kạn.",
+      "Tìm mối liên hệ: Vườn quốc gia Ba Bể thuộc tỉnh Thái Nguyên (trước đây thuộc Bắc Kạn).",
       "Giải thích: Là hồ nước ngọt tự nhiên trên núi đá vôi nổi tiếng.",
       "Kết luận: Hồ Ba Bể."
     ],
-    solution: "Hồ Ba Bể (Bắc Kạn) là hồ tự nhiên lớn nằm giữa vùng núi đá vôi Đông Bắc."
+    solution: "Hồ Ba Bể (Thái Nguyên) là hồ tự nhiên lớn nằm giữa vùng núi đá vôi Đông Bắc."
   },
   {
     id: "dex-28", topicKey: "khi-hau-thuy-van", chapter: "Chương 2: Khí hậu & Thủy văn",
@@ -517,7 +516,6 @@ window.DIA8_DATA.exercises = [
     id: "dex-31", topicKey: "khi-hau-thuy-van", chapter: "Chương 2: Khí hậu & Thủy văn",
     level: "Vận dụng", type: "Viết đoạn văn ngắn",
     question: "Viết đoạn văn ngắn (3–4 câu) nêu các biện pháp phòng tránh và ứng phó an toàn khi có cảnh báo bão lớn, lũ lụt ở địa phương.",
-    answerText: "tự luận",
     isOpenEnded: true,
     sampleKeywords: ["dự báo", "chằng chống", "di dời", "nước sạch", "an toàn điện"],
     hints: [
@@ -773,7 +771,6 @@ window.DIA8_DATA.exercises = [
     id: "dex-45", topicKey: "dat-sinh-vat", chapter: "Chương 3: Đất, Sinh vật & Kỹ năng",
     level: "Vận dụng", type: "Viết đoạn văn ngắn",
     question: "Viết đoạn văn ngắn (3–4 câu) nêu vai trò của rừng ngập mặn ven biển và lý do học sinh cần tham gia bảo vệ môi trường tự nhiên.",
-    answerText: "tự luận",
     isOpenEnded: true,
     sampleKeywords: ["chắn sóng", "bồi tụ", "đa dạng sinh học", "rác thải", "bảo vệ"],
     hints: [
@@ -786,293 +783,183 @@ window.DIA8_DATA.exercises = [
     solution: "Rừng ngập mặn ven biển đóng vai trò như bức tường xanh chắn sóng bão, chống xói lở bờ biển, giữ phù sa bồi tụ đất liền và là nơi sinh sản của nhiều loài thủy hải sản. Bảo vệ rừng ngập mặn cũng chính là bảo vệ sinh kế và môi trường sống trước biến đổi khí hậu, vì vậy mỗi học sinh cần tích cực giữ gìn vệ sinh môi trường, không xả rác và tham gia trồng cây xanh."
   },
 
-  // === CHƯƠNG 4: DÂN CƯ & KINH TẾ VIỆT NAM (17 bài) ===
+  // === CHƯƠNG 4: BIỂN ĐẢO VIỆT NAM & HAI CHỦ ĐỀ CHUNG (17 bài) ===
   {
-    id: "dex-46", topicKey: "dan-cu-kinh-te", chapter: "Chương 4: Dân cư & Kinh tế",
+    id: "dex-46", topicKey: "bien-dao-viet-nam", chapter: "Chương 4: Biển đảo & Chủ đề chung",
     level: "Nhận biết", type: "Trắc nghiệm",
-    question: "Việt Nam có bao nhiêu dân tộc cùng chung sống trên khắp mọi miền đất nước?",
-    options: ["54 dân tộc", "32 dân tộc", "12 dân tộc", "108 dân tộc"],
+    question: "Vùng biển nước ta theo Luật Biển Việt Nam 2012 bao gồm mấy bộ phận?",
+    options: ["5 bộ phận (nội thủy, lãnh hải, tiếp giáp lãnh hải, đặc quyền kinh tế, thềm lục địa)", "3 bộ phận", "2 bộ phận", "7 bộ phận"],
     answer: 0,
-    hints: [
-      "Xác định yêu cầu: Số lượng dân tộc ở Việt Nam.",
-      "Đọc số liệu: Dân tộc Kinh chiếm ~85%, còn lại 53 dân tộc thiểu số.",
-      "Tìm mối liên hệ: Tổng cộng có 54 dân tộc anh em bình đẳng, đoàn kết.",
-      "Giải thích: Mỗi dân tộc có bản sắc văn hóa riêng phong phú.",
-      "Kết luận: 54 dân tộc."
-    ],
-    solution: "Nước ta có 54 dân tộc anh em, trong đó dân tộc Kinh chiếm khoảng 85% dân số."
+    hints: ["Tính từ đường cơ sở vào bờ là nội thủy, ra ngoài có 4 vùng nữa.", "Tổng cộng 5 bộ phận."],
+    solution: "Vùng biển Việt Nam gồm 5 bộ phận: nội thủy, lãnh hải, vùng tiếp giáp lãnh hải, vùng đặc quyền kinh tế và thềm lục địa."
   },
   {
-    id: "dex-47", topicKey: "dan-cu-kinh-te", chapter: "Chương 4: Dân cư & Kinh tế",
+    id: "dex-47", topicKey: "bien-dao-viet-nam", chapter: "Chương 4: Biển đảo & Chủ đề chung",
     level: "Nhận biết", type: "Điền vào chỗ trống",
-    question: "Công thức tính mật độ dân số là: Mật độ dân số = Dân số (người) : ____ (km²).",
-    answerText: "diện tích",
-    accepts: ["diện tích"],
-    hints: [
-      "Xác định yêu cầu: Nhớ công thức tính mật độ dân số.",
-      "Đọc đơn vị: người / km².",
-      "Tìm mối liên hệ: Tử số là số dân (người), mẫu số là diện tích đất (km²).",
-      "Giải thích: Cho biết mức độ tập trung dân cư đông hay thưa.",
-      "Kết luận: diện tích."
-    ],
-    solution: "Mật độ dân số = Dân số / Diện tích (đơn vị: người/km²)."
+    question: "Theo Luật Biển Việt Nam 2012, Lãnh hải của nước ta rộng ____ hải lí tính từ đường cơ sở.",
+    answerText: "12",
+    accepts: ["12", "12 hải lí"],
+    hints: ["Lãnh hải rộng 12 hải lí.", "Nhập số 12."],
+    solution: "Lãnh hải rộng 12 hải lí tính từ đường cơ sở ra phía biển."
   },
   {
-    id: "dex-48", topicKey: "dan-cu-kinh-te", chapter: "Chương 4: Dân cư & Kinh tế",
-    level: "Vận dụng", type: "Tính toán đơn giản",
-    question: "Một tỉnh đồng bằng có diện tích $1.800\\text{ km}^2$ và dân số là $1.980.000$ người. Mật độ dân số của tỉnh đó là bao nhiêu người/km²?",
-    answerText: "1100",
-    accepts: ["1100", "1.100"],
-    hints: [
-      "Xác định yêu cầu: Tính mật độ dân số.",
-      "Đọc số liệu: Dân số $= 1.980.000$ người; Diện tích $= 1.800\\text{ km}^2$.",
-      "Tính toán: $1.980.000 : 1.800 = 1.100$.",
-      "Kiểm tra đơn vị: người/km².",
-      "Kết luận: 1.100 người/km²."
-    ],
-    solution: "Mật độ dân số $= 1.980.000 : 1.800 = 1.100\\text{ người/km}^2$."
-  },
-  {
-    id: "dex-49", topicKey: "dan-cu-kinh-te", chapter: "Chương 4: Dân cư & Kinh tế",
-    level: "Thông hiểu", type: "Trắc nghiệm",
-    question: "Khu vực đồng bằng nào có mật độ dân số cao nhất cả nước (trên 1.000 người/km²)?",
-    options: ["Đồng bằng sông Hồng", "Tây Nguyên", "Vùng núi Tây Bắc", "Bắc Trung Bộ"],
-    answer: 0,
-    hints: [
-      "Xác định yêu cầu: Tìm vùng đông dân nhất nước ta.",
-      "Đọc bản đồ mật độ dân số: Đỏ đậm tập trung ở ĐB sông Hồng và TP.HCM.",
-      "Tìm mối liên hệ: ĐB sông Hồng có lịch sử khai thác lâu đời, nhiều đô thị và khu công nghiệp.",
-      "Giải thích: Tây Nguyên và Tây Bắc là hai vùng thưa dân nhất.",
-      "Kết luận: Đồng bằng sông Hồng."
-    ],
-    solution: "Đồng bằng sông Hồng có mật độ dân số cao nhất cả nước (>1.000 người/km²)."
-  },
-  {
-    id: "dex-50", topicKey: "dan-cu-kinh-te", chapter: "Chương 4: Dân cư & Kinh tế",
-    level: "Phân tích bản đồ, biểu đồ và số liệu",
-    type: "Trắc nghiệm",
-    question: "Tháp dân số có đáy thu hẹp dần, phần thân (độ tuổi lao động 15–64 tuổi) phình rộng cho thấy điều gì về cơ cấu dân số Việt Nam?",
-    options: [
-      "Tỉ lệ trẻ em giảm dần và đang ở giai đoạn cơ cấu dân số vàng (nguồn lao động dồi dào)",
-      "Dân số trẻ em tăng bùng nổ mất kiểm soát",
-      "Không còn người trong độ tuổi lao động",
-      "Dân số chỉ toàn người trên 80 tuổi"
-    ],
-    answer: 0,
-    hints: [
-      "Xác định yêu cầu: Đọc hình dáng tháp tuổi dân số.",
-      "Đọc số liệu: Đáy tháp = nhóm 0–14 tuổi; Thân tháp = nhóm 15–64 tuổi; Đỉnh = >=65 tuổi.",
-      "Tìm mối liên hệ: Đáy thu hẹp do giảm tỉ suất sinh; thân phình to nghĩa là lực lượng lao động đông.",
-      "Giải thích: Cơ hội lớn để phát triển kinh tế nếu nâng cao chất lượng đào tạo nghề.",
-      "Kết luận: Đáp án A."
-    ],
-    solution: "Đáy tháp thu hẹp và thân phình rộng phản ánh Việt Nam đang có cơ cấu dân số vàng với nguồn lao động trẻ dồi dào."
-  },
-  {
-    id: "dex-51", topicKey: "dan-cu-kinh-te", chapter: "Chương 4: Dân cư & Kinh tế",
-    level: "Vận dụng", type: "Tính toán đơn giản",
-    question: "Năm 2023, một địa phương có tỉ suất sinh là $15{,}2\\text{‰}$ và tỉ suất tử là $6{,}2\\text{‰}$. Tỉ lệ gia tăng tự nhiên dân số là bao nhiêu phần trăm (%)?",
-    answerText: "0.9",
-    accepts: ["0.9", "0,9", "0.9%", "0,9%"],
-    hints: [
-      "Xác định yêu cầu: Đổi tỉ lệ gia tăng tự nhiên từ phần nghìn (‰) sang phần trăm (%).",
-      "Tính hiệu: $15{,}2 - 6{,}2 = 9{,}0\\text{‰}$.",
-      "Đổi đơn vị: $9{,}0\\text{‰} = 9{,}0 : 10 = 0{,}9\\%$.",
-      "Kiểm tra: Chia cho 10 khi đổi ‰ → %.",
-      "Kết luận: 0,9%."
-    ],
-    solution: "Tỉ lệ gia tăng tự nhiên $= (15{,}2 - 6{,}2)\\text{‰} = 9\\text{‰} = 0{,}9\\%$."
-  },
-  {
-    id: "dex-52", topicKey: "dan-cu-kinh-te", chapter: "Chương 4: Dân cư & Kinh tế",
-    level: "Thông hiểu", type: "Đúng/sai",
-    question: "Xu hướng chuyển dịch cơ cấu GDP của nước ta theo hướng công nghiệp hóa – hiện đại hóa là giảm tỉ trọng khu vực Nông – Lâm – Ngư nghiệp, tăng tỉ trọng Công nghiệp – Xây dựng và Dịch vụ. Nhận định này Đúng hay Sai?",
-    options: ["Đúng", "Sai"],
-    answer: 0,
-    hints: [
-      "Xác định yêu cầu: Kiểm tra xu hướng chuyển dịch cơ cấu kinh tế.",
-      "Đọc số liệu: Nông nghiệp từ >40% (trước đây) giảm còn ~12%; Công nghiệp & Dịch vụ chiếm gần 80–85%.",
-      "Tìm mối liên hệ: Phản ánh quá trình công nghiệp hóa đất nước.",
-      "Giải thích: Dù tỉ trọng nông nghiệp giảm nhưng giá trị sản lượng nông sản vẫn tăng.",
-      "Kết luận: Đúng."
-    ],
-    solution: "Đúng. Cơ cấu kinh tế chuyển dịch tích cực theo hướng giảm tỉ trọng nông nghiệp, tăng công nghiệp – dịch vụ."
-  },
-  {
-    id: "dex-53", topicKey: "dan-cu-kinh-te", chapter: "Chương 4: Dân cư & Kinh tế",
+    id: "dex-48", topicKey: "bien-dao-viet-nam", chapter: "Chương 4: Biển đảo & Chủ đề chung",
     level: "Nhận biết", type: "Trắc nghiệm",
-    question: "Cây lương thực chính giữ vai trò đảm bảo an ninh lương thực quốc gia ở Việt Nam là:",
-    options: ["Cây lúa", "Cây cà phê", "Cây cao su", "Cây điều"],
+    question: "Vùng đặc quyền kinh tế của Việt Nam có chiều rộng bao nhiêu hải lí tính từ đường cơ sở?",
+    options: ["200 hải lí", "12 hải lí", "24 hải lí", "100 hải lí"],
     answer: 0,
-    hints: [
-      "Xác định yêu cầu: Phân biệt cây lương thực và cây công nghiệp.",
-      "Đọc kiến thức: Lúa gạo là nguồn lương thực chủ yếu của người Việt.",
-      "Tìm mối liên hệ: Cà phê, cao su, điều là cây công nghiệp lâu năm.",
-      "Giải thích: Việt Nam còn xuất khẩu gạo đứng top đầu thế giới.",
-      "Kết luận: Cây lúa."
-    ],
-    solution: "Cây lúa là cây lương thực chính, tập trung nhiều nhất ở ĐB sông Cửu Long và ĐB sông Hồng."
+    hints: ["Bao gồm cả lãnh hải và vùng tiếp giáp.", "200 hải lí."],
+    solution: "Vùng đặc quyền kinh tế rộng 200 hải lí tính từ đường cơ sở."
   },
   {
-    id: "dex-54", topicKey: "dan-cu-kinh-te", chapter: "Chương 4: Dân cư & Kinh tế",
-    level: "Thông hiểu", type: "Nối địa danh – đặc điểm – vùng",
-    question: "Nối đúng vùng kinh tế với sản phẩm thế mạnh tiêu biểu: (1) Tây Nguyên – (2) Trung du miền núi Bắc Bộ – (3) Đồng bằng sông Cửu Long – (4) Đông Nam Bộ:",
-    options: [
-      "1-Cà phê, hồ tiêu; 2-Chè, thủy điện; 3-Lúa gạo, thủy sản; 4-Công nghiệp điện tử, cảng biển",
-      "1-Lúa nước; 2-Dầu khí ngoài khơi; 3-Chè tuyết; 4-Cà phê",
-      "1-Cảng biển lớn; 2-Lúa mì; 3-Than đá; 4-Chăn nuôi bò sữa duy nhất",
-      "1-Thủy sản nước mặn; 2-Cao su; 3-Thủy điện Sơn La; 4-Trồng chè"
-    ],
+    id: "dex-49", topicKey: "bien-dao-viet-nam", chapter: "Chương 4: Biển đảo & Chủ đề chung",
+    level: "Nhận biết", type: "Trắc nghiệm",
+    question: "Hai quần đảo xa bờ khẳng định chủ quyền thiêng liêng của Việt Nam trên Biển Đông là:",
+    options: ["Hoàng Sa và Trường Sa", "Cát Bà và Bạch Long Vĩ", "Côn Đảo và Phú Quốc", "Lý Sơn và Phú Quý"],
     answer: 0,
-    hints: [
-      "Xác định yêu cầu: Ghép vùng kinh tế với thế mạnh đặc trưng.",
-      "Đọc bản đồ kinh tế: Tây Nguyên có đất bazan → cà phê; Miền núi phía Bắc khí hậu mát + sông dốc → chè, thủy điện; ĐBSCL → lúa gạo, cá tôm; Đông Nam Bộ → công nghiệp, dịch vụ.",
-      "Tìm mối liên hệ: Điều kiện tự nhiên và hạ tầng quy định chuyên môn hóa vùng.",
-      "Giải thích: Kiểm tra từng cặp để chọn đáp án chuẩn.",
-      "Kết luận: Đáp án A."
-    ],
-    solution: "Tây Nguyên mạnh cà phê; Trung du miền núi Bắc Bộ mạnh chè, thủy điện; ĐBSCL mạnh lúa, thủy sản; Đông Nam Bộ mạnh công nghiệp – dịch vụ."
+    hints: ["Hoàng Sa (Đà Nẵng) và Trường Sa (Khánh Hòa).", "Hoàng Sa và Trường Sa."],
+    solution: "Quần đảo Hoàng Sa và quần đảo Trường Sa thuộc chủ quyền không thể tranh cãi của Việt Nam."
   },
   {
-    id: "dex-55", topicKey: "dan-cu-kinh-te", chapter: "Chương 4: Dân cư & Kinh tế",
-    level: "Vận dụng", type: "Tính toán đơn giản",
-    question: "Năm 2023, tổng sản lượng thủy sản của một tỉnh đạt $500\\text{ nghìn tấn}$, trong đó thủy sản nuôi trồng đạt $350\\text{ nghìn tấn}$. Tỉ trọng thủy sản nuôi trồng chiếm bao nhiêu phần trăm (%)?",
-    answerText: "70",
-    accepts: ["70", "70%"],
-    hints: [
-      "Xác định yêu cầu: Tính tỉ trọng (%) của một thành phần trong tổng.",
-      "Đọc số liệu: Nuôi trồng $= 350$; Tổng $= 500$.",
-      "Tính toán: $(350 : 500) \\times 100\\% = 70\\%$.",
-      "Kiểm tra: Thủy sản khai thác chiếm $30\\%$.",
-      "Kết luận: 70%."
-    ],
-    solution: "Tỉ trọng thủy sản nuôi trồng $= \\frac{350}{500} \\times 100\\% = 70\\%$."
-  },
-  {
-    id: "dex-56", topicKey: "dan-cu-kinh-te", chapter: "Chương 4: Dân cư & Kinh tế",
-    level: "Phân tích bản đồ, biểu đồ và số liệu",
-    type: "Phân tích biểu đồ, bảng số liệu",
-    question: "Bảng cơ cấu GDP Việt Nam (%): Năm 2010 (Nông 15,4% – Công nghiệp 33,0% – Dịch vụ & Thuế 51,6%); Năm 2023 (Nông 12,0% – Công nghiệp 37,1% – Dịch vụ & Thuế 50,9%). Nhận xét đúng là:",
-    options: [
-      "Tỉ trọng Nông nghiệp giảm 3,4 điểm phần trăm, Công nghiệp tăng 4,1 điểm phần trăm thể hiện xu hướng công nghiệp hóa",
-      "Nông nghiệp tăng vọt lên trên 50%",
-      "Công nghiệp giảm mạnh từ 33% xuống 12%",
-      "Dịch vụ giảm xuống còn 10%"
-    ],
-    answer: 0,
-    hints: [
-      "Xác định yêu cầu: So sánh số liệu cơ cấu GDP 2010 và 2023.",
-      "Đọc số liệu: Nông $15{,}4\\% \\rightarrow 12{,}0\\%$ (giảm $3{,}4$ điểm phần trăm); Công nghiệp $33{,}0\\% \\rightarrow 37{,}1\\%$ (tăng $4{,}1$ điểm phần trăm).",
-      "Tìm mối liên hệ: Đây là chuyển dịch cơ cấu đúng hướng CNH–HĐH.",
-      "Giải thích: Dịch vụ vẫn duy trì tỉ trọng cao nhất.",
-      "Kết luận: Đáp án A."
-    ],
-    solution: "Giai đoạn 2010–2023, tỉ trọng Nông nghiệp giảm 3,4 điểm phần trăm và Công nghiệp tăng 4,1 điểm phần trăm, phù hợp xu hướng công nghiệp hóa."
-  },
-  {
-    id: "dex-57", topicKey: "dan-cu-kinh-te", chapter: "Chương 4: Dân cư & Kinh tế",
-    level: "Nhận biết", type: "Đọc bản đồ và xác định vị trí",
-    question: "Hai trung tâm công nghiệp và dịch vụ lớn nhất cả nước hiện nay là:",
-    options: ["Hà Nội và TP. Hồ Chí Minh", "Lào Cai và Hà Giang", "Kon Tum và Gia Lai", "Bạc Liêu và Sóc Trăng"],
-    answer: 0,
-    hints: [
-      "Xác định yêu cầu: Tìm 2 trung tâm kinh tế lớn nhất trên bản đồ.",
-      "Đọc bản đồ: Hai vòng tròn quy mô lớn nhất ở ĐB sông Hồng và Đông Nam Bộ.",
-      "Tìm mối liên hệ: Là hai cực tăng trưởng ở phía Bắc và phía Nam.",
-      "Giải thích: Tập trung dân cư, hạ tầng, công nghệ và thương mại.",
-      "Kết luận: Hà Nội và TP. Hồ Chí Minh."
-    ],
-    solution: "Hà Nội và TP. Hồ Chí Minh là hai trung tâm công nghiệp, thương mại, dịch vụ lớn nhất Việt Nam."
-  },
-  {
-    id: "dex-58", topicKey: "dan-cu-kinh-te", chapter: "Chương 4: Dân cư & Kinh tế",
+    id: "dex-50", topicKey: "bien-dao-viet-nam", chapter: "Chương 4: Biển đảo & Chủ đề chung",
     level: "Thông hiểu", type: "Trắc nghiệm",
-    question: "Ngành công nghiệp nào của Việt Nam hiện nay có tốc độ tăng trưởng nhanh và đóng góp kim ngạch xuất khẩu hàng đầu?",
-    options: [
-      "Công nghiệp chế biến, chế tạo (điện tử, máy tính, dệt may, giày da)",
-      "Khai thác đá vôi thủ công",
-      "Đóng thuyền gỗ truyền thống",
-      "Sản xuất muối thủ công"
-    ],
+    question: "Quần đảo Trường Sa hiện trực thuộc tỉnh/thành phố nào của nước ta?",
+    options: ["Tỉnh Khánh Hòa", "TP. Đà Nẵng", "Tỉnh Quảng Ngãi", "Tỉnh Cà Mau"],
     answer: 0,
-    hints: [
-      "Xác định yêu cầu: Xác định ngành công nghiệp mũi nhọn xuất khẩu.",
-      "Đọc kiến thức: Việt Nam thu hút nhiều tập đoàn sản xuất điện thoại, linh kiện điện tử, dệt may.",
-      "Tìm mối liên hệ: Tạo nhiều việc làm và giá trị xuất khẩu tỉ đô.",
-      "Giải thích: Thuộc nhóm công nghiệp chế biến, chế tạo.",
-      "Kết luận: Công nghiệp chế biến, chế tạo."
-    ],
-    solution: "Công nghiệp chế biến, chế tạo (nhất là điện tử, dệt may, da giày, chế biến thực phẩm) là động lực xuất khẩu chủ lực."
+    hints: ["Hoàng Sa thuộc TP. Đà Nẵng; Trường Sa thuộc tỉnh ven biển Nam Trung Bộ.", "Tỉnh Khánh Hòa."],
+    solution: "Quần đảo Trường Sa trực thuộc tỉnh Khánh Hòa."
   },
   {
-    id: "dex-59", topicKey: "dan-cu-kinh-te", chapter: "Chương 4: Dân cư & Kinh tế",
+    id: "dex-51", topicKey: "bien-dao-viet-nam", chapter: "Chương 4: Biển đảo & Chủ đề chung",
+    level: "Thông hiểu", type: "Trắc nghiệm",
+    question: "Loại khoáng sản có trữ lượng lớn và giá trị kinh tế cao nhất đang được khai thác ở thềm lục địa phía Nam nước ta là:",
+    options: ["Dầu mỏ và khí tự nhiên", "Than đá", "Quặng sắt", "Bô-xít"],
+    answer: 0,
+    hints: ["Các mỏ Bạch Hổ, Rồng, Đại Hùng...", "Dầu mỏ và khí tự nhiên."],
+    solution: "Thềm lục địa phía Nam giàu dầu mỏ và khí tự nhiên."
+  },
+  {
+    id: "dex-52", topicKey: "bien-dao-viet-nam", chapter: "Chương 4: Biển đảo & Chủ đề chung",
+    level: "Thông hiểu", type: "Trắc nghiệm",
+    question: "Vịnh biển nào của Việt Nam được UNESCO công nhận là Di sản Thiên nhiên Thế giới (thuộc tỉnh Quảng Ninh)?",
+    options: ["Vịnh Hạ Long", "Vịnh Cam Ranh", "Vịnh Vân Phong", "Vịnh Xuân Đài"],
+    answer: 0,
+    hints: ["Nổi tiếng với hàng nghìn đảo đá vôi.", "Vịnh Hạ Long."],
+    solution: "Vịnh Hạ Long (Quảng Ninh) là Di sản Thiên nhiên Thế giới nổi tiếng."
+  },
+  {
+    id: "dex-53", topicKey: "bien-dao-viet-nam", chapter: "Chương 4: Biển đảo & Chủ đề chung",
     level: "Vận dụng", type: "Trắc nghiệm",
-    question: "Phát triển kinh tế biển tổng hợp ở Việt Nam gồm 4 nhóm ngành chính nào?",
+    question: "Hành động nào góp phần bảo vệ môi trường biển đảo nước ta?",
     options: [
-      "Khai thác – nuôi trồng thủy sản; Du lịch biển đảo; Giao thông vận tải biển; Khai thác khoáng sản – dầu khí",
-      "Trồng lúa mì; Chăn nuôi cừu; Khai thác băng; Đường sắt cao tốc",
-      "Chỉ đánh bắt cá ven bờ bằng thuyền nan",
-      "Chỉ khai thác cát biển"
+      "Giảm rác thải nhựa ven biển, không đánh bắt bằng thuốc nổ và xung kích bảo vệ rừng ngập mặn",
+      "Xả nước thải chưa qua xử lí trực tiếp ra biển",
+      "Khai thác san hô làm đồ lưu niệm",
+      "Dùng lưới mắt nhỏ đánh bắt tận diệt cá con"
     ],
     answer: 0,
-    hints: [
-      "Xác định yêu cầu: Kể đủ 4 trụ cột kinh tế biển.",
-      "Đọc bản đồ biển: Cảng biển, bãi biển đẹp, ngư trường cá tôm, thềm lục địa dầu khí.",
-      "Tìm mối liên hệ: Kết hợp 4 ngành giúp khai thác hiệu quả và bền vững vùng biển 1 triệu km².",
-      "Giải thích: Gắn với bảo vệ môi trường và chủ quyền biển đảo.",
-      "Kết luận: Đáp án A."
-    ],
-    solution: "Kinh tế biển tổng hợp gồm: thủy sản, du lịch biển đảo, giao thông hàng hải (cảng biển) và dầu khí/khoáng sản biển."
+    hints: ["Phát triển kinh tế biển bền vững.", "Giảm rác nhựa, bảo vệ rừng ngập mặn."],
+    solution: "Hạn chế rác thải nhựa, bảo vệ hệ sinh thái san hô và rừng ngập mặn giúp giữ biển sạch bền vững."
   },
   {
-    id: "dex-60", topicKey: "dan-cu-kinh-te", chapter: "Chương 4: Dân cư & Kinh tế",
+    id: "dex-54", topicKey: "bien-dao-viet-nam", chapter: "Chương 4: Biển đảo & Chủ đề chung",
+    level: "Thông hiểu", type: "Trắc nghiệm",
+    question: "Văn minh châu thổ sông Hồng gắn liền với công trình trị thủy nào từ hàng nghìn năm nay?",
+    options: ["Hệ thống đê điều đồ sộ chống lũ", "Hệ thống kênh rạch chằng chịt không đê", "Hồ thủy điện bậc thang", "Ruộng bậc thang vùng cao"],
+    answer: 0,
+    hints: ["Nước sông Hồng mùa lũ dâng rất nhanh nên cần đắp đê.", "Hệ thống đê điều."],
+    solution: "Cư dân châu thổ sông Hồng sáng tạo hệ thống đê điều kiên cố để trị thủy và canh tác lúa nước."
+  },
+  {
+    id: "dex-55", topicKey: "bien-dao-viet-nam", chapter: "Chương 4: Biển đảo & Chủ đề chung",
+    level: "Thông hiểu", type: "Trắc nghiệm",
+    question: "Đặc trưng nổi bật của cư dân châu thổ sông Cửu Long trước mùa nước nổi hằng năm là gì?",
+    options: [
+      "Chủ động 'sống chung với lũ', khai thác nguồn lợi thủy sản và phù sa",
+      "Xây tường bê tông cao 10 m quanh đồng ruộng",
+      "Di cư hết lên vùng núi cao",
+      "Ngừng hoàn toàn mọi hoạt động kinh tế"
+    ],
+    answer: 0,
+    hints: ["Lũ sông Cửu Long lên chậm và hiền hòa.", "Sống chung với lũ."],
+    solution: "Nhờ Biển Hồ điều tiết, lũ sông Cửu Long hiền hòa nên người dân sống chung với lũ, đón phù sa và thủy sản."
+  },
+  {
+    id: "dex-56", topicKey: "bien-dao-viet-nam", chapter: "Chương 4: Biển đảo & Chủ đề chung",
+    level: "Vận dụng", type: "Trắc nghiệm",
+    question: "Hiện tượng thiên tai nào đang đe dọa trực tiếp sản xuất nông nghiệp và nguồn nước ngọt ở Đồng bằng sông Cửu Long vào mùa khô?",
+    options: ["Hạn hán và xâm nhập mặn", "Bão tuyết", "Động đất mạnh", "Băng giá"],
+    answer: 0,
+    hints: ["Nước biển dâng và lưu lượng sông Mê Kông giảm vào mùa khô.", "Hạn hán và xâm nhập mặn."],
+    solution: "Hạn hán và xâm nhập mặn là thách thức lớn nhất với Đồng bằng sông Cửu Long mùa khô."
+  },
+  {
+    id: "dex-57", topicKey: "bien-dao-viet-nam", chapter: "Chương 4: Biển đảo & Chủ đề chung",
+    level: "Nhận biết", type: "Trắc nghiệm",
+    question: "Sau sắp xếp đơn vị hành chính năm 2025, vùng Đồng bằng sông Cửu Long có tỉnh nào được hợp nhất từ Tiền Giang và Đồng Tháp?",
+    options: ["Tỉnh Đồng Tháp", "Tỉnh Vĩnh Long", "Tỉnh An Giang", "Tỉnh Cà Mau"],
+    answer: 0,
+    hints: ["Tiền Giang và Đồng Tháp hợp nhất lấy tên chung là Đồng Tháp.", "Tỉnh Đồng Tháp."],
+    solution: "Theo Nghị quyết 202/2025/QH15, tỉnh Tiền Giang và tỉnh Đồng Tháp hợp nhất thành tỉnh Đồng Tháp."
+  },
+  {
+    id: "dex-58", topicKey: "bien-dao-viet-nam", chapter: "Chương 4: Biển đảo & Chủ đề chung",
+    level: "Thông hiểu", type: "Trắc nghiệm",
+    question: "Mô hình sản xuất nào ở Đồng bằng sông Cửu Long giúp thích ứng hiệu quả với xâm nhập mặn?",
+    options: ["Mô hình luân canh 'Lúa – Tôm' kết hợp giữ rừng ngập mặn", "Phá toàn bộ rừng ngập mặn", "Chỉ trồng một loại cây ưa ngọt quanh năm", "Khai thác cát sông quá mức"],
+    answer: 0,
+    hints: ["Mùa mưa trồng lúa, mùa khô mặn nuôi tôm.", "Mô hình Lúa – Tôm."],
+    solution: "Mô hình Lúa – Tôm tận dụng linh hoạt hai mùa ngọt – mặn giúp nông dân thích ứng biến đổi khí hậu."
+  },
+  {
+    id: "dex-59", topicKey: "bien-dao-viet-nam", chapter: "Chương 4: Biển đảo & Chủ đề chung",
+    level: "Thông hiểu", type: "Trắc nghiệm",
+    question: "Ý nghĩa chiến lược của Biển Đông đối với Việt Nam về mặt giao thông và quốc phòng là:",
+    options: [
+      "Là tuyến hàng hải quốc tế huyết mạch nối Thái Bình Dương – Ấn Độ Dương và là lá chắn phòng thủ phía đông",
+      "Chỉ dùng để tắm biển mùa hè",
+      "Không có giá trị giao thương",
+      "Ngăn cản hoàn toàn giao lưu quốc tế"
+    ],
+    answer: 0,
+    hints: ["Tuyến đường biển nhộn nhịp bậc nhất thế giới.", "Giao thông hàng hải và lá chắn quốc phòng."],
+    solution: "Biển Đông là tuyến hàng hải huyết mạch và có vị trí chiến lược về an ninh, quốc phòng."
+  },
+  {
+    id: "dex-60", topicKey: "bien-dao-viet-nam", chapter: "Chương 4: Biển đảo & Chủ đề chung",
+    level: "Vận dụng", type: "Trắc nghiệm",
+    question: "Công ước quốc tế nào là cơ sở pháp lí quan trọng nhất để Việt Nam giải quyết hòa bình các tranh chấp trên Biển Đông?",
+    options: [
+      "Công ước Liên hợp quốc về Luật Biển năm 1982 (UNCLOS 1982)",
+      "Hiệp định thương mại tự do",
+      "Công ước về khí hậu Paris",
+      "Quy tắc giao thông đường bộ"
+    ],
+    answer: 0,
+    hints: ["Viết tắt là UNCLOS 1982.", "Công ước Luật Biển 1982."],
+    solution: "Việt Nam kiên trì giải quyết tranh chấp bằng biện pháp hòa bình trên cơ sở UNCLOS 1982."
+  },
+  {
+    id: "dex-61", topicKey: "bien-dao-viet-nam", chapter: "Chương 4: Biển đảo & Chủ đề chung",
+    level: "Nhận biết", type: "Trắc nghiệm",
+    question: "Vùng nước nằm phía bên trong đường cơ sở, tiếp giáp với bờ biển được gọi là gì?",
+    options: ["Nội thủy", "Lãnh hải", "Vùng đặc quyền kinh tế", "Thềm lục địa"],
+    answer: 0,
+    hints: ["Có chế độ pháp lí như lãnh thổ đất liền.", "Nội thủy."],
+    solution: "Nội thủy là vùng nước phía trong đường cơ sở và giáp với bờ biển."
+  },
+  {
+    id: "dex-62", topicKey: "bien-dao-viet-nam", chapter: "Chương 4: Biển đảo & Chủ đề chung",
     level: "Vận dụng cao", type: "Trắc nghiệm",
-    question: "Vì sao phát triển giao thông vận tải (đường cao tốc Bắc – Nam, cảng biển, sân bay) được xem là 'mạch máu' thúc đẩy chuyển dịch kinh tế các vùng?",
+    question: "Vì sao việc giữ gìn văn hóa châu thổ sông Hồng và sông Cửu Long phải gắn với bảo vệ môi trường nước?",
     options: [
-      "Giúp kết nối vùng nguyên liệu với nhà máy chế biến, cảng xuất khẩu, giảm chi phí vận chuyển và thu hút đầu tư",
-      "Vì đường bộ làm giảm diện tích đất nông nghiệp xuống 0%",
-      "Vì giao thông làm thay đổi khí hậu nhiệt đới",
-      "Vì chỉ có đường thủy mới chở được người"
+      "Vì sông ngòi cung cấp nước sinh hoạt, phù sa nông nghiệp và nuôi dưỡng không gian văn hóa (chợ nổi, lễ hội sông nước)",
+      "Vì sông không liên quan đến đời sống dân cư",
+      "Vì chỉ có thành phố mới cần nước sạch",
+      "Vì đê điều tự thay thế hoàn toàn nước sông"
     ],
     answer: 0,
-    hints: [
-      "Xác định yêu cầu: Phân tích vai trò ngành dịch vụ giao thông vận tải.",
-      "Đọc bản đồ: Cao tốc Bắc – Nam nối liền 6 vùng kinh tế.",
-      "Tìm mối liên hệ: Rút ngắn thời gian vận chuyển nông sản, hàng hóa tới cảng và thị trường.",
-      "Giải thích: Vùng sâu vùng xa dễ tiếp cận giáo dục, y tế và du lịch.",
-      "Kết luận: Đáp án A."
-    ],
-    solution: "Giao thông hiện đại kết nối các vùng nguyên liệu với trung tâm chế biến và cảng biển, giảm chi phí logistics và thúc đẩy đầu tư."
-  },
-  {
-    id: "dex-61", topicKey: "dan-cu-kinh-te", chapter: "Chương 4: Dân cư & Kinh tế",
-    level: "Nhận biết", type: "Điền vào chỗ trống",
-    question: "Tuyến đường bộ huyết mạch xuyên suốt từ Bắc vào Nam của nước ta là Quốc lộ ____ (hoặc đường Hồ Chí Minh).",
-    answerText: "1A",
-    accepts: ["1a", "1", "quốc lộ 1a"],
-    hints: [
-      "Xác định yêu cầu: Nêu tên tuyến quốc lộ xương sống Bắc – Nam.",
-      "Đọc bản đồ giao thông: Chạy từ cửa khẩu Hữu Nghị (Lạng Sơn) tới Năm Căn (Cà Mau).",
-      "Tìm mối liên hệ: Nối hầu hết các trung tâm kinh tế lớn ven biển.",
-      "Giải thích: Quốc lộ 1A (hoặc 1).",
-      "Kết luận: 1A."
-    ],
-    solution: "Quốc lộ 1A là tuyến đường bộ huyết mạch dài nhất nối liền Bắc – Nam."
-  },
-  {
-    id: "dex-62", topicKey: "dan-cu-kinh-te", chapter: "Chương 4: Dân cư & Kinh tế",
-    level: "Vận dụng", type: "Viết đoạn văn ngắn",
-    question: "Viết đoạn văn ngắn (3–4 câu) phân tích thế mạnh tự nhiên và kinh tế của một vùng kinh tế ở Việt Nam mà em yêu thích (ví dụ Đồng bằng sông Cửu Long hoặc Tây Nguyên).",
-    answerText: "tự luận",
-    isOpenEnded: true,
-    sampleKeywords: ["đất", "khí hậu", "nông nghiệp", "thế mạnh", "xuất khẩu"],
-    hints: [
-      "Xác định yêu cầu: Chọn 1 vùng và liên kết tự nhiên với kinh tế.",
-      "Đọc bản đồ: ĐBSCL có đất phù sa, sông nước; Tây Nguyên có đất bazan, cao nguyên.",
-      "Tìm mối liên hệ: Tự nhiên tạo sản phẩm đặc trưng (lúa, cá, trái cây hoặc cà phê, thủy điện).",
-      "Giải thích: Đóng góp lớn cho xuất khẩu và đời sống.",
-      "Kết luận: Viết 3–4 câu súc tích."
-    ],
-    solution: "Đồng bằng sông Cửu Long có diện tích đất phù sa màu mỡ rộng khoảng 40.000 km², khí hậu cận xích đạo nóng ẩm quanh năm và mạng lưới sông ngòi kênh rạch dày đặc. Nhờ điều kiện tự nhiên thuận lợi, vùng trở thành vựa lúa gạo, trái cây và trung tâm nuôi trồng thủy sản lớn nhất cả nước, đóng góp quan trọng vào kim ngạch xuất khẩu nông – thủy sản của Việt Nam."
+    hints: ["Nước sông nuôi sống đồng bằng và văn hóa truyền thống.", "Cung cấp phù sa, nước sạch và không gian văn hóa."],
+    solution: "Bảo vệ nguồn nước và hệ sinh thái sông giúp duy trì sinh kế và bản sắc văn hóa của cả hai vùng châu thổ."
   }
 ];

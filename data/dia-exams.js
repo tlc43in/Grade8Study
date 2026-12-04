@@ -15,7 +15,7 @@ window.DIA8_DATA.exams = {
           question: "Đường bờ biển hình chữ S của nước ta dài khoảng bao nhiêu km?",
           options: ["3.260 km", "1.650 km", "4.600 km", "500 km"],
           answer: 0,
-          solution: "Đường bờ biển Việt Nam kéo dài từ Móng Cái (Quảng Ninh) đến Hà Tiên (Kiên Giang) dài 3.260 km."
+          solution: "Đường bờ biển Việt Nam kéo dài từ Móng Cái (Quảng Ninh) đến Hà Tiên (An Giang) dài 3.260 km."
         },
         {
           id: "d15-2", type: "mcq", topicKey: "tu-nhien", points: 2,
@@ -32,7 +32,7 @@ window.DIA8_DATA.exams = {
         {
           id: "d15-3", type: "mcq", topicKey: "tu-nhien", points: 2,
           question: "Điểm cực Nam trên đất liền của nước ta thuộc tỉnh:",
-          options: ["Cà Mau", "Kiên Giang", "Bạc Liêu", "An Giang"],
+          options: ["Cà Mau", "An Giang", "Đồng Tháp", "Vĩnh Long"],
           answer: 0,
           solution: "Điểm cực Nam trên đất liền ở xã Đất Mũi, huyện Ngọc Hiển, tỉnh Cà Mau ($8^\\circ 34'\\text{B}$)."
         },
@@ -121,46 +121,62 @@ window.DIA8_DATA.exams = {
     },
     {
       id: "dia-chuong",
-      title: "Đề ôn tập Chương 4 – Dân cư, Kinh tế & Kỹ năng Địa lí",
+      title: "Đề ôn tập Chương 4 – Biển đảo Việt Nam & Chủ đề chung",
       mode: "chapter",
       durationMin: 45,
       level: "Khá",
-      description: "Tổng ôn mật độ dân số, phân bố dân cư, chuyển dịch cơ cấu GDP, các vùng kinh tế và tính toán số liệu.",
+      description: "Tổng ôn vùng biển Việt Nam theo Luật Biển 2012, tài nguyên – chủ quyền Biển Đông và văn minh châu thổ sông Hồng, sông Cửu Long.",
       questions: [
         {
-          id: "dc-1", type: "mcq", topicKey: "dan-cu-kinh-te", points: 2,
-          question: "Trong cơ cấu GDP Việt Nam hiện nay, khu vực kinh tế nào chiếm tỉ trọng cao nhất?",
-          options: ["Dịch vụ", "Nông – Lâm – Ngư nghiệp", "Khai khoáng đơn thuần", "Kinh tế tự cấp"],
-          answer: 0,
-          solution: "Khu vực Dịch vụ chiếm tỉ trọng lớn nhất (trên 42% GDP), tiếp theo là Công nghiệp – Xây dựng."
-        },
-        {
-          id: "dc-2", type: "mcq", topicKey: "dan-cu-kinh-te", points: 2,
-          question: "Vùng nào sau đây nổi tiếng là vùng chuyên canh cây công nghiệp lâu năm (cà phê, hồ tiêu, cao su) trên đất đỏ bazan?",
-          options: ["Tây Nguyên", "Đồng bằng sông Hồng", "Đồng bằng sông Cửu Long", "Duyên hải Bắc Trung Bộ"],
-          answer: 0,
-          solution: "Tây Nguyên có diện tích đất đỏ bazan màu mỡ rộng lớn, dẫn đầu cả nước về cà phê và hồ tiêu."
-        },
-        {
-          id: "dc-3", type: "fill", topicKey: "dan-cu-kinh-te", points: 2,
-          question: "Một thành phố có dân số $2.400.000$ người và diện tích $1.200\\text{ km}^2$. Mật độ dân số là ____ người/km².",
-          accepts: ["2000", "2.000"],
-          solution: "$2.400.000 : 1.200 = 2.000\\text{ người/km}^2$."
-        },
-        {
-          id: "dc-4", type: "fill", topicKey: "dan-cu-kinh-te", points: 2,
-          question: "Năm 2023, tỉ suất sinh là $14{,}5\\text{‰}$, tỉ suất tử là $6{,}0\\text{‰}$. Tỉ lệ gia tăng tự nhiên dân số là ____ %.",
-          accepts: ["0.85", "0,85", "0.85%", "0,85%"],
-          solution: "$(14{,}5 - 6{,}0)\\text{‰} = 8{,}5\\text{‰} = 0{,}85\\%$."
-        },
-        {
-          id: "dc-5", type: "essay", topicKey: "dan-cu-kinh-te", points: 2,
-          question: "Phân tích thuận lợi và khó khăn của sự phân bố dân cư không đều giữa đồng bằng và miền núi ở Việt Nam.",
-          rubric: [
-            "Đồng bằng đông dân: thuận lợi lao động dồi dào, thị trường lớn; khó khăn ùn tắc, ô nhiễm, thiếu đất ở.",
-            "Miền núi thưa dân: giàu tài nguyên rừng, khoáng sản, thủy điện nhưng thiếu nhân lực có trình độ để khai thác."
+          id: "dc-1", type: "mcq", topicKey: "bien-dao-viet-nam", points: 2,
+          question: "Theo Luật Biển Việt Nam năm 2012, vùng biển nước ta bao gồm mấy bộ phận hợp thành?",
+          options: [
+            "5 bộ phận (nội thủy, lãnh hải, vùng tiếp giáp lãnh hải, vùng đặc quyền kinh tế, thềm lục địa)",
+            "3 bộ phận (nội thủy, lãnh hải, vùng trời)",
+            "2 bộ phận (vùng bờ và vùng khơi)",
+            "4 bộ phận (sông ngòi, cửa biển, hải đảo, đại dương)"
           ],
-          solution: "Phân bố dân cư không đều vừa tạo thế mạnh nhân lực cho đô thị – đồng bằng, vừa gây áp lực hạ tầng và làm miền núi thiếu lao động phát triển kinh tế."
+          answer: 0,
+          solution: "Vùng biển Việt Nam gồm 5 bộ phận: nội thủy, lãnh hải, vùng tiếp giáp lãnh hải, vùng đặc quyền kinh tế và thềm lục địa."
+        },
+        {
+          id: "dc-2", type: "mcq", topicKey: "bien-dao-viet-nam", points: 2,
+          question: "Hai quần đảo xa bờ Hoàng Sa và Trường Sa hiện nay lần lượt thuộc đơn vị hành chính nào của nước ta?",
+          options: [
+            "TP. Đà Nẵng (Hoàng Sa) và tỉnh Khánh Hòa (Trường Sa)",
+            "Tỉnh Quảng Ninh và TP. Hải Phòng",
+            "TP. Cần Thơ và tỉnh Cà Mau",
+            "Tỉnh Nghệ An và tỉnh Hà Tĩnh"
+          ],
+          answer: 0,
+          solution: "Quần đảo Hoàng Sa thuộc TP. Đà Nẵng; quần đảo Trường Sa thuộc tỉnh Khánh Hòa."
+        },
+        {
+          id: "dc-3", type: "fill", topicKey: "bien-dao-viet-nam", points: 2,
+          question: "Theo Luật Biển Việt Nam 2012, Vùng đặc quyền kinh tế có chiều rộng ____ hải lí tính từ đường cơ sở.",
+          accepts: ["200", "200 hải lí", "200 hải lý"],
+          solution: "Vùng đặc quyền kinh tế rộng 200 hải lí tính từ đường cơ sở."
+        },
+        {
+          id: "dc-4", type: "mcq", topicKey: "bien-dao-viet-nam", points: 2,
+          question: "Điểm khác biệt nổi bật về trị thủy và thích ứng với lũ giữa châu thổ sông Hồng và châu thổ sông Cửu Long là gì?",
+          options: [
+            "Châu thổ sông Hồng đắp hệ thống đê điều đồ sộ chống lũ; châu thổ sông Cửu Long sống chung với lũ mùa nước nổi",
+            "Châu thổ sông Cửu Long đắp đê cao hơn sông Hồng",
+            "Châu thổ sông Hồng không bao giờ có lũ",
+            "Cả hai vùng đều không trồng lúa nước"
+          ],
+          answer: 0,
+          solution: "Sông Hồng lũ lên nhanh, mạnh nên nhân dân đắp đê trị thủy từ lâu đời; sông Cửu Long lũ hiền hòa nên hình thành văn hóa sống chung với lũ."
+        },
+        {
+          id: "dc-5", type: "essay", topicKey: "bien-dao-viet-nam", points: 2,
+          question: "Phân tích ý nghĩa của việc bảo vệ môi trường biển đảo và giữ vững chủ quyền của Việt Nam trên Biển Đông.",
+          rubric: [
+            "Nêu được vai trò chiến lược của Biển Đông về kinh tế biển (hàng hải, thủy sản, dầu khí, du lịch) và quốc phòng an ninh.",
+            "Đề xuất hành động bảo vệ môi trường biển (giảm rác thải nhựa, bảo vệ rạn san hô, rừng ngập mặn) và giữ vững chủ quyền bằng biện pháp hòa bình theo UNCLOS 1982."
+          ],
+          solution: "Bảo vệ môi trường và chủ quyền Biển Đông giúp phát triển kinh tế biển bền vững, bảo tồn hệ sinh thái biển và giữ vững toàn vẹn lãnh thổ thiêng liêng của Tổ quốc."
         }
       ]
     },
@@ -170,7 +186,7 @@ window.DIA8_DATA.exams = {
       mode: "final",
       durationMin: 45,
       level: "Tổng hợp",
-      description: "Đề thi cuối năm bao phủ Tự nhiên (Vị trí, Địa hình, Khí hậu, Thủy văn, Đất–Sinh vật), Dân cư, Kinh tế và Kỹ năng Địa lí.",
+      description: "Đề thi cuối năm bao phủ Tự nhiên Việt Nam (Vị trí, Địa hình, Khí hậu, Thủy văn, Đất–Sinh vật), Biển đảo Việt Nam, Chủ đề chung và Kỹ năng Địa lí.",
       questions: [
         {
           id: "df-1", type: "mcq", topicKey: "tu-nhien", points: 1,
@@ -201,24 +217,24 @@ window.DIA8_DATA.exams = {
           solution: "Đất feralit chiếm khoảng 65% diện tích tự nhiên cả nước."
         },
         {
-          id: "df-5", type: "mcq", topicKey: "dan-cu-kinh-te", points: 1,
-          question: "Vùng nào dẫn đầu cả nước về công nghiệp chế biến, cảng biển và thu hút đầu tư nước ngoài?",
-          options: ["Đông Nam Bộ", "Tây Nguyên", "Trung du miền núi Bắc Bộ", "Bắc Trung Bộ"],
+          id: "df-5", type: "mcq", topicKey: "bien-dao-viet-nam", points: 1,
+          question: "Theo Luật Biển Việt Nam 2012, Lãnh hải của nước ta có chiều rộng bao nhiêu hải lí tính từ đường cơ sở?",
+          options: ["12 hải lí", "24 hải lí", "200 hải lí", "100 hải lí"],
           answer: 0,
-          solution: "Đông Nam Bộ (TP.HCM, Bình Dương, Đồng Nai, Bà Rịa – Vũng Tàu) là đầu tàu kinh tế – công nghiệp."
+          solution: "Lãnh hải Việt Nam rộng 12 hải lí tính từ đường cơ sở ra phía biển."
         },
         {
           id: "df-6", type: "mcq", topicKey: "dat-sinh-vat", points: 1,
-          question: "Để thể hiện tốc độ tăng trưởng sản lượng lúa từ năm 2010 đến 2023 (lấy năm 2010 = 100%), biểu đồ nào phù hợp nhất?",
-          options: ["Biểu đồ đường", "Biểu đồ tròn", "Biểu đồ thanh ngang 1 năm", "Lát cắt địa hình"],
+          question: "Để thể hiện sự thay đổi cơ cấu diện tích rừng (tự nhiên và rừng trồng) qua nhiều năm (%), biểu đồ nào phù hợp nhất?",
+          options: ["Biểu đồ miền", "Biểu đồ tròn 1 năm", "Lát cắt địa hình", "Biểu đồ thanh ngang đơn"],
           answer: 0,
-          solution: "Biểu đồ đường dùng để thể hiện tốc độ tăng trưởng (%) qua nhiều mốc thời gian."
+          solution: "Biểu đồ miền dùng để thể hiện sự chuyển dịch cơ cấu (%) qua chuỗi nhiều năm."
         },
         {
-          id: "df-7", type: "fill", topicKey: "dan-cu-kinh-te", points: 2,
-          question: "Tổng GDP một địa phương là $400$ nghìn tỉ đồng, trong đó Dịch vụ đạt $180$ nghìn tỉ đồng. Tỉ trọng ngành Dịch vụ chiếm ____ %.",
-          accepts: ["45", "45%"],
-          solution: "$(180 : 400) \\times 100\\% = 45\\%$."
+          id: "df-7", type: "fill", topicKey: "khi-hau-thuy-van", points: 2,
+          question: "Một trạm khí tượng đo được lượng mưa cả năm là $2.000\\text{ mm}$, trong đó 6 tháng mùa mưa đạt $1.600\\text{ mm}$. Tỉ trọng lượng mưa mùa mưa chiếm ____ %.",
+          accepts: ["80", "80%"],
+          solution: "$(1.600 : 2.000) \\times 100\\% = 80\\%$."
         },
         {
           id: "df-8", type: "essay", topicKey: "tu-nhien", points: 2,

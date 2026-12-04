@@ -4,7 +4,7 @@ window.HOA8_DATA.exams = {
   coreExams: [
     {
       id: "hoa-15p",
-      title: "Kiểm tra 15 phút – Nguyên tử, CTHH & Quy tắc hóa trị",
+      title: "Kiểm tra 15 phút – Nguyên tử, Phân tử & Phản ứng hóa học",
       mode: "15p",
       durationMin: 15,
       level: "Trung bình",
@@ -25,11 +25,16 @@ window.HOA8_DATA.exams = {
           solution: "$\\text{CaCO}_3$ cấu tạo từ 3 nguyên tố (Ca, C, O) nên là hợp chất."
         },
         {
-          id: "h15-3", type: "mcq", topicKey: "nguyen-tu", points: 2,
-          question: "Công thức hóa học đúng của hợp chất tạo bởi Mg (hóa trị II) và Cl (hóa trị I) là:",
-          options: ["$\\text{MgCl}_2$", "$\\text{MgCl}$", "$\\text{Mg}_2\\text{Cl}$", "$\\text{Mg}_2\\text{Cl}_2$"],
+          id: "h15-3", type: "mcq", topicKey: "phan-ung", points: 2,
+          question: "Quá trình nào sau đây là <strong>biến đổi hóa học</strong>?",
+          options: [
+            "Đinh sắt để lâu ngoài không khí ẩm bị gỉ sét",
+            "Hòa tan đường vào nước",
+            "Uốn cong dây đồng",
+            "Nước đá tan chảy thành nước lỏng"
+          ],
           answer: 0,
-          solution: "Quy tắc hóa trị: $x\\cdot II = y\\cdot I \\Rightarrow \\text{MgCl}_2$."
+          solution: "Sắt tác dụng với oxi và hơi nước tạo thành chất mới (gỉ sắt) nên là biến đổi hóa học."
         },
         {
           id: "h15-4", type: "fill", topicKey: "nguyen-tu", points: 2,
@@ -143,10 +148,10 @@ window.HOA8_DATA.exams = {
       questions: [
         {
           id: "hf-1", type: "mcq", topicKey: "nguyen-tu", points: 1.5,
-          question: "Công thức hóa học của Canxi hiđroxit (Ca hóa trị II, nhóm OH hóa trị I) là:",
-          options: ["$\\text{Ca(OH)}_2$", "$\\text{CaOH}$", "$\\text{Ca}_2\\text{OH}$", "$\\text{CaO}$"],
+          question: "Phân tử khối của Canxi hiđroxit $\\text{Ca(OH)}_2$ (biết $\\text{Ca} = 40, \\text{O} = 16, \\text{H} = 1$) là:",
+          options: ["$74\\text{ amu}$", "$57\\text{ amu}$", "$58\\text{ amu}$", "$114\\text{ amu}$"],
           answer: 0,
-          solution: "Quy tắc hóa trị: $\\text{Ca(OH)}_2$."
+          solution: "$\\text{PTK}(\\text{Ca(OH)}_2) = 40 + 2 \\cdot (16 + 1) = 74\\text{ amu}$."
         },
         {
           id: "hf-2", type: "mcq", topicKey: "phan-ung", points: 1.5,

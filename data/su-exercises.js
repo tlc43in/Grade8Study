@@ -271,7 +271,6 @@ window.SU8_DATA.exercises = [
     id: "uex-16", topicKey: "the-gioi-can-dai", chapter: "Chương 1: Thế giới cận đại",
     level: "Vận dụng", type: "Viết đoạn văn ngắn",
     question: "Viết đoạn văn ngắn (3–4 câu) nêu tác động tích cực và hạn chế của Cách mạng công nghiệp thế kỉ XVIII–XIX đối với đời sống con người.",
-    answerText: "tự luận",
     isOpenEnded: true,
     sampleKeywords: ["năng suất", "máy móc", "giao thông", "công nhân", "ô nhiễm"],
     hints: [
@@ -343,7 +342,7 @@ window.SU8_DATA.exercises = [
     answer: 0,
     hints: [
       "Xác định mốc thời gian: 1771 (khởi nghĩa), 1785 (chống Xiêm), 1789 (chống Thanh).",
-      "Xác định địa danh: Bình Định → Tiền Giang → Thăng Long.",
+      "Xác định địa danh: Bình Định → Đồng Tháp (sông Tiền) → Thăng Long.",
       "Tìm kết quả: Lần lượt đánh đổ phong kiến cát cứ và ngoại xâm.",
       "Liên hệ bối cảnh: Nguyễn Huệ lên ngôi Hoàng đế Quang Trung cuối năm 1788.",
       "Kết luận: Đáp án A."
@@ -443,17 +442,17 @@ window.SU8_DATA.exercises = [
   {
     id: "uex-26", topicKey: "viet-nam-xvi-xviii", chapter: "Chương 2: Việt Nam XVI–XVIII",
     level: "Nhận biết", type: "Đọc bản đồ và xác định địa điểm",
-    question: "Trên bản đồ chiến dịch Rạch Gầm – Xoài Mút (1785), trận địa mai phục thủy quân của Nguyễn Huệ nằm trên đoạn sông nào thuộc tỉnh Tiền Giang ngày nay?",
+    question: "Trên bản đồ chiến dịch Rạch Gầm – Xoài Mút (1785), trận địa mai phục thủy quân của Nguyễn Huệ nằm trên đoạn sông nào thuộc tỉnh Đồng Tháp ngày nay?",
     options: ["Sông Tiền (đoạn từ Rạch Gầm đến Xoài Mút)", "Sông Hồng", "Sông Mã", "Sông Cầu"],
     answer: 0,
     hints: [
       "Xác định mốc thời gian: Tháng 1/1785.",
-      "Đọc bản đồ: Vùng đồng bằng sông Cửu Long (tỉnh Tiền Giang).",
+      "Đọc bản đồ: Vùng đồng bằng sông Cửu Long (tỉnh Đồng Tháp).",
       "Tìm sự kiện: Lợi dụng thủy triều lên xuống và cù lao Thới Sơn trên sông Tiền.",
       "Liên hệ bối cảnh: Tiêu diệt 5 vạn quân Xiêm xâm lược.",
       "Kết luận: Sông Tiền."
     ],
-    solution: "Trận Rạch Gầm – Xoài Mút diễn ra trên sông Tiền (tỉnh Tiền Giang)."
+    solution: "Trận Rạch Gầm – Xoài Mút diễn ra trên sông Tiền (tỉnh Đồng Tháp)."
   },
   {
     id: "uex-27", topicKey: "viet-nam-xvi-xviii", chapter: "Chương 2: Việt Nam XVI–XVIII",
@@ -544,7 +543,6 @@ window.SU8_DATA.exercises = [
     id: "uex-32", topicKey: "viet-nam-xvi-xviii", chapter: "Chương 2: Việt Nam XVI–XVIII",
     level: "Vận dụng", type: "Viết đoạn văn ngắn",
     question: "Viết đoạn văn ngắn (3–4 câu) rút ra bài học từ tinh thần đoàn kết và tốc độ hành quân của nghĩa quân Tây Sơn trong đại thắng Ngọc Hồi – Đống Đa (1789).",
-    answerText: "tự luận",
     isOpenEnded: true,
     sampleKeywords: ["đoàn kết", "thần tốc", "chủ động", "quang trung", "yêu nước"],
     hints: [
@@ -787,7 +785,6 @@ window.SU8_DATA.exercises = [
     id: "uex-46", topicKey: "viet-nam-xix", chapter: "Chương 3: Triều Nguyễn & Kỹ năng",
     level: "Vận dụng", type: "Viết đoạn văn ngắn",
     question: "Viết đoạn văn ngắn (3–4 câu) phân tích vì sao khi đọc một tư liệu lịch sử trên mạng hoặc sách cũ, chúng ta phải kiểm tra nguồn gốc và phân biệt giữa sự thật với quan điểm.",
-    answerText: "tự luận",
     isOpenEnded: true,
     sampleKeywords: ["nguồn", "kiểm chứng", "sự thật", "quan điểm", "khách quan"],
     hints: [
@@ -1071,7 +1068,6 @@ window.SU8_DATA.exercises = [
     id: "uex-62", topicKey: "the-gioi-cuoi-xix-dau-xx", chapter: "Chương 4: Đế quốc & KHKT",
     level: "Vận dụng", type: "Viết đoạn văn ngắn",
     question: "Viết đoạn văn ngắn (3–4 câu) nêu suy nghĩ của em về giá trị của hòa bình và bài học học sinh cần làm hôm nay khi nhìn lại hai cuộc chiến tranh và phong trào giữ nước.",
-    answerText: "tự luận",
     isOpenEnded: true,
     sampleKeywords: ["hòa bình", "độc lập", "học tập", "đoàn kết", "cống hiến"],
     hints: [

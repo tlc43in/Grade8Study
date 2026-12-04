@@ -397,7 +397,7 @@ window.LY8_DATA.exercises = [
   {
     id: "lex-26", topicKey: "ap-suat", chapter: "Chương 2: Áp suất & Ác-si-mét",
     level: "Vận dụng cao", type: "Tính toán vật lý",
-    question: "Từ bài tập trên (khối sắt có $F_A = 6\\text{ N}$ trong nước $d = 10\\,000\\text{ N/m}^3$), thể tích của khối vật đó bằng bao nhiêu $\\text{cm}^3$? (Biết $1\\text{ m}^3 = 1\\,000\\,000\\text{ cm}^3$)",
+    question: "Từ bài tập trên (khối vật bằng đá có $F_A = 6\\text{ N}$ trong nước $d = 10\\,000\\text{ N/m}^3$), thể tích của khối vật đó bằng bao nhiêu $\\text{cm}^3$? (Biết $1\\text{ m}^3 = 1\\,000\\,000\\text{ cm}^3$)",
     answerText: "600",
     accepts: ["600", "600cm3"],
     hints: [

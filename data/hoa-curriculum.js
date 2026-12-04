@@ -3,80 +3,96 @@ window.HOA8_DATA = window.HOA8_DATA || {};
 window.HOA8_DATA.curriculum = [
   {
     id: "h-ch1",
-    week: "Tuần 1 – 7",
-    title: "Chương 1: Chất, Nguyên tử, Công thức hóa học & Hóa trị",
-    topicKey: "nguyen-tu",
-    description: "Chất, nguyên tử, phân tử, nguyên tố hóa học, bảng tuần hoàn, công thức hóa học và quy tắc hóa trị.",
+    week: "Tuần 1 – 6",
+    title: "Chương 1: Biến đổi vật lí – hóa học & Tốc độ phản ứng (KHTN 8)",
+    topicKey: "nguyen-tu-cthh",
+    description: "Phân biệt biến đổi vật lí và biến đổi hóa học, nhận biết phản ứng hóa học, tốc độ phản ứng và chất xúc tác.",
     lessons: [
       {
         id: "h-ch1-b1",
-        title: "Bài 1: Chất, Nguyên tử, Phân tử & Bảng tuần hoàn",
+        title: "Bài 1: Biến đổi vật lí và Biến đổi hóa học",
         objectives: [
-          "Phân biệt được vật thể và chất, đơn chất và hợp chất.",
-          "Nắm vững cấu tạo nguyên tử (hạt nhân gồm proton, neutron; vỏ gồm electron) và ý nghĩa bảng tuần hoàn."
+          "Phân biệt được biến đổi vật lí (không tạo chất mới) và biến đổi hóa học (có tạo chất mới).",
+          "Nhận biết dấu hiệu có phản ứng hóa học xảy ra qua màu sắc, chất khí, kết tủa, tỏa nhiệt/phát sáng."
         ],
         coreKnowledge: [
-          "<strong>Nguyên tử</strong> là hạt vô cùng nhỏ, trung hòa về điện (số proton $p$ = số electron $e$). Hạt nhân mang điện dương ($p$ và $n$); vỏ tạo bởi các electron mang điện âm.",
-          "<strong>Đơn chất</strong> tạo nên từ 1 nguyên tố hóa học (vd: Fe, O₂); <strong>Hợp chất</strong> tạo nên từ 2 nguyên tố trở lên (vd: H₂O, NaCl).",
-          "<strong>Nguyên tố hóa học:</strong> tập hợp những nguyên tử cùng loại có cùng số proton trong hạt nhân."
+          "<strong>Biến đổi vật lí:</strong> Chất chỉ thay đổi trạng thái (rắn, lỏng, khí), hình dạng, kích thước nhưng giữ nguyên bản chất ban đầu (VD: nước đá tan chảy, uốn dây đồng).",
+          "<strong>Biến đổi hóa học:</strong> Có sự tạo thành <strong>chất mới</strong> có tính chất khác chất ban đầu (VD: sắt bị gỉ, đốt cháy than thành khí $CO_2$).",
+          "<strong>Dấu hiệu nhận biết phản ứng hóa học:</strong> Thay đổi màu sắc, xuất hiện chất khí (sủi bọt), xuất hiện chất kết tủa không tan, tỏa nhiệt hoặc phát sáng."
         ],
-        svgDiagram: `<svg viewBox="0 0 360 140" width="340" height="135" xmlns="http://www.w3.org/2000/svg">
-          <circle cx="110" cy="70" r="52" fill="none" stroke="#059669" stroke-width="1.5" stroke-dasharray="4"/>
-          <circle cx="110" cy="70" r="30" fill="none" stroke="#0d9488" stroke-width="1.5"/>
-          <circle cx="110" cy="70" r="13" fill="#dc2626"/>
-          <text x="110" y="74" text-anchor="middle" font-size="10" fill="#fff" font-weight="bold">p + n</text>
-          <circle cx="140" cy="70" r="5" fill="#2563eb"/>
-          <circle cx="80" cy="70" r="5" fill="#2563eb"/>
-          <circle cx="110" cy="18" r="5" fill="#2563eb"/>
-          <text x="255" y="58" text-anchor="middle" font-size="13" font-weight="bold" fill="#047857">Cấu tạo Nguyên tử</text>
-          <text x="255" y="80" text-anchor="middle" font-size="12" fill="#334155">Số p = Số e (Trung hòa điện)</text>
-        </svg>`,
         formulas: [
-          "Nguyên tử khối (NTK) tính bằng đơn vị amu (đvC): H = 1, C = 12, N = 14, O = 16, Na = 23, Mg = 24, Al = 27, S = 32, Cl = 35.5, Ca = 40, Fe = 56, Cu = 64, Zn = 65.",
-          "Phân tử khối (PTK) = Tổng NTK các nguyên tử trong phân tử. Ví dụ: $\\text{PTK}(\\text{H}_2\\text{O}) = 2\\cdot 1 + 16 = 18\\text{ amu}$."
+          { name: "Sơ đồ chữ phản ứng", expr: "$$\\text{Chất tham gia (Chất đầu)} \\longrightarrow \\text{Sản phẩm (Chất mới)}$$", cond: "Điều kiện: $t^\\circ$, xúc tác (nếu có)" },
+          { name: "Ví dụ phản ứng", expr: "$$\\text{Magnesium} + \\text{Oxygen} \\xrightarrow{t^\\circ} \\text{Magnesium oxide}$$", cond: "Tạo chất mới MgO" }
         ],
-        realLife: "Nước tinh khiết (H₂O) là chất tinh khiết; nước khoáng hay nước biển chứa thêm muối khoáng hòa tan nên là hỗn hợp.",
-        safetyNote: "Khi quan sát hóa chất mẫu trong phòng thí nghiệm, không nếm, không ngửi trực tiếp bằng cách dí sát mũi vào miệng lọ.",
-        simpleExplain: "Nguyên tử giống như hệ Mặt Trời thu nhỏ: ở giữa là hạt nhân (mặt trời) mang điện dương, xung quanh là các electron (hành tinh) mang điện âm quay đều!",
-        advancedAnalysis: "Khối lượng nguyên tử tập trung hầu hết ở hạt nhân vì khối lượng electron nhỏ hơn proton và neutron gần 1840 lần.",
+        svgDiagram: `<svg viewBox="0 0 380 90" width="360" height="86" xmlns="http://www.w3.org/2000/svg">
+          <rect x="18" y="18" width="160" height="54" rx="8" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+          <text x="98" y="40" text-anchor="middle" font-size="11" font-weight="bold" fill="#0369a1">Biến đổi VẬT LÍ</text>
+          <text x="98" y="58" text-anchor="middle" font-size="9.5" fill="#0c4a6e">Không tạo chất mới (tan chảy)</text>
+          <rect x="200" y="18" width="162" height="54" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+          <text x="281" y="40" text-anchor="middle" font-size="11" font-weight="bold" fill="#92400e">Biến đổi HÓA HỌC</text>
+          <text x="281" y="58" text-anchor="middle" font-size="9.5" fill="#b45309">Có tạo chất mới (cháy, gỉ sét)</text>
+        </svg>`,
+        example: {
+          problem: "Trong các quá trình sau: (1) Hòa tan muối vào nước; (2) Đốt cháy khí methane ($CH_4$); (3) Cồn bay hơi. Đâu là biến đổi hóa học?",
+          steps: [
+            "Bước 1: Quá trình (1) và (3) không tạo ra chất mới (muối vẫn là muối, cồn chỉ chuyển từ lỏng sang hơi) → Biến đổi vật lí.",
+            "Bước 2: Quá trình (2) đốt cháy $CH_4$ tạo ra chất mới là khí $CO_2$ và hơi nước → Biến đổi hóa học."
+          ]
+        },
+        realLife: "Nung vôi, lên men sữa chua, đốt gas nấu ăn là biến đổi hóa học; còn làm đá lạnh hay xay hạt tiêu là biến đổi vật lí.",
+        simpleExplain: "Cứ kiểm tra xem sau quá trình đó có xuất hiện CHẤT MỚI hay không: có chất mới là biến đổi hóa học, còn vẫn là chất cũ thì chỉ là biến đổi vật lí!",
+        advancedAnalysis: "Trong phản ứng hóa học, liên kết giữa các nguyên tử thay đổi, còn số lượng nguyên tử mỗi nguyên tố trước và sau phản ứng luôn giữ nguyên.",
         quickCheck: {
-          question: "Trong một nguyên tử trung hòa về điện, khẳng định nào luôn đúng?",
-          options: ["Số proton bằng số electron ($p = e$)", "Số proton bằng số neutron", "Số electron bằng số neutron", "Hạt nhân mang điện âm"],
+          question: "Quá trình nào sau đây là BIẾN ĐỔI HÓA HỌC?",
+          options: [
+            "Đinh sắt để lâu trong không khí ẩm bị gỉ nâu",
+            "Đun nước sôi bốc hơi",
+            "Bẻ cong thanh nhôm",
+            "Hòa tan đường vào nước"
+          ],
           answerIndex: 0,
-          explain: "Vì proton mang điện (+1) và electron mang điện (-1) nên nguyên tử trung hòa điện luôn có $p = e$."
+          explain: "Đinh sắt bị gỉ tạo ra chất mới (oxit sắt) nên là biến đổi hóa học."
         }
       },
       {
         id: "h-ch1-b2",
-        title: "Bài 2: Công thức hóa học & Quy tắc hóa trị",
+        title: "Bài 2: Tốc độ phản ứng & Chất xúc tác",
         objectives: [
-          "Đọc và hiểu ý nghĩa của công thức hóa học (biết nguyên tố tạo thành, số nguyên tử mỗi nguyên tố và phân tử khối).",
-          "Vận dụng quy tắc hóa trị để lập công thức hóa học của hợp chất 2 nguyên tố."
+          "Hiểu khái niệm tốc độ phản ứng (nhanh/chậm) và các yếu tố ảnh hưởng đến tốc độ phản ứng.",
+          "Nêu được vai trò của chất xúc tác trong đời sống và sản xuất."
         ],
         coreKnowledge: [
-          "<strong>Công thức hóa học:</strong> đơn chất kim loại viết $A$ (Fe, Cu); phi kim thường có chỉ số $A_x$ (O₂, H₂, N₂); hợp chất $A_xB_y$ (H₂O, CO₂).",
-          "<strong>Quy tắc hóa trị:</strong> Trong công thức $A_x^a B_y^b$, tích chỉ số và hóa trị của nguyên tố này bằng tích chỉ số và hóa trị của nguyên tố kia: $x \\cdot a = y \\cdot b$."
+          "<strong>4 yếu tố làm tăng tốc độ phản ứng:</strong> Tăng <strong>nhiệt độ</strong>, tăng <strong>nồng độ</strong> chất tham gia, tăng <strong>diện tích bề mặt tiếp xúc</strong> (nghiền nhỏ chất rắn), và sử dụng <strong>chất xúc tác</strong>.",
+          "<strong>Chất xúc tác:</strong> Làm tăng tốc độ phản ứng nhưng <strong>không bị tiêu hao</strong> (còn nguyên vẹn) sau khi phản ứng kết thúc."
         ],
-        svgDiagram: `<svg viewBox="0 0 360 100" width="340" height="95" xmlns="http://www.w3.org/2000/svg">
-          <rect x="25" y="20" width="130" height="60" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
-          <text x="90" y="55" text-anchor="middle" font-size="16" font-weight="bold" fill="#14532d">Al₂O₃</text>
-          <rect x="195" y="20" width="140" height="60" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
-          <text x="265" y="47" text-anchor="middle" font-size="12" font-weight="bold">2 · III = 3 · II</text>
-          <text x="265" y="67" text-anchor="middle" font-size="12">(6 = 6 ✓)</text>
-        </svg>`,
         formulas: [
-          "Quy tắc hóa trị: $x \\cdot a = y \\cdot b \\Rightarrow \\frac{x}{y} = \\frac{b}{a}$ (rút gọn tối giản).",
-          "Ví dụ lập CTHH của Al (hóa trị III) và O (hóa trị II): $\\frac{x}{y} = \\frac{2}{3} \\Rightarrow \\text{Al}_2\\text{O}_3$."
+          { name: "Tăng tốc độ phản ứng", expr: "$$t^\\circ \\uparrow, \\; C\\% \\uparrow, \\; S_{\\text{tiếp xúc}} \\uparrow, \\; \\text{Xúc tác} \\Longrightarrow v_{\\text{pư}} \\uparrow$$", cond: "4 yếu tố chính" }
         ],
-        realLife: "Trên nhãn chai nước muối sinh lý ghi NaCl 0.9%, còn trên bình chữa cháy khí ghi CO₂ — đó chính là các công thức hóa học quen thuộc.",
-        safetyNote: "Không bao giờ tự ý pha trộn các chất tẩy rửa gia dụng (như nước Javel và axit tẩy bồn cầu) vì có thể sinh ra khí Clo (Cl₂) rất độc!",
-        simpleExplain: "Muốn lập công thức hóa học của 2 nguyên tố, bạn chỉ cần viết hóa trị lên đầu rồi 'bắt chéo' xuống làm chỉ số (nhớ rút gọn nếu cả hai cùng chia hết)!",
-        advancedAnalysis: "Quy tắc hóa trị cũng áp dụng cho nhóm nguyên tử như $\\text{OH}$ (I), $\\text{NO}_3$ (I), $\\text{SO}_4$ (II), $\\text{CO}_3$ (II), $\\text{PO}_4$ (III).",
+        svgDiagram: `<svg viewBox="0 0 380 86" width="360" height="82" xmlns="http://www.w3.org/2000/svg">
+          <rect x="20" y="18" width="340" height="52" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+          <text x="190" y="39" text-anchor="middle" font-size="11" font-weight="bold" fill="#166534">4 Yếu tố tăng tốc độ phản ứng</text>
+          <text x="190" y="57" text-anchor="middle" font-size="10" fill="#15803d">Nhiệt độ ↑ • Nồng độ ↑ • Diện tích tiếp xúc ↑ • Chất xúc tác</text>
+        </svg>`,
+        example: {
+          problem: "Tại sao khi nhóm bếp than hoặc bếp củi, người ta thường chẻ nhỏ củi và quạt thêm không khí?",
+          steps: [
+            "Bước 1: Chẻ nhỏ củi làm tăng diện tích bề mặt tiếp xúc giữa củi và khí oxygen.",
+            "Bước 2: Quạt thêm không khí cung cấp thêm oxygen (tăng nồng độ chất phản ứng) giúp củi cháy nhanh và mạnh hơn."
+          ]
+        },
+        realLife: "Cho thức ăn vào tủ lạnh (giảm nhiệt độ) để làm chậm phản ứng ôi thiu; dùng men (enzyme xúc tác) để ủ sữa chua nhanh hơn.",
+        simpleExplain: "Muốn phản ứng chạy nhanh: đun nóng lên, pha đặc hơn, nghiền nhỏ ra hoặc thêm chất xúc tác!",
+        advancedAnalysis: "Trong cơ thể sống, các enzyme đóng vai trò chất xúc tác sinh học giúp hàng nghìn phản ứng hóa sinh diễn ra nhanh ở nhiệt độ cơ thể ($37^\\circ\\text{C}$).",
         quickCheck: {
-          question: "Công thức hóa học đúng của hợp chất tạo bởi Fe (hóa trị III) và O (hóa trị II) là:",
-          options: ["Fe₂O₃", "FeO", "Fe₃O₂", "Fe₂O"],
-          answerIndex: 0,
-          explain: "Theo quy tắc hóa trị: $x \\cdot III = y \\cdot II \\Rightarrow x = 2, y = 3 \\Rightarrow \\text{Fe}_2\\text{O}_3$."
+          question: "Biện pháp nào sau đây KHÔNG làm tăng tốc độ của phản ứng hóa học?",
+          options: [
+            "Nghiền nhỏ chất rắn trước khi phản ứng",
+            "Đun nóng hỗn hợp phản ứng",
+            "Cho thêm chất xúc tác phù hợp",
+            "Làm lạnh hỗn hợp phản ứng xuống $0^\\circ\\text{C}$"
+          ],
+          answerIndex: 3,
+          explain: "Làm lạnh (giảm nhiệt độ) làm chậm tốc độ phản ứng chứ không làm tăng."
         }
       }
     ]

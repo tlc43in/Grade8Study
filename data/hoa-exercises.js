@@ -1,7 +1,7 @@
 window.HOA8_DATA = window.HOA8_DATA || {};
 
 window.HOA8_DATA.exercises = [
-  // === CHƯƠNG 1: CHẤT, NGUYÊN TỬ, CTHH & HÓA TRỊ (14 bài) ===
+  // === CHƯƠNG 1: CHẤT, NGUYÊN TỬ, PHÂN TỬ & CTHH (14 bài) ===
   {
     id: "hex-01", topicKey: "nguyen-tu", chapter: "Chương 1: Nguyên tử & CTHH",
     level: "Nhận biết", type: "Trắc nghiệm",
@@ -80,32 +80,37 @@ window.HOA8_DATA.exercises = [
   {
     id: "hex-06", topicKey: "nguyen-tu", chapter: "Chương 1: Nguyên tử & CTHH",
     level: "Thông hiểu", type: "Trắc nghiệm",
-    question: "Công thức hóa học đúng của hợp chất tạo bởi Nhôm (Al, hóa trị III) và nhóm Sunfat ($\\text{SO}_4$, hóa trị II) là:",
-    options: ["$\\text{Al}_2(\\text{SO}_4)_3$", "$\\text{AlSO}_4$", "$\\text{Al}_3(\\text{SO}_4)_2$", "$\\text{Al}_2\\text{SO}_4$"],
+    question: "Dựa vào công thức hóa học $\\text{Al}_2(\\text{SO}_4)_3$, nhận xét nào sau đây là ĐÚNG về thành phần cấu tạo của phân tử?",
+    options: [
+      "Gồm 2 nguyên tử Al, 3 nguyên tử S và 12 nguyên tử O",
+      "Gồm 2 nguyên tử Al, 1 nguyên tử S và 4 nguyên tử O",
+      "Gồm 1 nguyên tử Al, 3 nguyên tử S và 7 nguyên tử O",
+      "Là đơn chất kim loại nhôm"
+    ],
     answer: 0,
     hints: [
-      "Xác định dữ kiện: Al hóa trị III, nhóm $\\text{SO}_4$ hóa trị II.",
-      "Chọn công thức: Quy tắc hóa trị $x \\cdot III = y \\cdot II$.",
-      "Thay số: $x = 2, y = 3$.",
-      "Kiểm tra: Nhóm nguyên tử lấy nhiều hơn 1 lần phải đặt trong ngoặc đơn $(\\text{SO}_4)_3$.",
-      "Kết luận: $\\text{Al}_2(\\text{SO}_4)_3$."
+      "Xác định dữ kiện: Công thức hóa học $\\text{Al}_2(\\text{SO}_4)_3$.",
+      "Chọn quy tắc đếm: Chỉ số ngoài ngoặc nhân với chỉ số từng nguyên tố trong ngoặc.",
+      "Thay số: Al có $2$, S có $1 \\cdot 3 = 3$, O có $4 \\cdot 3 = 12$.",
+      "Kiểm tra: $2 + 3 + 12 = 17$ nguyên tử.",
+      "Kết luận: 2 Al, 3 S, 12 O."
     ],
-    solution: "Áp dụng quy tắc hóa trị: $\\text{Al}_2(\\text{SO}_4)_3$."
+    solution: "Trong 1 phân tử $\\text{Al}_2(\\text{SO}_4)_3$ có $2$ nguyên tử Al, $3$ nguyên tử S và $4 \\cdot 3 = 12$ nguyên tử O."
   },
   {
     id: "hex-07", topicKey: "nguyen-tu", chapter: "Chương 1: Nguyên tử & CTHH",
     level: "Vận dụng", type: "Điền vào chỗ trống",
-    question: "Trong hợp chất $\\text{Fe}_2\\text{O}_3$ (biết O hóa trị II), hóa trị của Sắt (Fe) là ____ (viết số La Mã hoặc số thường).",
-    answerText: "3",
-    accepts: ["3", "iii"],
+    question: "Phân tử khối của sắt(III) oxit $\\text{Fe}_2\\text{O}_3$ (biết $\\text{Fe} = 56, \\text{O} = 16$) là ____ amu.",
+    answerText: "160",
+    accepts: ["160", "160 amu"],
     hints: [
-      "Xác định dữ kiện: $\\text{Fe}_2\\text{O}_3$, O hóa trị II.",
-      "Chọn công thức: $2 \\cdot a = 3 \\cdot II$.",
-      "Thay số: $a = 6 : 2 = 3$.",
-      "Kiểm tra: $2 \\cdot III = 3 \\cdot II$ (đúng).",
-      "Kết luận: III (3)."
+      "Xác định dữ kiện: $\\text{Fe}_2\\text{O}_3$, $\\text{Fe} = 56$, $\\text{O} = 16$.",
+      "Chọn công thức: $\\text{PTK}(\\text{Fe}_2\\text{O}_3) = 2 \\cdot 56 + 3 \\cdot 16$.",
+      "Thay số: $112 + 48 = 160$.",
+      "Kiểm tra: Đơn vị amu.",
+      "Kết luận: 160."
     ],
-    solution: "$2 \\cdot a = 3 \\cdot 2 \\Rightarrow a = 3$ (hóa trị III)."
+    solution: "$\\text{PTK}(\\text{Fe}_2\\text{O}_3) = 2 \\cdot 56 + 3 \\cdot 16 = 160\\text{ amu}$."
   },
   {
     id: "hex-08", topicKey: "nguyen-tu", chapter: "Chương 1: Nguyên tử & CTHH",
@@ -854,7 +859,7 @@ window.HOA8_DATA.exercises = [
     answer: 0,
     hints: [
       "Xác định dữ kiện: Axit + Bazơ → Muối + Nước.",
-      "Chọn công thức: Na (hóa trị I) ghép với $\\text{SO}_4$ (hóa trị II) tạo muối $\\text{Na}_2\\text{SO}_4$.",
+      "Chọn công thức: Kim loại Na kết hợp với gốc axit $\\text{SO}_4$ tạo muối $\\text{Na}_2\\text{SO}_4$.",
       "Lập luận: Cân bằng được $2\\text{H}_2\\text{O}$.",
       "Kiểm tra: Đáp án 1.",
       "Kết luận: $\\text{Na}_2\\text{SO}_4 + 2\\text{H}_2\\text{O}$."

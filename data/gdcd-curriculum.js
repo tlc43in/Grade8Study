@@ -71,62 +71,67 @@ window.GDCD8_DATA.curriculum = [
   {
     id: "g-ch2",
     week: "Tuần 9 – 16",
-    title: "Chương 2: Quyền sở hữu tài sản & Tự do tín ngưỡng, tôn giáo",
+    title: "Chương 2: Bảo vệ môi trường & Tài nguyên thiên nhiên (KNTT)",
     topicKey: "phap-luat",
-    description: "Tôn trọng quyền sở hữu tài sản của người khác, nghĩa vụ bảo vệ tài sản công và tôn trọng tự do tín ngưỡng, tôn giáo.",
+    description: "Sự cần thiết phải bảo vệ môi trường, tài nguyên thiên nhiên và trách nhiệm của học sinh, công dân theo quy định pháp luật.",
     lessons: [
       {
         id: "g-ch2-b1",
-        title: "Bài 3: Quyền sở hữu tài sản & Nghĩa vụ tôn trọng tài sản người khác",
+        title: "Bài 3: Bảo vệ môi trường và tài nguyên thiên nhiên (Phần 1 – Nhận thức)",
         objectives: [
-          "Nắm được 3 quyền trong quyền sở hữu tài sản: Chiếm hữu, Sử dụng, Định đoạt.",
-          "Thực hiện tốt nghĩa vụ tôn trọng tài sản của cá nhân, gia đình, nhà trường và công cộng."
+          "Giải thích được sự cần thiết phải bảo vệ môi trường và tài nguyên thiên nhiên.",
+          "Nêu được quy định cơ bản của pháp luật về bảo vệ môi trường, tài nguyên thiên nhiên."
         ],
         coreKnowledge: [
-          "<strong>Quyền sở hữu tài sản</strong> gồm: Quyền chiếm hữu (nắm giữ, quản lý), Quyền sử dụng (khai thác công dụng, hưởng lợi) và Quyền định đoạt (quyết định bán, tặng, cho, hủy bỏ).",
-          "<strong>Nghĩa vụ tôn trọng tài sản người khác:</strong> Không xâm phạm, trộm cắp, phá hoại; nhặt được của rơi phải trả lại; làm hỏng tài sản người khác phải bồi thường."
+          "<strong>Môi trường</strong> bao gồm các yếu tố tự nhiên và vật chất nhân tạo bao quanh con người, ảnh hưởng trực tiếp đến đời sống, sản xuất và sự phát triển của sinh vật.",
+          "<strong>Tài nguyên thiên nhiên</strong> là những của cải vật chất có sẵn trong tự nhiên (rừng, nước, khoáng sản, đất đai, sinh vật biển...) mà con người có thể khai thác, chế biến và sử dụng.",
+          "<strong>Vai trò:</strong> Cung cấp không gian sống, nguồn nguyên liệu, năng lượng và điều kiện để phát triển kinh tế – xã hội bền vững."
         ],
-        conceptManifestMeaning: "<strong>Biểu hiện:</strong> Hỏi mượn trước khi dùng đồ của bạn; giữ gìn bàn ghế lớp học, cây xanh công viên. <strong>Ý nghĩa:</strong> Bảo đảm trật tự an toàn xã hội và xây dựng lòng tin giữa mọi người.",
-        storyExample: "Trên đường đi học về, bạn Lan nhặt được một chiếc ví có giấy tờ tùy thân và tiền. Lan đã mang ngay đến nhờ thầy Tổng phụ trách hoặc công an phường tìm trả lại cho người đánh rơi.",
-        connections: "<strong>Gia đình:</strong> Giữ gìn đồ dùng chung, hỏi phép bố mẹ trước khi cho bạn mượn đồ. <strong>Nhà trường:</strong> Không vẽ bậy lên bàn ghế, tường lớp. <strong>Cộng đồng:</strong> Bảo vệ đèn đường, ghế đá công viên.",
-        safetyNote: "Nếu phát hiện hành vi trộm cắp hoặc phá hoại tài sản, không tự ý đối đầu nguy hiểm mà hãy báo ngay cho bảo vệ, thầy cô hoặc người lớn.",
-        simpleExplain: "Đồ của mình mình có quyền giữ, dùng và quyết định cho/tặng. Đồ của người khác hoặc của chung (như bàn ghế lớp học), mình phải xin phép khi mượn và giữ gìn cẩn thận!",
-        advancedAnalysis: "Theo Bộ luật Dân sự, người không phải chủ sở hữu chỉ có quyền chiếm hữu, sử dụng hợp pháp khi được chủ sở hữu chuyển giao hoặc pháp luật quy định (như thuê, mượn).",
+        conceptManifestMeaning: "<strong>Thực trạng:</strong> Ô nhiễm không khí, nguồn nước, rác thải nhựa và khai thác cạn kiệt tài nguyên đang đe dọa cuộc sống con người. <strong>Ý nghĩa:</strong> Bảo vệ môi trường chính là bảo vệ sức khỏe và tương lai của chúng ta.",
+        storyExample: "Trường THCS của bạn Nam tổ chức ngày hội 'Đổi rác lấy cây xanh', thu gom pin cũ, chai nhựa để tái chế và trồng thêm 50 cây bóng mát quanh sân trường.",
+        connections: "<strong>Gia đình:</strong> Tiết kiệm điện, nước, phân loại rác tại nguồn. <strong>Nhà trường:</strong> Giữ vệ sinh lớp học, chăm sóc bồn hoa. <strong>Cộng đồng:</strong> Tham gia 'Ngày Chủ nhật xanh', không xả rác ra sông hồ.",
+        safetyNote: "Khi tham gia dọn vệ sinh môi trường, cần đeo găng tay, khẩu trang và không tự ý nhặt vật sắc nhọn, hóa chất lạ hoặc pin hỏng bằng tay trần.",
+        simpleExplain: "Môi trường và tài nguyên thiên nhiên giống như ngôi nhà chung và kho dự trữ của loài người: nếu ta chỉ khai thác mà không giữ gìn, ngôi nhà sẽ ô nhiễm và kho dự trữ sẽ cạn kiệt.",
+        advancedAnalysis: "Luật Bảo vệ môi trường quy định bảo vệ môi trường là quyền, nghĩa vụ và trách nhiệm của mọi cơ quan, tổ chức, cộng đồng dân cư, hộ gia đình và cá nhân; mọi hành vi gây ô nhiễm phải bị xử lý và bồi thường thiệt hại.",
         quickCheck: {
-          question: "Hành động bán chiếc xe đạp của mình thuộc quyền nào trong quyền sở hữu tài sản?",
-          options: ["Quyền định đoạt", "Quyền chiếm hữu", "Quyền sử dụng", "Quyền bảo quản"],
+          question: "Hành vi nào sau đây thể hiện đúng trách nhiệm bảo vệ môi trường và tài nguyên thiên nhiên?",
+          options: [
+            "Phân loại rác thải tại nguồn và tiết kiệm điện, nước sinh hoạt",
+            "Đổ rác thải sinh hoạt trực tiếp xuống kênh rạch",
+            "Đốt rác nhựa trong khu dân cư",
+            "Bật đèn và điều hòa suốt ngày dù không có người trong phòng"
+          ],
           answerIndex: 0,
-          explain: "Quyết định chuyển giao quyền sở hữu (bán, tặng, cho) thuộc Quyền định đoạt."
+          explain: "Phân loại rác và tiết kiệm điện, nước giúp giảm ô nhiễm và sử dụng hợp lý tài nguyên thiên nhiên."
         }
       },
       {
         id: "g-ch2-b2",
-        title: "Bài 4: Tôn trọng quyền tự do tín ngưỡng, tôn giáo",
+        title: "Bài 4: Bảo vệ môi trường và tài nguyên thiên nhiên (Phần 2 – Hành động)",
         objectives: [
-          "Phân biệt được tín ngưỡng, tôn giáo và mê tín dị đoan.",
-          "Thực hiện đúng quyền tự do tín ngưỡng, tôn giáo và tôn trọng đức tin của người khác."
+          "Thực hiện được những việc làm cụ thể, phù hợp lứa tuổi để bảo vệ môi trường và tài nguyên thiên nhiên.",
+          "Phê phán, đấu tranh với các hành vi gây ô nhiễm môi trường, hủy hoại tài nguyên."
         ],
         coreKnowledge: [
-          "<strong>Tín ngưỡng:</strong> niềm tin của con người vào điều thiêng liêng (thờ cúng tổ tiên, anh hùng dân tộc).",
-          "<strong>Tôn giáo:</strong> hình thức tín ngưỡng có hệ thống giáo lý, giáo luật, lễ nghi và tổ chức chặt chẽ (Phật giáo, Công giáo, Tin lành, Hồi giáo, Cao Đài, Hòa Hảo...).",
-          "<strong>Mê tín dị đoan:</strong> tin vào điều mơ hồ, nhảm nhí (bói toán, yểm bùa, chữa bệnh bằng phù phép) gây hại sức khỏe, tiền bạc, trật tự xã hội."
+          "<strong>Các biện pháp thiết thực:</strong> Giảm sử dụng đồ nhựa dùng một lần; tái sử dụng và tái chế; trồng và chăm sóc cây xanh; sử dụng năng lượng tiết kiệm, hiệu quả.",
+          "<strong>Trách nhiệm công dân:</strong> Nghiêm chỉnh chấp hành quy định pháp luật về bảo vệ môi trường; kịp thời báo cho người lớn hoặc cơ quan chức năng khi phát hiện hành vi xả thải, phá rừng trái phép."
         ],
-        conceptManifestMeaning: "<strong>Biểu hiện:</strong> Giữ trật tự, ăn mặc lịch sự khi vào đình, chùa, nhà thờ; không chê bai tôn giáo của bạn. <strong>Ý nghĩa:</strong> Góp phần củng cố khối đại đoàn kết toàn dân tộc.",
-        storyExample: "Dịp lễ Giáng sinh, bạn Hùng (theo đạo Phật) vui vẻ chúc mừng bạn Minh (theo đạo Công giáo) và cùng tìm hiểu ý nghĩa tốt đẹp của ngày lễ. Khi có người rủ xem bói online mất tiền, cả hai bạn đều từ chối.",
-        connections: "<strong>Gia đình:</strong> Giữ nét đẹp thờ cúng tổ tiên, không tin bói toán. <strong>Nhà trường:</strong> Tôn trọng bạn theo tôn giáo khác. <strong>Cộng đồng:</strong> Không lợi dụng tôn giáo để trục lợi hay chia rẽ.",
-        safetyNote: "Cảnh giác với các trang mạng dụ dỗ 'xem bói giải hạn' hoặc lôi kéo vào hội nhóm mê tín; hãy trao đổi ngay với cha mẹ nếu gặp lời mời gọi đáng ngờ.",
-        simpleExplain: "Thờ ông bà tổ tiên hay đi chùa, đi nhà thờ để hướng thiện là tín ngưỡng/tôn giáo tốt đẹp được pháp luật bảo vệ. Còn tin bói toán tốn tiền hay chữa bệnh bằng bùa phép là mê tín dị đoan cần tránh xa!",
-        advancedAnalysis: "Pháp luật Việt Nam bảo hộ quyền tự do tín ngưỡng, tôn giáo của công dân (theo hoặc không theo tôn giáo nào), đồng thời nghiêm cấm lợi dụng tự do tín ngưỡng để vi phạm pháp luật.",
+        conceptManifestMeaning: "<strong>Biểu hiện:</strong> Dùng bình nước cá nhân, túi vải thay túi ni-lông; không bẻ cành, hái hoa nơi công cộng. <strong>Ý nghĩa:</strong> Xây dựng môi trường sống xanh – sạch – đẹp, phát triển bền vững.",
+        storyExample: "Phát hiện một xưởng nhỏ lén xả nước thải đen ngòm ra mương nước sau khu dân cư, bác tổ trưởng dân phố và người dân đã chụp ảnh ghi nhận và báo ngay cho Ủy ban nhân dân phường kiểm tra, xử lý.",
+        connections: "<strong>Gia đình:</strong> Tắt thiết bị điện khi ra khỏi phòng. <strong>Nhà trường:</strong> Xây dựng mô hình lớp học xanh, không rác thải nhựa. <strong>Cộng đồng:</strong> Tuyên truyền mọi người bảo vệ nguồn nước và động vật hoang dã.",
+        safetyNote: "Khi phát hiện hành vi xả thải trộm hoặc khai thác rừng trái phép, học sinh không tự ý đối đầu trực tiếp với người vi phạm mà báo ngay cho cha mẹ, thầy cô hoặc cơ quan chức năng.",
+        simpleExplain: "Bảo vệ môi trường không cần chờ việc lớn lao: từ việc mang bình nước cá nhân, bỏ rác đúng nơi quy định đến nhắc nhở bạn bè cùng giữ sạch sân trường đều là hành động thiết thực!",
+        advancedAnalysis: "Phát triển bền vững là sự phát triển đáp ứng nhu cầu của thế hệ hiện tại mà không làm tổn hại đến khả năng đáp ứng nhu cầu của các thế hệ tương lai.",
         quickCheck: {
-          question: "Hoạt động nào dưới đây là <strong>mê tín dị đoan</strong> cần phê phán?",
+          question: "Khi phát hiện một cơ sở sản xuất lén lút xả nước thải chưa qua xử lý ra sông, học sinh nên làm gì?",
           options: [
-            "Tin thầy bói bỏ học, không uống thuốc khi ốm để cúng giải hạn",
-            "Thắp hương tưởng nhớ ông bà tổ tiên ngày giỗ",
-            "Đi chùa cầu bình an đầu năm với thái độ văn minh",
-            "Tham gia hoạt động từ thiện của nhà thờ"
+            "Báo ngay cho cha mẹ, thầy cô hoặc chính quyền địa phương (UBND/cơ quan môi trường) để xử lý",
+            "Làm ngơ vì cho rằng không liên quan đến mình",
+            "Tự ý xông vào xưởng để tranh cãi một mình",
+            "Vứt thêm rác xuống sông cho tiện"
           ],
           answerIndex: 0,
-          explain: "Chữa bệnh bằng cúng bái, bỏ học vì lời bói toán gây hại cho sức khỏe và tương lai là mê tín dị đoan."
+          explain: "Báo cho người lớn và cơ quan chức năng giúp xử lý vi phạm đúng pháp luật và đảm bảo an toàn cho học sinh."
         }
       }
     ]
@@ -197,62 +202,67 @@ window.GDCD8_DATA.curriculum = [
   {
     id: "g-ch4",
     week: "Tuần 26 – 35",
-    title: "Chương 4: Pháp luật, Kỷ luật & Kỹ năng sống",
+    title: "Chương 4: Mục tiêu cá nhân, Chi tiêu & Phòng ngừa tai nạn (KNTT)",
     topicKey: "ky-nang-song",
-    description: "Phân biệt pháp luật và kỷ luật, quyền – nghĩa vụ công dân và kỹ năng giao tiếp, giải quyết xung đột, bảo vệ bản thân.",
+    description: "Bài 6 (Xác định mục tiêu cá nhân), Bài 8 (Lập kế hoạch chi tiêu) và Bài 9 (Phòng ngừa tai nạn vũ khí, cháy, nổ và các chất độc hại).",
     lessons: [
       {
         id: "g-ch4-b1",
-        title: "Bài 7: Pháp luật và Kỷ luật; Quyền & Nghĩa vụ công dân",
+        title: "Bài 6 & 8: Xác định mục tiêu cá nhân & Lập kế hoạch chi tiêu",
         objectives: [
-          "Phân biệt được điểm giống và khác nhau giữa Pháp luật (của Nhà nước) và Kỷ luật (của tập thể, nhà trường).",
-          "Hiểu mối quan hệ giữa quyền và nghĩa vụ của công dân trong các lĩnh vực đời sống."
+          "Biết cách xác định mục tiêu cá nhân ngắn hạn, dài hạn và lập kế hoạch thực hiện.",
+          "Biết lập kế hoạch chi tiêu hợp lí, cân đối giữa thu – chi và tiết kiệm."
         ],
         coreKnowledge: [
-          "<strong>Pháp luật:</strong> quy tắc xử sự chung có tính bắt buộc do Nhà nước ban hành và bảo đảm thực hiện bằng quyền lực nhà nước (áp dụng với mọi công dân).",
-          "<strong>Kỷ luật:</strong> quy định, nội quy của một tập thể (trường học, cơ quan) nhằm tạo sự thống nhất hành động.",
-          "<strong>Quyền luôn đi đôi với Nghĩa vụ:</strong> Công dân được hưởng quyền (học tập, đi lại, bảo vệ sức khỏe) đồng thời phải thực hiện nghĩa vụ (nộp thuế, tuân thủ luật giao thông, bảo vệ Tổ quốc)."
+          "<strong>Bài 6 – Mục tiêu cá nhân:</strong> Xác định mục tiêu rõ ràng, cụ thể, đo lường được và phù hợp khả năng (học tập, rèn luyện sức khỏe, kỹ năng).",
+          "<strong>Bài 8 – Lập kế hoạch chi tiêu:</strong> Xác định nguồn tiền hiện có $\\rightarrow$ Liệt kê khoản cần chi (ưu tiên nhu cầu thiết yếu trước mong muốn) $\\rightarrow$ Dành một phần tiết kiệm $\\rightarrow$ Ghi chép và điều chỉnh."
         ],
-        conceptManifestMeaning: "<strong>Biểu hiện:</strong> Đi học đúng giờ, mặc đồng phục (kỷ luật); đội mũ bảo hiểm khi ngồi xe máy, đi đúng phần đường (pháp luật). <strong>Ý nghĩa:</strong> Bảo vệ an toàn cho chính mình và cộng đồng.",
-        storyExample: "Bạn Tuấn luôn đi học đúng 7h00 theo nội quy trường (kỷ luật) và khi bố chở đi học bằng xe máy luôn đội mũ bảo hiểm cài quai đúng quy cách (pháp luật giao thông).",
-        connections: "<strong>Gia đình:</strong> Tuân thủ nề nếp gia đình. <strong>Nhà trường:</strong> Chấp hành nội quy học sinh. <strong>Cộng đồng:</strong> Sống và làm việc theo Hiến pháp và pháp luật.",
-        safetyNote: "Không bao giờ tham gia đua xe, vượt đèn đỏ hay tụ tập vi phạm nội quy vì có thể gây tai nạn nguy hiểm và chịu xử phạt.",
-        simpleExplain: "Kỷ luật là nội quy riêng của lớp, của trường; còn Pháp luật là luật chung của cả nước. Cả hai đều giúp mọi người sống an toàn, công bằng!",
-        advancedAnalysis: "Kỷ luật của một tổ chức không được trái với quy định của Pháp luật; người có tính kỷ luật tốt thường chấp hành pháp luật rất tự giác.",
+        conceptManifestMeaning: "<strong>Biểu hiện:</strong> Đặt mục tiêu điểm số từng học kì và lập sổ ghi chép tiền tiêu vặt. <strong>Ý nghĩa:</strong> Giúp chủ động, có động lực phấn đấu và tránh lãng phí.",
+        storyExample: "Bạn Minh đặt mục tiêu học kì II đạt 8.5 môn Toán (Bài 6) và tiết kiệm 30% tiền mừng tuổi mỗi tháng để mua sách tham khảo (Bài 8).",
+        connections: "<strong>Gia đình:</strong> Bàn bạc chi tiêu tiết kiệm cùng bố mẹ. <strong>Nhà trường:</strong> Lập kế hoạch học tập nhóm.",
+        safetyNote: "Không vay mượn tiền qua các ứng dụng lạ hoặc chạy theo mua sắm lãng phí vượt khả năng.",
+        simpleExplain: "Đặt mục tiêu giống như chọn đích đến trên bản đồ, còn lập kế hoạch chi tiêu giúp bạn không bị 'cháy túi' trước khi tới đích!",
+        advancedAnalysis: "Áp dụng nguyên tắc SMART khi đặt mục tiêu cá nhân (Cụ thể, Đo lường được, Khả thi, Thực tế, Có thời hạn).",
         quickCheck: {
-          question: "Quy định 'Học sinh không được đi học muộn' thuộc loại quy tắc nào?",
-          options: ["Kỷ luật (nội quy nhà trường)", "Luật hình sự", "Quyền sở hữu", "Tín ngưỡng"],
+          question: "Bước quan trọng khi lập kế hoạch chi tiêu cá nhân hợp lí là gì?",
+          options: [
+            "Ưu tiên các khoản chi thiết yếu trước mong muốn và dành phần tiết kiệm",
+            "Chi hết toàn bộ số tiền ngay khi mới có",
+            "Không cần ghi chép lại các khoản đã chi",
+            "Vay mượn bạn bè để mua đồ đắt tiền"
+          ],
           answerIndex: 0,
-          explain: "Nội quy của trường học là quy định kỷ luật của tập thể."
+          explain: "Lập kế hoạch chi tiêu cần ưu tiên nhu cầu thiết yếu và trích khoản tiết kiệm."
         }
       },
       {
         id: "g-ch4-b2",
-        title: "Bài 8: Kỹ năng sống – Giao tiếp, Giải quyết xung đột & Bảo vệ bản thân",
+        title: "Bài 9: Phòng ngừa tai nạn vũ khí, cháy, nổ và các chất độc hại",
         objectives: [
-          "Thực hành giao tiếp lịch sự, lắng nghe thấu cảm và kiểm soát cảm xúc khi có bất đồng.",
-          "Nắm vững các bước giải quyết xung đột hòa bình và kỹ năng tự bảo vệ bản thân nơi công cộng/mạng."
+          "Nhận diện được nguy cơ từ vũ khí, vật liệu nổ, cháy nổ và các chất độc hại.",
+          "Thực hiện đúng quy định phòng ngừa và biết cách xử lí an toàn khi xảy ra sự cố."
         ],
         coreKnowledge: [
-          "<strong>Giải quyết xung đột:</strong> (1) Dừng lại hít thở sâu giữ bình tĩnh → (2) Lắng nghe quan điểm của nhau → (3) Nói rõ cảm xúc bằng thông điệp 'Tôi cảm thấy...' thay vì buộc tội → (4) Cùng tìm giải pháp đôi bên cùng có lợi.",
-          "<strong>Bảo vệ bản thân:</strong> Biết nói 'KHÔNG' kiên quyết trước rủ rê xấu (thuốc lá điện tử, chất kích thích, gặp người lạ quen qua mạng); luôn báo vị trí cho gia đình."
+          "<strong>Nguyên nhân phổ biến:</strong> Tò mò nghịch pháo nổ tự chế, bom mìn còn sót lại, sử dụng điện/gas bất cẩn, tiếp xúc hóa chất độc hại không nhãn mác.",
+          "<strong>Phòng ngừa:</strong> Tuyệt đối không tàng trữ, chế tạo pháo/vũ khí; kiểm tra tắt bếp gas, rút thiết bị điện sinh nhiệt khi không dùng; không ngửi hoặc nếm chất lỏng lạ.",
+          "<strong>Xử lí khi có cháy:</strong> Hô hoán báo động, ngắt cầu dao điện, cúi thấp người thoát hiểm theo lối thoát nạn và gọi ngay <strong>114</strong>."
         ],
-        conceptManifestMeaning: "<strong>Biểu hiện:</strong> Giải quyết hiểu lầm bằng đối thoại, từ chối khéo léo lời rủ rê nguy hiểm. <strong>Ý nghĩa:</strong> Giữ gìn tình bạn bền lâu và bảo vệ an toàn tính mạng, sức khỏe.",
-        storyExample: "Hai bạn Hùng và Duy cãi nhau vì nhầm lẫn trong giờ thể dục. Thay vì đánh nhau, cả hai ngồi lại nói rõ hiểu lầm sau giờ học và bắt tay làm hòa. Khi có người lạ trên mạng rủ đi chơi riêng, bạn Mai kiên quyết từ chối và chặn tài khoản.",
-        connections: "<strong>Gia đình:</strong> Tâm sự với bố mẹ khi gặp rắc rối. <strong>Nhà trường:</strong> Xây dựng tình bạn đẹp. <strong>Cộng đồng:</strong> Tham gia câu lạc bộ kỹ năng sống.",
-        safetyNote: "Kỹ năng tự bảo vệ: Không nhận quà từ người lạ, không đi một mình vào nơi vắng vẻ và không gặp gỡ trực tiếp người mới quen qua mạng xã hội khi chưa có sự đồng ý và đi cùng của cha mẹ.",
-        simpleExplain: "Khi tức giận, hãy đếm từ 1 đến 10 rồi mới nói! Và khi có ai rủ làm điều nguy hiểm hoặc khiến bạn thấy bất an, hãy dứt khoát nói KHÔNG và tìm ngay người lớn tin cậy.",
-        advancedAnalysis: "Kỹ năng 'giao tiếp phi bạo lực' (Nonviolent Communication) giúp chuyển hóa mâu thuẫn thành cơ hội hiểu nhau hơn.",
+        conceptManifestMeaning: "<strong>Biểu hiện:</strong> Nói không với pháo nổ tự chế, biết sử dụng bình chữa cháy cơ bản và số khẩn cấp 114. <strong>Ý nghĩa:</strong> Bảo vệ tính mạng bản thân, gia đình và cộng đồng.",
+        storyExample: "Thấy bạn rủ xem công thức chế tạo pháo trên mạng, bạn Hùng kiên quyết từ chối và khuyên bạn dừng lại vì rất dễ gây nổ thương tật suốt đời.",
+        connections: "<strong>Gia đình:</strong> Kiểm tra an toàn điện, gas cùng bố mẹ. <strong>Nhà trường:</strong> Tham gia diễn tập PCCC.",
+        safetyNote: "Ghi nhớ đường dây nóng: 114 (Cảnh sát PCCC & Cứu nạn cứu hộ), 113 (Công an), 115 (Cấp cứu y tế).",
+        simpleExplain: "Tuyệt đối tránh xa pháo tự chế, vật liệu nổ và chất độc hại; khi có cháy nổ hãy cúi thấp người thoát ra ngoài và gọi ngay 114!",
+        advancedAnalysis: "Pháp luật nghiêm cấm hành vi sản xuất, tàng trữ, vận chuyển và sử dụng trái phép vũ khí, vật liệu nổ và pháo nổ.",
         quickCheck: {
-          question: "Khi đang nóng giận vì hiểu lầm với bạn thân, bước đầu tiên em nên làm là gì?",
+          question: "Khi phát hiện vật nghi là bom, mìn hoặc đầu đạn chưa nổ còn sót lại, em cần làm gì?",
           options: [
-            "Hít thở sâu, tạm dừng tranh cãi để giữ bình tĩnh rồi mới trao đổi nhẹ nhàng",
-            "Quát to hơn để áp đảo bạn",
-            "Đăng bài nói xấu bạn lên mạng",
-            "Động tay chân để giải quyết"
+            "Tránh xa khu vực đó, đặt cảnh báo từ xa và báo ngay cho người lớn hoặc công an địa phương",
+            "Lại gần nhặt lên xem thử",
+            "Dùng gậy gõ vào xem còn nổ không",
+            "Mang về nhà cất giữ"
           ],
           answerIndex: 0,
-          explain: "Giữ bình tĩnh giúp ta suy nghĩ sáng suốt và tránh lời nói/hành động gây tổn thương."
+          explain: "Phải giữ khoảng cách an toàn tuyệt đối và báo ngay cho cơ quan chức năng xử lí."
         }
       }
     ]

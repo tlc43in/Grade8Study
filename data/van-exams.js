@@ -12,22 +12,27 @@ window.VAN8_DATA.exams = {
       questions: [
         {
           id: "v15-1", type: "mcq", topicKey: "doc-hieu", points: 2,
-          question: "Truyện ngắn <em>Tôi đi học</em> của Thanh Tịnh được kể theo ngôi thứ mấy?",
-          options: ["Ngôi thứ nhất (nhân vật 'tôi' hồi tưởng lại)", "Ngôi thứ ba", "Ngôi thứ hai", "Kết hợp ngôi thứ hai và ba"],
+          question: "Tiểu thuyết lịch sử <em>Lá cờ thêu sáu chữ vàng</em> (Nguyễn Huy Tưởng) kể về nhân vật anh hùng thiếu niên nào?",
+          options: [
+            "Trần Quốc Toản (Hoài Văn Hầu)",
+            "Lý Thường Kiệt",
+            "Ngô Quyền",
+            "Đinh Bộ Lĩnh"
+          ],
           answer: 0,
-          solution: "Nhân vật 'tôi' trực tiếp kể lại kỷ niệm buổi tựu trường đầu tiên → Ngôi thứ nhất."
+          solution: "Tác phẩm khắc họa hình tượng Hoài Văn Hầu Trần Quốc Toản với khát vọng đánh giặc Nguyên – Mông cứu nước."
         },
         {
           id: "v15-2", type: "mcq", topicKey: "doc-hieu", points: 2,
-          question: "Trong đoạn trích <em>Trong lòng mẹ</em>, chi tiết nào thể hiện rõ tình mẫu tử thiêng liêng của bé Hồng?",
+          question: "Trong truyện ngắn <em>Chiếc lá cuối cùng</em> (O. Hen-ri), điều gì đã giúp Giôn-xi vượt qua cơn tuyệt vọng và hồi sinh nghị lực sống?",
           options: [
-            "Chạy theo xe kéo, sà vào lòng mẹ và cảm nhận hơi ấm, mùi thơm quen thuộc",
-            "Trả lời gay gắt với bà cô rồi bỏ đi chơi",
-            "Ngồi khóc một mình ở góc sân",
-            "Đi bộ ra ga tàu tìm mẹ"
+            "Chiếc lá thường xuân cuối cùng không rụng sau đêm mưa tuyết (bức vẽ thầm lặng của cụ Bơ-men)",
+            "Một bức thư chúc mừng từ quê nhà",
+            "Lời khuyên bỏ nghề vẽ của bác sĩ",
+            "Ánh nắng chói chang của mùa hè"
           ],
           answer: 0,
-          solution: "Khoảnh khắc gặp lại mẹ và sà vào lòng mẹ thể hiện tình yêu thương mẹ cháy bỏng của bé Hồng."
+          solution: "Chiếc lá cuối cùng do cụ Bơ-men vẽ trong đêm mưa tuyết đã thắp lại niềm tin sống cho Giôn-xi."
         },
         {
           id: "v15-3", type: "mcq", topicKey: "tieng-viet", points: 2,
@@ -61,17 +66,17 @@ window.VAN8_DATA.exams = {
       questions: [
         {
           id: "v45-1", type: "mcq", topicKey: "doc-hieu", points: 1.5,
-          question: "Hai bài thơ <em>Vào nhà ngục Quảng Đông cảm tác</em> và <em>Đập đá ở Côn Lôn</em> cùng viết theo thể thơ nào?",
+          question: "Hai bài thơ <em>Thu điếu</em> (Nguyễn Khuyến) và <em>Qua Đèo Ngang</em> (Bà Huyện Thanh Quan) cùng viết theo thể thơ nào?",
           options: ["Thất ngôn bát cú Đường luật", "Lục bát", "Thơ tự do", "Ngũ ngôn"],
           answer: 0,
-          solution: "Cả hai đều viết theo thể thất ngôn bát cú Đường luật."
+          solution: "Cả hai đều viết theo thể thất ngôn bát cú Đường luật (8 câu, mỗi câu 7 chữ)."
         },
         {
           id: "v45-2", type: "mcq", topicKey: "doc-hieu", points: 1.5,
-          question: "Trong bài thơ <em>Quê hương</em> của Tế Hanh, hình ảnh 'Cánh buồm giương to như mảnh hồn làng' sử dụng biện pháp tu từ gì?",
-          options: ["So sánh", "Nói quá", "Chơi chữ", "Nói giảm nói tránh"],
+          question: "Trong bài thơ <em>Nắng mới</em> (Lưu Trọng Lư), hình ảnh nào gắn liền với kí ức đẹp đẽ về người mẹ?",
+          options: ["Màu áo đỏ phơi trước giậu và nét cười đen nhánh sau tay áo", "Cánh buồm trắng ngoài khơi", "Ông đồ già ngồi viết chữ trên phố", "Ngọn núi cao phủ đầy tuyết"],
           answer: 0,
-          solution: "So sánh cánh buồm với mảnh hồn làng qua từ 'như'."
+          solution: "Kí ức về mẹ hiện lên ấm áp qua sắc 'áo đỏ' và 'nét cười đen nhánh sau tay áo' mỗi khi nắng mới reo ngoài nội."
         },
         {
           id: "v45-3", type: "mcq", topicKey: "tieng-viet", points: 1.5,
@@ -99,42 +104,47 @@ window.VAN8_DATA.exams = {
         },
         {
           id: "v45-5", type: "essay", topicKey: "viet", points: 4,
-          question: "Tự luận (Viết đoạn văn): Viết đoạn văn (6–8 câu) cảm nhận về vẻ đẹp bức tranh mùa hè và tâm trạng của tác giả trong 6 câu đầu bài thơ <em>Khi con tu hú</em> (Tố Hữu).",
+          question: "Tự luận (Viết đoạn văn): Viết đoạn văn (6–8 câu) cảm nhận về hình ảnh bếp lửa và tình bà cháu trong khổ thơ <em>'Nhóm bếp lửa ấp iu nồng đượm...'</em> của bài thơ <em>Bếp lửa</em> (Bằng Việt).",
           rubric: [
             "Đảm bảo hình thức đoạn văn 6–8 câu, có câu chủ đề rõ ràng (1 điểm).",
-            "Nêu được hình ảnh âm thanh, màu sắc rực rỡ của mùa hè: lúa chiêm chín, trái cây ngọt, tiếng ve, tiếng chim tu hú, cánh diều (2 điểm).",
-            "Thấy được tâm hồn yêu thiên nhiên, nhạy cảm và khát vọng tự do của người chiến sĩ (1 điểm)."
+            "Phân tích được điệp từ 'nhóm' và ý nghĩa biểu tượng của bếp lửa gắn với bàn tay tần tảo của bà (2 điểm).",
+            "Thể hiện được tình cảm trân trọng, biết ơn sâu sắc của người cháu đối với bà và quê hương (1 điểm)."
           ],
-          solution: "Đoạn văn cần làm nổi bật bức tranh mùa hè rộn rã âm thanh (ve ngân, tu hú gọi, sáo diều), rực rỡ sắc màu (lúa vàng, bắp rây vàng, trời xanh) và vị ngọt (trái cây chín), qua đó thể hiện tâm hồn trẻ trung, tha thiết yêu đời và khao khát tự do của Tố Hữu."
+          solution: "Đoạn văn cần làm nổi bật điệp ngữ 'nhóm' kết hợp ẩn dụ (bà không chỉ nhóm lửa sưởi ấm mà còn nhóm dậy niềm yêu thương, kí ức tuổi thơ), qua đó ca ngợi tình bà cháu thiêng liêng và đức hi sinh thầm lặng của người bà."
         }
       ]
     },
     {
       id: "van-chuong",
-      title: "Đề ôn tập Chương 3 & 4 – Nghị luận trung đại & Tiếng Việt",
+      title: "Đề ôn tập Chương 3 & 4 – Nghị luận, Thông tin & Tiếng Việt",
       mode: "chapter",
       durationMin: 30,
       level: "Khá",
-      description: "Ôn tập trọng tâm Chiếu dời đô, Hịch tướng sĩ, Nước Đại Việt ta và ngữ pháp Tiếng Việt.",
+      description: "Ôn tập trọng tâm Hịch tướng sĩ, Tinh thần yêu nước của nhân dân ta, Văn bản thông tin và ngữ pháp Tiếng Việt.",
       questions: [
         {
           id: "vc-1", type: "mcq", topicKey: "doc-hieu", points: 2,
-          question: "Thể 'Chiếu' trong văn học trung đại thường do ai ban hành và nhằm mục đích gì?",
+          question: "Thể 'Hịch' trong văn học trung đại (như <em>Hịch tướng sĩ</em> của Trần Quốc Tuấn) thường được viết nhằm mục đích gì?",
           options: [
-            "Do vua ban bố mệnh lệnh hoặc chủ trương lớn xuống thần dân",
-            "Do tướng sĩ viết để xin nghỉ phép",
-            "Do nhân dân viết để kể chuyện dân gian",
-            "Dùng để miêu tả phong cảnh thiên nhiên"
+            "Cổ vũ, khích lệ tinh thần chiến đấu và kêu gọi tướng sĩ đoàn kết đánh giặc",
+            "Ghi chép nhật ký sinh hoạt hằng ngày",
+            "Miêu tả phong cảnh thiên nhiên bốn mùa",
+            "Kể lại chuyện cổ tích dân gian"
           ],
           answer: 0,
-          solution: "Chiếu là thể văn nghị luận cổ do vua dùng để ban bố mệnh lệnh."
+          solution: "Hịch là thể văn nghị luận cổ do vua chúa, tướng lĩnh dùng để cổ vũ tinh thần, thuyết phục mọi người đứng lên đấu tranh."
         },
         {
           id: "vc-2", type: "mcq", topicKey: "doc-hieu", points: 2,
-          question: "Trong <em>Nước Đại Việt ta</em>, yếu tố nào được Nguyễn Trãi đặt lên hàng đầu để khẳng định chủ quyền dân tộc?",
-          options: ["Nền văn hiến lâu đời ('Vốn xưng nền văn hiến đã lâu')", "Số lượng quân đội", "Diện tích cung điện", "Sự giàu có về vàng bạc"],
+          question: "Trong văn bản <em>Tinh thần yêu nước của nhân dân ta</em>, Hồ Chí Minh đã chứng minh truyền thống yêu nước của dân tộc bằng những dẫn chứng nào?",
+          options: [
+            "Từ các vị anh hùng lịch sử (Bà Trưng, Bà Triệu, Trần Hưng Đạo, Lê Lợi, Quang Trung...) đến mọi tầng lớp nhân dân trong kháng chiến",
+            "Chỉ kể tên một vài trận đánh ở nước ngoài",
+            "Chỉ trích dẫn các câu ca dao về thiên nhiên",
+            "So sánh khí hậu giữa các vùng miền"
+          ],
           answer: 0,
-          solution: "Nguyễn Trãi khẳng định nền văn hiến lâu đời là nền tảng căn bản nhất của quốc gia."
+          solution: "Bác Hồ đưa ra hệ thống dẫn chứng toàn diện theo chiều dài lịch sử và chiều rộng các tầng lớp nhân dân."
         },
         {
           id: "vc-3", type: "mcq", topicKey: "tieng-viet", points: 2,
@@ -165,22 +175,22 @@ window.VAN8_DATA.exams = {
       questions: [
         {
           id: "vf-1", type: "mcq", topicKey: "doc-hieu", points: 1,
-          question: "Nhân vật Lão Hạc trong truyện ngắn cùng tên của Nam Cao chọn cái chết bằng bả chó nhằm mục đích gì?",
+          question: "Trong truyện ngắn <em>Mắt sói</em> (Đa-ni-en Pen-nắc), vì sao sói Lam bị cụt một mắt và phải sống trong vườn thú?",
           options: [
-            "Giữ trọn mảnh vườn cho con trai và không muốn làm phiền, mang nợ hàng xóm",
-            "Vì muốn trốn tránh việc làm",
-            "Vì giận ông giáo",
-            "Vì bị cai lệ bắt"
+            "Vì dũng cảm chiến đấu bảo vệ em gái Ánh Vàng khỏi bầy người thợ săn ở Bắc Cực",
+            "Vì tự ý bỏ đàn đi lạc vào thành phố",
+            "Vì bị đồng loại trong bầy đàn đuổi đi",
+            "Vì thích sống trong chuồng để có thức ăn sẵn"
           ],
           answer: 0,
-          solution: "Lão Hạc hy sinh để bảo toàn mảnh vườn cho con và giữ lòng tự trọng."
+          solution: "Sói Lam đã hi sinh mắt và tự do của mình để cứu em gái Ánh Vàng thoát khỏi lưới bẫy thợ săn."
         },
         {
           id: "vf-2", type: "mcq", topicKey: "doc-hieu", points: 1,
-          question: "Bài thơ <em>Ông đồ</em> của Vũ Đình Liên được viết theo thể thơ nào?",
-          options: ["Thơ ngũ ngôn (5 chữ)", "Thơ lục bát", "Thất ngôn bát cú", "Thơ 8 chữ"],
+          question: "Bài thơ <em>Thu điếu</em> của Nguyễn Khuyến sử dụng cách gieo vần nào tạo ấn tượng thu hẹp dần không gian, phù hợp tâm trạng trầm tư?",
+          options: ["Vần 'eo' (trong veo, teo, vèo, bèo)", "Vần 'an'", "Vần 'ương'", "Thơ tự do không vần"],
           answer: 0,
-          solution: "Bài thơ gồm 5 khổ, mỗi khổ 4 dòng 5 chữ (ngũ ngôn)."
+          solution: "Vần 'eo' độc đáo giúp diễn tả sự tĩnh lặng, thanh sơ và chiều sâu cô đơn của cảnh thu."
         },
         {
           id: "vf-3", type: "mcq", topicKey: "tieng-viet", points: 1,
@@ -210,13 +220,13 @@ window.VAN8_DATA.exams = {
         },
         {
           id: "vf-6", type: "essay", topicKey: "viet", points: 5,
-          question: "Tập làm văn (5 điểm): Em hãy viết một bài văn ngắn (khoảng 15–20 câu hoặc dàn ý chi tiết + đoạn mở/kết) trình bày suy nghĩ của em về <strong>trách nhiệm của học sinh đối với việc bảo vệ môi trường xanh – sạch – đẹp</strong> (liên hệ từ văn bản <em>Thông tin về Ngày Trái Đất năm 2000</em>).",
+          question: "Tập làm văn (5 điểm): Em hãy viết một bài văn ngắn (khoảng 15–20 câu hoặc dàn ý chi tiết + đoạn mở/kết) trình bày suy nghĩ của em về <strong>trách nhiệm của học sinh trong việc thích ứng với biến đổi khí hậu và bảo vệ môi trường</strong> (liên hệ văn bản thông tin <em>Thích ứng biến đổi khí hậu</em>).",
           rubric: [
-            "Mở bài: Dẫn dắt từ vấn đề ô nhiễm / bao bì ni-lông và nêu vấn đề trách nhiệm học sinh (1 điểm).",
-            "Thân bài: Giải thích thực trạng; Nêu tác hại của rác thải nhựa; Đề xuất hành động cụ thể của học sinh (giảm ni-lông, trồng cây, giữ vệ sinh lớp học) (3 điểm).",
-            "Kết bài: Khẳng định thông điệp và lời hứa hành động của bản thân (1 điểm)."
+            "Mở bài: Dẫn dắt từ hiện tượng biến đổi khí hậu toàn cầu và nêu trách nhiệm của thế hệ trẻ (1 điểm).",
+            "Thân bài: Giải thích biểu hiện biến đổi khí hậu; Nêu hậu quả; Đề xuất giải pháp thiết thực của học sinh (tiết kiệm điện nước, trồng cây, giảm rác thải nhựa, tuyên truyền) (3 điểm).",
+            "Kết bài: Khẳng định thông điệp hành động xanh và liên hệ bản thân (1 điểm)."
           ],
-          solution: "Bài viết cần đảm bảo bố cục 3 phần rõ ràng, kết hợp dẫn chứng thực tế từ <em>Thông tin về Ngày Trái Đất năm 2000</em> (hạn chế bao bì ni-lông) và liên hệ hành động thiết thực của lứa tuổi học sinh lớp 8."
+          solution: "Bài viết cần đảm bảo bố cục 3 phần rõ ràng, kết hợp thông tin khoa học từ văn bản <em>Thích ứng biến đổi khí hậu</em> và liên hệ hành động thiết thực của học sinh lớp 8."
         }
       ]
     }

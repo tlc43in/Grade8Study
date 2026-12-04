@@ -35,17 +35,17 @@ window.ENG8_DATA.exercises = [
   {
     id: "eex-03", topicKey: "vocab-phonetics", chapter: "Unit 1–2: Phonetics & Vocab",
     level: "Thông hiểu", type: "Trắc nghiệm",
-    question: "Choose the word with a different stress pattern: A. communication  B. pollution  C. information  D. volunteer",
-    options: ["D. volunteer", "A. communication", "B. pollution", "C. information"],
+    question: "Choose the word with a different stress pattern: A. pollution  B. tradition  C. relation  D. volunteer",
+    options: ["D. volunteer", "A. pollution", "B. tradition", "C. relation"],
     answer: 0,
     hints: [
-      "Xác định yêu cầu: Trọng âm từ nhiều âm tiết.",
-      "Nhận diện đuôi -tion: communi'cation, pol'lution, infor'mation → nhấn ngay trước -tion.",
-      "Nhận diện đuôi -eer: volun'teer → nhấn chính âm cuối (-eer).",
-      "Kiểm tra: volunteer nhấn âm cuối, 3 từ kia nhấn âm áp chót.",
+      "Xác định yêu cầu: Trọng âm từ có 3 âm tiết.",
+      "Nhận diện đuôi -tion: pol'lution, tra'dition, re'lation → đều nhấn âm tiết thứ 2.",
+      "Nhận diện đuôi -eer: volun'teer → nhấn âm tiết thứ 3 (âm cuối).",
+      "Kiểm tra: volunteer nhấn âm 3, ba từ còn lại nhấn âm 2.",
       "Kết luận: D. volunteer."
     ],
-    solution: "'volunteer' (/ˌvɒlənˈtɪə(r)/) nhấn âm cuối; các từ đuôi -tion nhấn âm liền trước."
+    solution: "'volunteer' (/ˌvɒlənˈtɪə(r)/) nhấn âm 3; 'pollution', 'tradition', 'relation' đều nhấn âm 2."
   },
   {
     id: "eex-04", topicKey: "vocab-phonetics", chapter: "Unit 1–2: Phonetics & Vocab",
@@ -270,7 +270,6 @@ window.ENG8_DATA.exercises = [
     id: "eex-18", topicKey: "vocab-phonetics", chapter: "Unit 1–2: Phonetics & Vocab",
     level: "Vận dụng", type: "Viết đoạn văn ngắn",
     question: "Write a short paragraph (3–4 sentences, ~40 words) about ONE advantage of living in the countryside.",
-    answerText: "tự luận",
     isOpenEnded: true,
     sampleKeywords: ["peaceful", "fresh air", "nature", "friendly", "countryside"],
     hints: [
@@ -550,7 +549,6 @@ window.ENG8_DATA.exercises = [
     id: "eex-36", topicKey: "grammar-core", chapter: "Unit 3–4: Grammar Core",
     level: "Vận dụng", type: "Viết đoạn văn ngắn",
     question: "Write a short paragraph (3–4 sentences) suggesting 2 ways students can protect the environment at school.",
-    answerText: "tự luận",
     isOpenEnded: true,
     sampleKeywords: ["recycle", "plastic", "plant trees", "save", "school"],
     hints: [
@@ -763,7 +761,6 @@ window.ENG8_DATA.exercises = [
     id: "eex-50", topicKey: "skills-culture", chapter: "Unit 5–6: Clauses & Culture",
     level: "Nghe – Nói – Đọc – Viết", type: "Viết đoạn văn ngắn",
     question: "Write a short email (3–4 sentences) inviting your penfriend to visit Ha Noi in autumn.",
-    answerText: "tự luận",
     isOpenEnded: true,
     sampleKeywords: ["Ha Noi", "autumn", "weather", "visit", "invite"],
     hints: [
@@ -981,7 +978,6 @@ window.ENG8_DATA.exercises = [
     id: "eex-64", topicKey: "skills-exam", chapter: "Unit 7–8: Integrated Skills",
     level: "Nghe – Nói – Đọc – Viết", type: "Viết đoạn văn ngắn",
     question: "Write an opinion paragraph (3–4 sentences) on why learning English is useful for Grade 8 students.",
-    answerText: "tự luận",
     isOpenEnded: true,
     sampleKeywords: ["English", "important", "communicate", "study", "future"],
     hints: [

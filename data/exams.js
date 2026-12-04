@@ -48,7 +48,7 @@ window.MATH8_DATA.exams = {
     },
     {
       id: "exam-45p",
-      title: "Kiểm tra 45 phút – Phương trình, BPT & Hình học",
+      title: "Kiểm tra 45 phút – Phương trình, Hàm số & Hình học",
       mode: "45p",
       durationMin: 45,
       level: "Trung bình - Khá",
@@ -62,11 +62,11 @@ window.MATH8_DATA.exams = {
           solution: "$5x = 15 \\Leftrightarrow x = 3$."
         },
         {
-          id: "e45-2", type: "mcq", topicKey: "bat-phuong-trinh", points: 1.5,
-          question: "Bất phương trình $6 - 2x \\le 0$ có nghiệm là:",
-          options: ["$x \\ge 3$", "$x \\le 3$", "$x \\ge -3$", "$x \\le -3$"],
+          id: "e45-2", type: "mcq", topicKey: "ham-so-bac-nhat", points: 1.5,
+          question: "Đồ thị hàm số bậc nhất $y = 2x - 6$ cắt trục hoành tại điểm có hoành độ bằng:",
+          options: ["$x = 3$", "$x = -3$", "$x = -6$", "$x = 6$"],
           answer: 0,
-          solution: "$-2x \\le -6 \\Leftrightarrow x \\ge 3$."
+          solution: "Cho $y = 0 \\Rightarrow 2x - 6 = 0 \\Leftrightarrow x = 3$."
         },
         {
           id: "e45-3", type: "mcq", topicKey: "hinh-hoc", points: 1.5,
@@ -314,7 +314,7 @@ window.MATH8_DATA.exams = {
         },
         {
           id: "h3-4", points: 7, topic: "Hình học phẳng",
-          question: "Cho hình vuông $ABCD$, $M$ trên $BC$, $N$ trên $CD$ sao cho $\\widehat{MAN}=45^\\circ$. Đường chéo $BD$ cắt $AM, AN$ tại $P, Q$. Chứng minh $S_{APQ} = S_{BMQD}$? (Chứng minh $MN = BM + DN$ và chu vi $\\triangle CMN = 2AB$).",
+          question: "Cho hình vuông $ABCD$, $M$ trên $BC$, $N$ trên $CD$ sao cho $\\widehat{MAN}=45^\\circ$. Chứng minh $MN = BM + DN$ và chu vi $\\triangle CMN = 2AB$.",
           solution: "Trên tia đối $CB$ lấy $E$ sao cho $BE = DN$. Chứng minh $\\triangle ABE = \\triangle ADN$ (c.g.c) $\\Rightarrow AE = AN$, $\\widehat{EAM} = 45^\\circ = \\widehat{MAN} \\Rightarrow \\triangle AEM = \\triangle ANM$ (c.g.c) $\\Rightarrow MN = EM = BM + DN$. Chu vi $\\triangle CMN = CM + CN + MN = CM + BM + CN + DN = 2AB$.",
           techniqueNote: "Mô hình hình vuông góc $45^\\circ$ xuất hiện cực nhiều trong đề HSG Quận/Huyện."
         }

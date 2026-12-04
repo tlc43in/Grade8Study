@@ -484,7 +484,7 @@ window.TIN8_DATA.exercises = [
     answer: 0,
     hints: [
       "Xác định yêu cầu: Nhận diện địa chỉ tuyệt đối cả cột và dòng.",
-      "Chọn ký hiệu: Có dấu $ trước cả tên cột và số dòng.",
+      "Chọn ký hiệu: Có dấu <code>$</code> trước cả tên cột và số dòng.",
       "Thực hiện: <code>$A$1</code>.",
       "Kiểm tra: <code>A$1</code> và <code>$A1</code> là địa chỉ hỗn hợp.",
       "Kết luận: <code>$A$1</code>."

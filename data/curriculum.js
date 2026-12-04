@@ -201,7 +201,7 @@ window.MATH8_DATA.curriculum = [
     week: "Tuần 9 – 12",
     title: "Chương 3: Phương trình bậc nhất một ẩn",
     topicKey: "phuong-trinh",
-    description: "Phương trình bậc nhất $ax+b=0$, phương trình tích, phương trình chứa ẩn ở mẫu và giải bài toán bằng cách lập phương trình.",
+    description: "Phương trình bậc nhất $ax+b=0$, phương trình tích và giải bài toán bằng cách lập phương trình.",
     lessons: [
       {
         id: "ch3-b1",
@@ -248,46 +248,44 @@ window.MATH8_DATA.curriculum = [
       },
       {
         id: "ch3-b2",
-        title: "Bài 6: Phương trình chứa ẩn ở mẫu & Giải bài toán bằng cách lập PT",
+        title: "Bài 6: Giải bài toán bằng cách lập phương trình bậc nhất một ẩn",
         objectives: [
-          "Nắm vững 4 bước giải phương trình chứa ẩn ở mẫu (đặc biệt bước đối chiếu ĐKXĐ).",
-          "Biết đặt ẩn, chọn điều kiện và lập phương trình cho bài toán chuyển động, năng suất, phần trăm."
+          "Nắm vững 3 bước giải bài toán bằng cách lập phương trình bậc nhất một ẩn.",
+          "Biết đặt ẩn, chọn điều kiện thích hợp và lập phương trình cho bài toán chuyển động, năng suất, phần trăm."
         ],
         coreKnowledge: [
-          "4 bước giải PT chứa ẩn ở mẫu: (1) Tìm ĐKXĐ; (2) Quy đồng mẫu thức và khử mẫu; (3) Giải phương trình nhận được; (4) Đối chiếu ĐKXĐ và kết luận.",
-          "Khi khử mẫu ta dùng dấu suy ra ($\\Rightarrow$), không dùng dấu tương đương ($\\Leftrightarrow$) vì có thể sinh nghiệm ngoại lai."
+          "Bước 1 (Lập phương trình): Chọn ẩn số và đặt điều kiện thích hợp cho ẩn; biểu diễn các đại lượng chưa biết theo ẩn và các đại lượng đã biết; lập phương trình biểu thị mối quan hệ giữa các đại lượng.",
+          "Bước 2 (Giải phương trình): Áp dụng quy tắc chuyển vế và quy tắc nhân để tìm nghiệm.",
+          "Bước 3 (Kiểm tra và kết luận): Kiểm tra nghiệm tìm được có thỏa mãn điều kiện của ẩn không rồi trả lời bài toán."
         ],
         formulas: [
           { name: "Công thức chuyển động", expr: "$$S = v \\cdot t; \\quad v = \\frac{S}{t}; \\quad t = \\frac{S}{v}$$", cond: "$t > 0, v > 0$" },
           { name: "Chuyển động dòng nước", expr: "$$v_{\\text{xuôi}} = v_{\\text{thực}} + v_{\\text{nước}}; \\quad v_{\\text{ngược}} = v_{\\text{thực}} - v_{\\text{nước}}$$", cond: "$v_{\\text{thực}} > v_{\\text{nước}}$" }
         ],
         svgDiagram: `<svg viewBox="0 0 400 100" width="380" height="95" xmlns="http://www.w3.org/2000/svg">
-          <rect x="10" y="25" width="85" height="45" rx="6" fill="#fee2e2" stroke="#dc2626"/>
-          <text x="52" y="52" text-anchor="middle" font-size="12" font-weight="bold" fill="#991b1b">1. ĐKXĐ</text>
-          <rect x="108" y="25" width="85" height="45" rx="6" fill="#fef3c7" stroke="#d97706"/>
-          <text x="150" y="52" text-anchor="middle" font-size="12" font-weight="bold" fill="#92400e">2. Khử mẫu</text>
-          <rect x="206" y="25" width="85" height="45" rx="6" fill="#dbeafe" stroke="#2563eb"/>
-          <text x="248" y="52" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e3a8a">3. Giải PT</text>
-          <rect x="304" y="25" width="85" height="45" rx="6" fill="#dcfce7" stroke="#16a34a"/>
-          <text x="346" y="52" text-anchor="middle" font-size="12" font-weight="bold" fill="#14532d">4. So ĐKXĐ</text>
+          <rect x="20" y="25" width="110" height="45" rx="6" fill="#fef3c7" stroke="#d97706"/>
+          <text x="75" y="52" text-anchor="middle" font-size="12" font-weight="bold" fill="#92400e">1. Chọn ẩn &amp; ĐK</text>
+          <rect x="145" y="25" width="110" height="45" rx="6" fill="#dbeafe" stroke="#2563eb"/>
+          <text x="200" y="52" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e3a8a">2. Lập &amp; Giải PT</text>
+          <rect x="270" y="25" width="110" height="45" rx="6" fill="#dcfce7" stroke="#16a34a"/>
+          <text x="325" y="52" text-anchor="middle" font-size="12" font-weight="bold" fill="#14532d">3. Đối chiếu ĐK</text>
         </svg>`,
         example: {
-          problem: "Giải phương trình: $\\frac{x}{x-1} = \\frac{1}{x-1} + 2$.",
+          problem: "Một người đi xe đạp từ A đến B với vận tốc $15\\text{ km/h}$, lúc về đi với vận tốc $12\\text{ km/h}$ nên thời gian về nhiều hơn thời gian đi $30$ phút ($0{,}5$ giờ). Tính quãng đường AB.",
           steps: [
-            "Bước 1: ĐKXĐ: $x - 1 \\neq 0 \\Leftrightarrow x \\neq 1$.",
-            "Bước 2: Quy đồng và khử mẫu: $x = 1 + 2(x - 1)$.",
-            "Bước 3: Giải: $x = 1 + 2x - 2 \\Leftrightarrow x = 1$.",
-            "Bước 4: Giá trị $x = 1$ KHÔNG thỏa mãn ĐKXĐ ($x \\neq 1$). Vậy phương trình vô nghiệm ($S = \\emptyset$)."
+            "Bước 1: Gọi quãng đường AB là $x\\text{ (km)}$ ($x > 0$). Thời gian đi là $\\frac{x}{15}\\text{ (h)}$, thời gian về là $\\frac{x}{12}\\text{ (h)}$.",
+            "Bước 2: Lập phương trình: $\\frac{x}{12} - \\frac{x}{15} = 0{,}5 \\Leftrightarrow \\frac{5x - 4x}{60} = 0{,}5 \\Leftrightarrow x = 30$.",
+            "Bước 3: Giá trị $x = 30 > 0$ thỏa mãn điều kiện. Vậy quãng đường AB dài $30\\text{ km}$."
           ]
         },
-        realLife: "Một người đi xe máy từ A đến B với vận tốc $40\\text{ km/h}$, lúc về đi với vận tốc $30\\text{ km/h}$ nên thời gian về nhiều hơn thời gian đi $30$ phút ($0{,}5$ giờ). Gọi quãng đường là $x\\text{ (km)}$, ta có $\\frac{x}{30} - \\frac{x}{40} = 0{,}5 \\Rightarrow x = 60\\text{ km}$.",
-        simpleExplain: "Quên ĐKXĐ là lỗi mất điểm phổ biến nhất! Nếu giải ra nghiệm làm mẫu bằng 0 thì nghiệm đó là 'nghiệm giả' (ngoại lai), phải loại ngay.",
-        advancedAnalysis: "Phương trình chứa ẩn ở mẫu nâng cao thường cần ghép cặp phân thức hoặc đặt ẩn phụ $t = x + \\frac{a}{x}$ để giảm bậc.",
+        realLife: "Bài toán lập phương trình giúp tính toán chi phí hóa đơn điện/nước theo bậc thang, dự toán thời gian di chuyển hoặc chia sản phẩm theo năng suất.",
+        simpleExplain: "Bí quyết lập phương trình: Hãy kẻ bảng 3 cột (ví dụ: Vận tốc – Thời gian – Quãng đường), điền hai đại lượng đã biết hoặc biểu diễn theo ẩn $x$, cột còn lại tự tính theo công thức rồi ghép thành phương trình!",
+        advancedAnalysis: "Với bài toán làm chung công việc, ta coi toàn bộ công việc là $1$ đơn vị; năng suất mỗi người trong $1$ giờ là nghịch đảo thời gian hoàn thành một mình.",
         quickCheck: {
-          question: "Nghiệm của phương trình $\\frac{x^2-1}{x-1} = 0$ là:",
-          options: ["$x = -1$", "$x = 1$", "$x = \\pm 1$", "Vô nghiệm"],
+          question: "Một hình chữ nhật có chiều dài hơn chiều rộng $4\\text{ cm}$ và chu vi bằng $28\\text{ cm}$. Nếu gọi chiều rộng là $x\\text{ (cm)}$ ($x > 0$), phương trình đúng là:",
+          options: ["$2(x + x + 4) = 28$", "$x(x + 4) = 28$", "$x + x + 4 = 28$", "$2(x + 4) = 28$"],
           answerIndex: 0,
-          explain: "ĐKXĐ: $x \\neq 1$. Tử $x^2 - 1 = 0 \\Rightarrow x = 1$ (loại) hoặc $x = -1$ (nhận)."
+          explain: "Chiều dài là $x + 4$, chu vi hình chữ nhật bằng $2(\\text{dài} + \\text{rộng}) = 2(x + x + 4) = 28$."
         }
       }
     ]
@@ -295,51 +293,50 @@ window.MATH8_DATA.curriculum = [
   {
     id: "ch4",
     week: "Tuần 13 – 15",
-    title: "Chương 4: Bất phương trình bậc nhất một ẩn",
-    topicKey: "bat-phuong-trinh",
-    description: "Liên hệ giữa thứ tự và phép cộng/nhân, giải bất phương trình bậc nhất một ẩn và biểu diễn tập nghiệm trên trục số.",
+    title: "Chương 4: Hàm số bậc nhất y = ax + b (Chương 7 SGK KNTT)",
+    topicKey: "ham-so-bac-nhat",
+    description: "Khái niệm hàm số, mặt phẳng tọa độ Oxy, đồ thị hàm số bậc nhất y = ax + b (a ≠ 0), hệ số góc và vị trí tương đối hai đường thẳng.",
     lessons: [
       {
         id: "ch4-b1",
-        title: "Bài 7: Bất đẳng thức & Bất phương trình bậc nhất một ẩn",
+        title: "Bài 7: Hàm số bậc nhất y = ax + b & Hệ số góc của đường thẳng",
         objectives: [
-          "Nắm vững tính chất liên hệ giữa thứ tự với phép cộng và phép nhân (đặc biệt khi nhân/chia số âm).",
-          "Giải bất phương trình bậc nhất một ẩn $ax + b > 0$ (hoặc $<, \\ge, \\le$) và biểu diễn trên trục số."
+          "Nhận biết hàm số bậc nhất $y = ax + b$ ($a \\neq 0$), tính giá trị hàm số và vẽ đồ thị trên mặt phẳng tọa độ $Oxy$.",
+          "Xác định hệ số góc $a$ và điều kiện hai đường thẳng song song, cắt nhau, trùng nhau."
         ],
         coreKnowledge: [
-          "Khi cộng cùng một số vào cả hai vế của bất đẳng thức, chiều bất đẳng thức không đổi.",
-          "Khi nhân (hoặc chia) cả hai vế với một số DƯƠNG, chiều không đổi; khi nhân (hoặc chia) với một số ÂM, phải ĐỔI CHIỀU bất đẳng thức."
+          "<strong>Hàm số bậc nhất:</strong> Có dạng $y = ax + b$ với $a, b$ là các số cho trước và $a \\neq 0$.",
+          "<strong>Đồ thị:</strong> Là một đường thẳng cắt trục tung tại điểm $(0; b)$ và cắt trục hoành tại $(-\\frac{b}{a}; 0)$.",
+          "<strong>Vị trí tương đối của $(d): y = ax + b$ và $(d'): y = a'x + b'$:</strong> Song song khi $a = a', b \\neq b'$; Trùng nhau khi $a = a', b = b'$; Cắt nhau khi $a \\neq a'$."
         ],
         formulas: [
-          { name: "Nhân với số âm", expr: "$$a < b \\text{ và } c < 0 \\Rightarrow ac > bc$$", cond: "$c < 0$" },
-          { name: "Giải BPT cơ bản", expr: "$$ax + b > 0 \\Leftrightarrow \\begin{cases} x > -\\frac{b}{a} & \\text{nếu } a > 0 \\\\ x < -\\frac{b}{a} & \\text{nếu } a < 0 \\end{cases}$$", cond: "$a \\neq 0$" }
+          { name: "Hàm số bậc nhất", expr: "$$y = ax + b$$", cond: "$a \\neq 0$" },
+          { name: "Hai đường thẳng song song", expr: "$$a = a' \\text{ và } b \\neq b'$$", cond: "$a, a' \\neq 0$" }
         ],
         svgDiagram: `<svg viewBox="0 0 380 90" width="360" height="85" xmlns="http://www.w3.org/2000/svg">
-          <line x1="30" y1="45" x2="350" y2="45" stroke="#334155" stroke-width="2"/>
-          <polygon points="350,45 340,40 340,50" fill="#334155"/>
-          <line x1="140" y1="38" x2="140" y2="52" stroke="#334155" stroke-width="2"/>
-          <text x="140" y="70" text-anchor="middle" font-size="13">0</text>
-          <circle cx="230" cy="45" r="5" fill="#ffffff" stroke="#2563eb" stroke-width="2.5"/>
-          <line x1="235" y1="45" x2="340" y2="45" stroke="#2563eb" stroke-width="4"/>
-          <text x="230" y="70" text-anchor="middle" font-size="13" font-weight="bold" fill="#2563eb">3</text>
-          <text x="190" y="20" text-anchor="middle" font-size="13" fill="#2563eb" font-weight="bold">Biểu diễn nghiệm x &gt; 3 (ngoặc tròn / chấm rỗng)</text>
+          <line x1="40" y1="75" x2="340" y2="75" stroke="#334155" stroke-width="1.5"/>
+          <line x1="160" y1="10" x2="160" y2="85" stroke="#334155" stroke-width="1.5"/>
+          <line x1="80" y1="70" x2="290" y2="18" stroke="#2563eb" stroke-width="2.5"/>
+          <circle cx="160" cy="50" r="4" fill="#dc2626"/>
+          <text x="172" y="54" font-size="11" fill="#dc2626">(0; b)</text>
+          <text x="275" y="16" font-size="12" font-weight="bold" fill="#2563eb">y = ax + b</text>
         </svg>`,
         example: {
-          problem: "Giải bất phương trình: $-3x + 7 \\le 1$.",
+          problem: "Tìm giá trị của $m$ để đường thẳng $y = (m - 1)x + 3$ song song với đường thẳng $y = 2x - 5$.",
           steps: [
-            "Bước 1: Chuyển vế: $-3x \\le 1 - 7 \\Leftrightarrow -3x \\le -6$.",
-            "Bước 2: Chia cả hai vế cho $-3 < 0$ (ĐỔI CHIỀU): $x \\ge 2$.",
-            "Bước 3: Kết luận tập nghiệm $\\{x \\mid x \\ge 2\\}$."
+            "Bước 1: Điều kiện hàm số bậc nhất: $m - 1 \\neq 0 \\Leftrightarrow m \\neq 1$.",
+            "Bước 2: Hai đường thẳng song song khi $a = a'$ và $b \\neq b'$, tức là $m - 1 = 2$ (và $3 \\neq -5$, luôn đúng).",
+            "Bước 3: Giải ra $m = 3$ (thỏa mãn $m \\neq 1$)."
           ]
         },
-        realLife: "Bạn An có $200\\,000$ đồng mua vở giá $12\\,000$ đồng/quyển và 1 hộp bút $32\\,000$ đồng. Số quyển vở $x$ nhiều nhất mua được thỏa mãn $12000x + 32000 \\le 200000 \\Leftrightarrow x \\le 14$. Vậy mua tối đa 14 quyển.",
-        simpleExplain: "Nhớ khẩu quyết: 'Nhân chia số âm thì ĐỔI CHIỀU ngay lập tức!'. Còn dấu ngoặc tròn `(` hoặc chấm rỗng dùng cho `<, >`; ngoặc vuông `[` hoặc chấm đặc dùng cho `≤, ≥`.",
-        advancedAnalysis: "Đây là nền tảng cho chuyên đề Bất đẳng thức (Cauchy, Bunhiacopxki) và cực trị ở phần Toán nâng cao.",
+        realLife: "Cước taxi gồm $12\\,000$ đồng mở cửa cộng $14\\,000$ đồng mỗi km: tổng tiền $y = 14\\,000x + 12\\,000$ là một hàm số bậc nhất theo quãng đường $x$.",
+        simpleExplain: "Trong hàm số $y = ax + b$, số $a$ quyết định độ dốc (hệ số góc) của đường thẳng: cùng độ dốc $a = a'$ và khác điểm cắt $b \\neq b'$ thì hai đường thẳng song song!",
+        advancedAnalysis: "Khi $a > 0$, hàm số đồng biến (đồ thị đi lên từ trái sang phải); khi $a < 0$, hàm số nghịch biến (đồ thị đi xuống).",
         quickCheck: {
-          question: "Tập nghiệm của bất phương trình $5 - 2x > 1$ là:",
-          options: ["$x < 2$", "$x > 2$", "$x < -2$", "$x > -2$"],
+          question: "Đường thẳng $y = 3x - 2$ song song với đường thẳng nào sau đây?",
+          options: ["$y = 3x + 5$", "$y = -3x - 2$", "$y = 2x - 2$", "$y = 3x - 2$"],
           answerIndex: 0,
-          explain: "$-2x > -4 \\Leftrightarrow x < 2$ (chia cho $-2$ phải đổi chiều)."
+          explain: "Hai đường thẳng $y = 3x - 2$ và $y = 3x + 5$ có cùng hệ số góc $a = 3$ và tung độ gốc khác nhau ($-2 \\neq 5$) nên song song."
         }
       }
     ]
@@ -524,33 +521,32 @@ window.MATH8_DATA.curriculum = [
   {
     id: "ch7",
     week: "Tuần 26 – 29",
-    title: "Chương 7: Hình học trực quan (Lăng trụ đứng & Hình chóp đều)",
+    title: "Chương 7: Hình học trực quan (Hình chóp tam giác đều & Hình chóp tứ giác đều)",
     topicKey: "hinh-khong-gian",
-    description: "Hình lăng trụ đứng tam giác/tứ giác, hình chóp tam giác đều, hình chóp tứ giác đều, diện tích xung quanh và thể tích.",
+    description: "Hình chóp tam giác đều, hình chóp tứ giác đều, diện tích xung quanh và thể tích.",
     lessons: [
       {
         id: "ch7-b1",
-        title: "Bài 12: Hình lăng trụ đứng & Hình chóp đều",
+        title: "Bài 12: Hình chóp tam giác đều & Hình chóp tứ giác đều",
         objectives: [
-          "Nhận biết đỉnh, cạnh, mặt bên, mặt đáy, chiều cao của lăng trụ đứng và hình chóp đều.",
+          "Nhận biết đỉnh, cạnh bên, mặt bên, mặt đáy, chiều cao và trung đoạn của hình chóp tam giác đều và hình chóp tứ giác đều.",
           "Tính đúng diện tích xung quanh và thể tích trong các bài toán thực tế."
         ],
         coreKnowledge: [
-          "Lăng trụ đứng có các mặt bên là hình chữ nhật vuông góc với mặt đáy.",
-          "Hình chóp đều có đáy là đa giác đều và các mặt bên là các tam giác cân bằng nhau chung đỉnh."
+          "Hình chóp tam giác đều có đáy là tam giác đều và 3 mặt bên là các tam giác cân bằng nhau chung đỉnh.",
+          "Hình chóp tứ giác đều có đáy là hình vuông và 4 mặt bên là các tam giác cân bằng nhau chung đỉnh."
         ],
         formulas: [
-          { name: "Lăng trụ đứng", expr: "$$S_{\\text{xq}} = C_{\\text{đáy}} \\cdot h; \\quad V = S_{\\text{đáy}} \\cdot h$$", cond: "$C_{\\text{đáy}}$: chu vi đáy, $h$: chiều cao" },
-          { name: "Hình chóp đều", expr: "$$S_{\\text{xq}} = p \\cdot d; \\quad V = \\frac{1}{3} S_{\\text{đáy}} \\cdot h$$", cond: "$p$: nửa chu vi đáy, $d$: trung đoạn, $h$: chiều cao" }
+          { name: "Diện tích xung quanh", expr: "$$S_{\\text{xq}} = p \\cdot d$$", cond: "$p$: nửa chu vi đáy, $d$: trung đoạn" },
+          { name: "Thể tích hình chóp đều", expr: "$$V = \\frac{1}{3} S_{\\text{đáy}} \\cdot h$$", cond: "$S_{\\text{đáy}}$: diện tích đáy, $h$: chiều cao" }
         ],
         svgDiagram: `<svg viewBox="0 0 360 140" width="340" height="135" xmlns="http://www.w3.org/2000/svg">
-          <polygon points="80,25 35,115 125,115" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
-          <line x1="80" y1="25" x2="80" y2="115" stroke="#dc2626" stroke-dasharray="4" stroke-width="2"/>
-          <text x="80" y="133" text-anchor="middle" font-size="12" font-weight="bold">Hình chóp đều</text>
-          <rect x="210" y="35" width="80" height="80" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
-          <polygon points="210,35 240,15 320,15 290,35" fill="#bbf7d0" stroke="#16a34a" stroke-width="2"/>
-          <polygon points="290,35 320,15 320,95 290,115" fill="#86efac" stroke="#16a34a" stroke-width="2"/>
-          <text x="260" y="133" text-anchor="middle" font-size="12" font-weight="bold">Lăng trụ đứng</text>
+          <polygon points="90,25 35,115 145,115" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+          <line x1="90" y1="25" x2="90" y2="115" stroke="#dc2626" stroke-dasharray="4" stroke-width="2"/>
+          <text x="90" y="133" text-anchor="middle" font-size="11" font-weight="bold">Chóp tam giác đều</text>
+          <polygon points="260,22 205,105 285,115 320,90" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+          <line x1="260" y1="22" x2="262" y2="102" stroke="#dc2626" stroke-dasharray="4" stroke-width="2"/>
+          <text x="262" y="133" text-anchor="middle" font-size="11" font-weight="bold">Chóp tứ giác đều</text>
         </svg>`,
         example: {
           problem: "Một hình chóp tứ giác đều có cạnh đáy $6\\text{ cm}$, chiều cao $4\\text{ cm}$. Tính thể tích hình chóp.",
@@ -559,14 +555,14 @@ window.MATH8_DATA.curriculum = [
             "Thể tích hình chóp: $V = \\frac{1}{3} S_{\\text{đáy}} \\cdot h = \\frac{1}{3} \\cdot 36 \\cdot 4 = 48\\text{ cm}^3$."
           ]
         },
-        realLife: "Kim tự tháp kính bảo tàng Louvre (Pháp) có dạng hình chóp tứ giác đều; hộp sữa hoặc lều chữ A có dạng hình lăng trụ đứng.",
-        simpleExplain: "Hãy nhớ: Thể tích hình chóp luôn bằng $\\frac{1}{3}$ thể tích hình lăng trụ có cùng đáy và cùng chiều cao!",
+        realLife: "Kim tự tháp kính bảo tàng Louvre (Pháp) hay lều trại cắm trại thường có dạng hình chóp tứ giác đều; khối rubik kim tự tháp (Pyraminx) có dạng hình chóp tam giác đều.",
+        simpleExplain: "Diện tích xung quanh hình chóp đều bằng tổng diện tích các mặt bên (các tam giác cân bằng nhau): $S_{\\text{xq}} = p \\cdot d$ (nửa chu vi đáy nhân trung đoạn).",
         advancedAnalysis: "Khi tính diện tích xung quanh hình chóp đều, cần phân biệt rõ chiều cao $h$ (vuông góc đáy) và trung đoạn $d$ (chiều cao mặt bên), liên hệ qua định lí Pythagore.",
         quickCheck: {
-          question: "Thể tích hình lăng trụ đứng có diện tích đáy $15\\text{ cm}^2$ và chiều cao $8\\text{ cm}$ là:",
-          options: ["$120\\text{ cm}^3$", "$40\\text{ cm}^3$", "$60\\text{ cm}^3$", "$23\\text{ cm}^3$"],
+          question: "Thể tích hình chóp tứ giác đều có diện tích đáy $15\\text{ cm}^2$ và chiều cao $8\\text{ cm}$ là:",
+          options: ["$40\\text{ cm}^3$", "$120\\text{ cm}^3$", "$60\\text{ cm}^3$", "$23\\text{ cm}^3$"],
           answerIndex: 0,
-          explain: "$V = S_{\\text{đáy}} \\cdot h = 15 \\cdot 8 = 120\\text{ cm}^3$."
+          explain: "$V = \\frac{1}{3} S_{\\text{đáy}} \\cdot h = \\frac{1}{3} \\cdot 15 \\cdot 8 = 40\\text{ cm}^3$."
         }
       }
     ]

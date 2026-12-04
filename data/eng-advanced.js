@@ -109,28 +109,24 @@ window.ENG8_DATA.advanced = (function () {
   const levelCounts = { 1: 0, 2: 0, 3: 0, 4: 0, 5: 0 };
   allExercises.forEach((e) => levelCounts[e.level]++);
 
-  let bankCursor = 0;
-  for (let lv = 1; lv <= 5; lv++) {
-    while (levelCounts[lv] < 21) {
-      const item = extraBank[bankCursor % extraBank.length];
-      bankCursor++;
-      const [topic, qText, optOrAns, ansOrSol, solOrNote, noteMaybe] = item;
-      const isFill = typeof optOrAns === "string";
-      allExercises.push({
-        id: `hsg-${String(idxCounter).padStart(3, "0")}`,
-        level: lv,
-        topic,
-        type: isFill ? (topic === "wordform" ? "Word Formation" : "Transformation") : "Trắc nghiệm",
-        question: `[Cấp ${lv}] ${qText}`,
-        options: isFill ? undefined : optOrAns,
-        answer: isFill ? undefined : ansOrSol,
-        accepts: isFill ? [optOrAns] : undefined,
-        solution: isFill ? ansOrSol : solOrNote,
-        techNote: isFill ? solOrNote : noteMaybe
-      });
-      levelCounts[lv]++;
-      idxCounter++;
-    }
+  for (let i = 0; i < extraBank.length; i++) {
+    const lv = (i % 5) + 1;
+    const item = extraBank[i];
+    const [topic, qText, optOrAns, ansOrSol, solOrNote, noteMaybe] = item;
+    const isFill = typeof optOrAns === "string";
+    allExercises.push({
+      id: `hsg-${String(idxCounter).padStart(3, "0")}`,
+      level: lv,
+      topic,
+      type: isFill ? (topic === "wordform" ? "Word Formation" : "Transformation") : "Trắc nghiệm",
+      question: `[Cấp ${lv}] ${qText}`,
+      options: isFill ? undefined : optOrAns,
+      answer: isFill ? undefined : ansOrSol,
+      accepts: isFill ? [optOrAns] : undefined,
+      solution: isFill ? ansOrSol : solOrNote,
+      techNote: isFill ? solOrNote : noteMaybe
+    });
+    idxCounter++;
   }
 
   return { levels, topics, handbook, roadmaps, exercises: allExercises };

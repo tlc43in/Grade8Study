@@ -3,218 +3,211 @@ window.VAN8_DATA = window.VAN8_DATA || {};
 window.VAN8_DATA.curriculum = [
   {
     id: "v-ch1",
-    week: "Tuần 1 – 5",
-    title: "Chương 1: Truyện ngắn, Tiểu thuyết & Truyện kí hiện đại",
+    week: "Tuần 1 – 6",
+    title: "Chương 1: Câu chuyện của lịch sử & Truyện hiện đại (KNTT)",
     topicKey: "doc-hieu",
-    description: "Đọc hiểu văn bản tự sự hiện đại: Tôi đi học, Trong lòng mẹ, Tức nước vỡ bờ, Lão Hạc.",
+    description: "Đọc hiểu văn bản tự sự chuẩn Ngữ văn 8 KNTT: Lá cờ thêu sáu chữ vàng, Quang Trung đại phá quân Thanh, Mắt sói, Chiếc lá cuối cùng.",
     lessons: [
       {
         id: "v-ch1-b1",
-        title: "Bài 1: Tôi đi học (Thanh Tịnh) & Trong lòng mẹ (Nguyên Hồng)",
+        title: "Bài 1: Lá cờ thêu sáu chữ vàng (Nguyễn Huy Tưởng) & Quang Trung đại phá quân Thanh",
         objectives: [
-          "Cảm nhận được tâm trạng hồi hộp, bỡ ngỡ của nhân vật 'tôi' trong buổi tựu trường đầu tiên.",
-          "Hiểu được nỗi đau tủi cực và tình mẫu tử thiêng liêng, mãnh liệt của chú bé Hồng."
+          "Nhận biết đặc điểm truyện lịch sử: bối cảnh, nhân vật anh hùng và sự kiện lịch sử gắn với hư cấu nghệ thuật.",
+          "Cảm nhận khí phách anh hùng dân tộc của Trần Quốc Toản và hoàng đế Quang Trung."
         ],
-        authorWork: "<strong>Tôi đi học</strong> (Thanh Tịnh, 1941) in trong tập <em>Quê mẹ</em>. <strong>Trong lòng mẹ</strong> trích chương IV hồi ký <em>Những ngày thơ ấu</em> (Nguyên Hồng, 1938), viết về tuổi thơ cay đắng nhưng giàu tình thương.",
+        authorWork: "<strong>Lá cờ thêu sáu chữ vàng</strong> trích tiểu thuyết lịch sử cùng tên của Nguyễn Huy Tưởng. <strong>Quang Trung đại phá quân Thanh</strong> trích hồi 14 <em>Hoàng Lê nhất thống chí</em> (Ngô gia văn phái).",
         coreKnowledge: [
-          "<em>Tôi đi học</em> kết hợp hài hòa tự sự với miêu tả và biểu cảm, giàu chất thơ, sử dụng nhiều hình ảnh so sánh tinh tế ('những cảm giác ấy nảy nở trong lòng tôi như mấy cành hoa tươi...').",
-          "<em>Trong lòng mẹ</em> khắc họa rõ sự đối lập giữa bà cô cay nghiệt, giả dối với tấm lòng khao khát tình mẹ cháy bỏng của bé Hồng."
+          "<em>Lá cờ thêu sáu chữ vàng</em> khắc họa hình ảnh thiếu niên anh hùng Trần Quốc Toản tuy tuổi nhỏ nhưng nung nấu ý chí 'Phá cường địch, báo hoàng ân'.",
+          "<em>Quang Trung đại phá quân Thanh</em> tái hiện cuộc hành quân thần tốc và tài cầm quân kiệt xuất của vua Quang Trung trong đại thắng mùa xuân Kỷ Dậu 1789."
         ],
         structure: [
-          "Tôi đi học: (1) Con đường tới trường → (2) Sân trường và ngôi trường → (3) Trong lớp học đón tiết học đầu tiên.",
-          "Trong lòng mẹ: (1) Cuộc đối thoại với người cô → (2) Khoảnh khắc gặp lại mẹ và sà vào lòng mẹ."
+          "Lá cờ thêu sáu chữ vàng: (1) Trần Quốc Toản bóp nát quả cam vì không được dự bàn việc nước → (2) Lập đội quân riêng giương cao lá cờ sáu chữ vàng.",
+          "Quang Trung đại phá quân Thanh: (1) Lên ngôi và xuất quân → (2) Hành quân thần tốc đánh đồn Ngọc Hồi – Đống Đa → (3) Quân Thanh đại bại."
         ],
-        analysis: "<strong>Ngôn ngữ & Biện pháp tu từ:</strong> Thanh Tịnh dùng từ láy gợi hình, gợi cảm (<em>nao nức, mơn man, rụt rè</em>) và phép so sánh giàu chất tạo hình. Nguyên Hồng sử dụng động từ mạnh và hình ảnh so sánh ('những cổ tục đã đày đọa mẹ tôi là một vật như hòn đá hay cục thủy tinh... tôi quyết vồ lấy mà cắn, mà nhai, mà nghiến cho kỳ nát vụn mới thôi') để tô đậm sự uất ức và tình yêu mẹ.",
-        themeMessage: "Ngợi ca vẻ đẹp trong sáng của kỷ niệm tuổi thơ, tình mẫu tử thiêng liêng vượt lên mọi định kiến cổ hủ.",
-        lifeConnection: "Biết trân trọng từng ngày đến trường, yêu thương cha mẹ và biết cảm thông với những bạn nhỏ có hoàn cảnh khó khăn.",
-        simpleExplain: "Hai bài đều kể về ký ức tuổi thơ: bài 1 là cảm giác vừa vui vừa hồi hộp ngày đầu đi học; bài 2 là nỗi nhớ mẹ và niềm hạnh phúc vỡ òa khi bé Hồng được ôm mẹ vào lòng.",
-        advancedAnalysis: "Cần chú ý sự chuyển biến tinh tế của mạch hồi tưởng: hiện tại gợi nhớ quá khứ ở <em>Tôi đi học</em> và chất trữ tình – hiện thực đan xen đậm nét trong hồi ký Nguyên Hồng.",
+        analysis: "<strong>Nghệ thuật tự sự lịch sử:</strong> Ngôn ngữ trang trọng, hào hùng, kết hợp miêu tả tâm lí nhân vật sống động và nhịp điệu nhanh gọn trong các trận đánh.",
+        themeMessage: "Ca ngợi lòng yêu nước nồng nàn, tinh thần quật khởi và truyền thống đánh giặc giữ nước vẻ vang của dân tộc.",
+        lifeConnection: "Bồi đắp lòng tự hào dân tộc và tinh thần trách nhiệm của thế hệ trẻ hôm nay đối với đất nước.",
+        simpleExplain: "Truyện lịch sử kể về những vị anh hùng có thật trong quá khứ (như Trần Quốc Toản, vua Quang Trung) bằng ngòi bút văn học sinh động.",
+        advancedAnalysis: "Chú ý sự kết hợp giữa sự thật lịch sử (mốc thời gian, chiến dịch) với chi tiết hư cấu nghệ thuật để làm nổi bật tính cách nhân vật.",
         quickCheck: {
-          question: "Điểm chung nổi bật về phương thức biểu đạt của <em>Tôi đi học</em> và <em>Trong lòng mẹ</em> là:",
+          question: "Sáu chữ thêu trên lá cờ của người thiếu niên anh hùng Trần Quốc Toản là gì?",
           options: [
-            "Kết hợp tự sự với miêu tả và biểu cảm giàu cảm xúc",
-            "Sử dụng hoàn toàn văn nghị luận sắc bén",
-            "Viết theo thể thơ thất ngôn bát cú",
-            "Chỉ cung cấp thông tin khoa học khách quan"
+            "Phá cường địch, báo hoàng ân",
+            "Nam quốc sơn hà",
+            "Sát Thát",
+            "Bình Ngô đại cáo"
           ],
           answerIndex: 0,
-          explain: "Cả hai văn bản đều kể chuyện (tự sự) kết hợp miêu tả tâm lý và bộc lộ cảm xúc (biểu cảm)."
+          explain: "Trần Quốc Toản thêu sáu chữ 'Phá cường địch, báo hoàng ân' (Phá giặc mạnh, báo ơn vua)."
         }
       },
       {
         id: "v-ch1-b2",
-        title: "Bài 2: Tức nước vỡ bờ (Ngô Tất Tố) & Lão Hạc (Nam Cao)",
+        title: "Bài 2: Mắt sói (Đa-ni-en Pen-nắc) & Chiếc lá cuối cùng (O. Hen-ri)",
         objectives: [
-          "Nhận biết bộ mặt tàn ác của xã hội thực dân nửa phong kiến qua thuế sưu, bọn tay sai.",
-          "Phân tích vẻ đẹp nhân phẩm của người nông dân: chị Dậu mạnh mẽ, lão Hạc giàu lòng tự trọng và thương con."
+          "Hiểu nghệ thuật kể chuyện theo mạch lồng ghép quá khứ – hiện tại và nghệ thuật đảo ngược tình huống.",
+          "Cảm nhận tình bạn cao đẹp, sự đồng cảm và giá trị của nghệ thuật vị nhân sinh."
         ],
-        authorWork: "<strong>Tức nước vỡ bờ</strong> trích chương XVIII tiểu thuyết <em>Tắt đèn</em> (Ngô Tất Tố, 1939). <strong>Lão Hạc</strong> là truyện ngắn xuất sắc của Nam Cao (1943).",
+        authorWork: "<strong>Mắt sói</strong> trích tiểu thuyết thiếu nhi của Đa-ni-en Pen-nắc (Pháp). <strong>Chiếc lá cuối cùng</strong> là truyện ngắn nổi tiếng của O. Hen-ri (Mỹ).",
         coreKnowledge: [
-          "Chị Dậu từ nhẫn nhục, van xin ('Cháu van ông...') đã vùng lên phản kháng quyết liệt ('Mày trói ngay chồng bà đi, bà cho mày xem!').",
-          "Lão Hạc thà chết chứ không chịu bán mảnh vườn của con trai, gửi tiền lo ma chay để không phiền hàng xóm."
+          "<em>Mắt sói</em> kể cuộc gặp gỡ kì lạ giữa cậu bé Phi Châu và con sói Lam ở vườn bách thú qua ánh nhìn thấu cảm sâu sắc.",
+          "<em>Chiếc lá cuối cùng</em> kể về kiệt tác chiếc lá thường xuân mà cụ Bơ-men vẽ trong đêm mưa bão để cứu sống cô họa sĩ trẻ Giôn-xi."
         ],
         structure: [
-          "Tức nước vỡ bờ: (1) Bọn cai lệ xông vào trói anh Dậu → (2) Chị Dậu nhẫn nhục cầu xin → (3) Chị Dậu vùng lên đánh ngã cai lệ và người nhà lí trưởng.",
-          "Lão Hạc: (1) Lão Hạc bán cậu Vàng trong đau đớn → (2) Lão gửi tiền và vườn cho ông giáo → (3) Cái chết dữ dội và bài học về lòng tự trọng."
+          "Mắt sói: (1) Cuộc đối thoại thầm lặng qua ánh mắt → (2) Kí ức rừng Bắc Cực của sói Lam và kí ức châu Phi của Phi Châu.",
+          "Chiếc lá cuối cùng: (1) Giôn-xi tuyệt vọng đếm từng chiếc lá → (2) Chiếc lá cuối cùng vẫn bám trụ sau đêm bão → (3) Sự thật xúc động về sự hi sinh của cụ Bơ-men."
         ],
-        analysis: "<strong>Nghệ thuật:</strong> Ngô Tất Tố xây dựng tình huống kịch tính, ngôn ngữ đối thoại sống động thể hiện rõ bản chất từng nhân vật. Nam Cao nổi bật với nghệ thuật miêu tả tâm lý sâu sắc qua lời kể của nhân vật 'tôi' (ông giáo) cùng triết lý nhân sinh thấm thía.",
-        themeMessage: "Tố cáo chế độ bất công đẩy người nông dân vào bước đường cùng, đồng thời khẳng định sức sống tiềm tàng và phẩm chất cao đẹp của họ.",
-        lifeConnection: "Sống có lòng tự trọng, biết yêu thương gia đình, dũng cảm bảo vệ lẽ phải nhưng vẫn giữ sự bình tĩnh và nhân hậu.",
-        simpleExplain: "Tên bài 'Tức nước vỡ bờ' nghĩa là khi bị ép quá mức, người hiền lành cũng sẽ vùng lên. Còn Lão Hạc dạy ta: dù nghèo khổ đến đâu vẫn phải giữ lòng tự trọng và tình thương con.",
-        advancedAnalysis: "Chú ý nghệ thuật trần thuật đa thanh ở <em>Lão Hạc</em>: cái nhìn đồng cảm của ông giáo giúp người đọc nhận ra 'những người xung quanh ta' đáng trân trọng hơn khi ta hiểu cuộc đời họ.",
+        analysis: "<strong>Nghệ thuật:</strong> O. Hen-ri sử dụng thủ pháp đảo ngược tình huống bất ngờ ở cuối truyện, làm bừng sáng vẻ đẹp nhân ái.",
+        themeMessage: "Ca ngợi tình yêu thương giữa con người với con người, giữa con người với thiên nhiên và sức mạnh kì diệu của niềm hi vọng.",
+        lifeConnection: "Biết quan tâm, sẻ chia và tiếp thêm hi vọng cho bạn bè, người thân khi họ gặp khó khăn.",
+        simpleExplain: "Một bức tranh chiếc lá vẽ trong đêm bão đã cứu sống Giôn-xi, còn ánh mắt đồng cảm đã kết nối cậu bé Phi Châu với chú sói Lam!",
+        advancedAnalysis: "Chi tiết 'chiếc lá cuối cùng' mang ý nghĩa biểu tượng kép: vừa là kiệt tác nghệ thuật chân chính, vừa là biểu tượng của tình thương và nghị lực sống.",
         quickCheck: {
-          question: "Chi tiết nào thể hiện rõ nhất lòng tự trọng của Lão Hạc trước khi mất?",
-          options: [
-            "Nhờ ông giáo giữ hộ 30 đồng bạc để lo ma chay, không muốn làm phiền hàng xóm",
-            "Bán mảnh vườn để đi làm ăn xa",
-            "Vay tiền Binh Tư để trả nợ",
-            "Xin vào nhà ông giáo ở nhờ"
-          ],
+          question: "Trong truyện ngắn <em>Chiếc lá cuối cùng</em> (O. Hen-ri), ai là người đã vẽ chiếc lá thường xuân trên tường trong đêm mưa bão?",
+          options: ["Cụ họa sĩ già Bơ-men", "Xiu", "Bác sĩ", "Giôn-xi"],
           answerIndex: 0,
-          explain: "Lão Hạc gửi ông giáo 30 đồng bạc để lo đám ma cho mình nhằm giữ trọn tự trọng đến phút cuối."
+          explain: "Cụ Bơ-men đã âm thầm vẽ chiếc lá cuối cùng trong đêm mưa tuyết để cứu Giôn-xi."
         }
       }
     ]
   },
   {
     id: "v-ch2",
-    week: "Tuần 6 – 10",
-    title: "Chương 2: Thơ trữ tình, Thơ Đường luật & Thơ hiện đại",
-    topicKey: "doc-hieu",
-    description: "Đọc hiểu thơ yêu nước đầu thế kỷ XX (Vào nhà ngục Quảng Đông, Đập đá ở Côn Lôn) và Thơ mới / Thơ hiện đại (Ông đồ, Quê hương, Khi con tu hú).",
+    week: "Tuần 7 – 12",
+    title: "Chương 2: Thơ Đường luật & Thơ bảy chữ, Thơ tự do (KNTT)",
+    topicKey: "tho-ca",
+    description: "Vẻ đẹp cổ điển trong thơ Đường luật (Thu điếu, Qua Đèo Ngang) và cảm xúc sâu lắng trong thơ hiện đại (Nắng mới, Bếp lửa).",
     lessons: [
       {
         id: "v-ch2-b1",
-        title: "Bài 3: Thơ Đường luật yêu nước – Đập đá ở Côn Lôn & Vào nhà ngục Quảng Đông",
+        title: "Bài 3: Thơ Đường luật – Thu điếu (Nguyễn Khuyến) & Qua Đèo Ngang (Bà Huyện Thanh Quan)",
         objectives: [
-          "Nắm được đặc điểm thể thơ thất ngôn bát cú Đường luật (niêm, luật, vần, đối, bố cục 4 phần).",
-          "Cảm nhận khí phách hiên ngang, bất khuất của các chí sĩ yêu nước Phan Bội Châu và Phan Châu Trinh."
+          "Nắm được đặc điểm thi luật thất ngôn bát cú Đường luật: niêm, luật, vần, đối, bố cục Đề – Thực – Luận – Kết.",
+          "Cảm nhận bức tranh mùa thu làng quê Bắc Bộ và tâm sự hoài cổ của Bà Huyện Thanh Quan."
         ],
-        authorWork: "<strong>Vào nhà ngục Quảng Đông cảm tác</strong> (Phan Bội Châu, 1914) và <strong>Đập đá ở Côn Lôn</strong> (Phan Châu Trinh, 1908) đều viết bằng thể thất ngôn bát cú Đường luật trong hoàn cảnh tù đày.",
+        authorWork: "<strong>Thu điếu</strong> (Câu cá mùa thu) của Nguyễn Khuyến; <strong>Qua Đèo Ngang</strong> của Bà Huyện Thanh Quan.",
         coreKnowledge: [
-          "Thể thơ thất ngôn bát cú: 8 câu, mỗi câu 7 chữ, bố cục Đề – Thực – Luận – Kết, đối ở cặp Thực (câu 3–4) và Luận (câu 5–6).",
-          "Giọng thơ hào hùng, sử dụng bút pháp phóng đại ('Làm trai đứng giữa đất Côn Lôn / Lừng lẫy làm cho lở núi non') thể hiện tầm vóc người anh hùng."
+          "<strong>Thể thơ thất ngôn bát cú Đường luật:</strong> Gồm 8 câu, mỗi câu 7 chữ; có đối ở hai câu Thực (3–4) và hai câu Luận (5–6), gieo một vần ở cuối các câu 1, 2, 4, 6, 8.",
+          "<em>Thu điếu</em> sử dụng vần 'eo' tinh tế, nghệ thuật 'lấy động tả tĩnh' ('Cá đâu đớp động dưới chân bèo')."
         ],
         structure: [
-          "Đề (2 câu đầu): Khẳng định tư thế hiên ngang của người chí sĩ.",
-          "Thực (2 câu giữa): Công việc lao động khổ sai biến thành hành động phi thường.",
-          "Luận (2 câu tiếp): Tinh thần kiên định vượt lên gian khổ.",
-          "Kết (2 câu cuối): Niềm tin sắt son vào sự nghiệp cứu nước."
+          "Thu điếu: Cảnh ao thu nhỏ nhắn, trong veo và tâm sự thầm kín của nhà nho yêu nước ẩn dật.",
+          "Qua Đèo Ngang: Cảnh Đèo Ngang lúc xế tà hoang sơ và nỗi nhớ nước thương nhà da diết."
         ],
-        analysis: "<strong>Biện pháp nghệ thuật:</strong> Phép đối chỉnh tề ('Xách búa đánh tan năm bảy đống / Ra tay đập bể mấy trăm hòn'), nói quá mang âm hưởng sử thi, giọng điệu khẩu khí đầy bản lĩnh.",
-        themeMessage: "Ca ngợi tinh thần yêu nước, ý chí kiên cường không khuất phục trước xiềng xích của người chiến sĩ cách mạng.",
-        lifeConnection: "Rèn luyện bản lĩnh vượt khó, không nản lòng trước thất bại trong học tập và cuộc sống.",
-        simpleExplain: "Thơ Đường luật giống như ngôi nhà xây đối xứng 8 dòng 7 chữ. Hai bài thơ cho thấy dù bị giam cầm cực khổ, các cụ vẫn giữ tinh thần lạc quan và ý chí mạnh mẽ.",
-        advancedAnalysis: "Phân biệt sự kết hợp giữa chất cổ điển (niêm luật, điển cố) và khẩu khí cách mạng mới mẻ trong thơ chí sĩ đầu thế kỷ XX.",
+        analysis: "<strong>Nghệ thuật đối & Đảo ngữ:</strong> 'Lom khom dưới núi, tiều vài chú / Lác đác bên sông, chợ mấy nhà' gợi không gian thưa vắng, cô quạnh.",
+        themeMessage: "Tình yêu thiên nhiên quê hương đất nước và nỗi niềm ưu thời mẫn thế sâu sắc của các thi sĩ.",
+        lifeConnection: "Biết yêu quý vẻ đẹp bình dị của làng quê Việt Nam và trân trọng giá trị thơ ca cổ điển.",
+        simpleExplain: "Thơ Đường luật 8 câu 7 chữ có cặp câu giữa đối nhau chan chát; bài 'Thu điếu' tả cảnh mùa thu cực tĩnh lặng với chiếc ao nhỏ và thuyền câu.",
+        advancedAnalysis: "Cần phân tích sự kết hợp hài hòa giữa màu sắc (xanh ngắt, vàng), đường nét (làn sóng hơi gợn) và âm thanh (lá vàng khẽ đưa vèo).",
         quickCheck: {
-          question: "Trong bài thơ thất ngôn bát cú Đường luật, phép đối thường bắt buộc ở những cặp câu nào?",
-          options: ["Câu 3–4 (Thực) và câu 5–6 (Luận)", "Câu 1–2 (Đề) và câu 7–8 (Kết)", "Chỉ ở câu 7–8", "Mọi cặp câu đều phải đối"],
+          question: "Hai cặp câu nào trong bài thơ thất ngôn bát cú Đường luật bắt buộc phải có phép đối?",
+          options: ["Hai câu Thực (3–4) và hai câu Luận (5–6)", "Hai câu Đề (1–2)", "Hai câu Kết (7–8)", "Câu 1 và câu 8"],
           answerIndex: 0,
-          explain: "Thơ thất ngôn bát cú Đường luật quy định phép đối chặt chẽ ở hai cặp câu Thực (3–4) và Luận (5–6)."
+          explain: "Theo luật thơ thất ngôn bát cú Đường luật, cặp Thực (3–4) và cặp Luận (5–6) phải đối nhau."
         }
       },
       {
         id: "v-ch2-b2",
-        title: "Bài 4: Thơ mới & Thơ hiện đại – Ông đồ, Quê hương, Khi con tu hú",
+        title: "Bài 4: Thơ hiện đại – Nắng mới (Lưu Trọng Lư) & Bếp lửa (Bằng Việt)",
         objectives: [
-          "Cảm nhận nỗi niềm hoài cổ trong <em>Ông đồ</em> (Vũ Đình Liên), tình yêu làng chài trong <em>Quê hương</em> (Tế Hanh) và khát vọng tự do trong <em>Khi con tu hú</em> (Tố Hữu).",
-          "Nhận diện thể thơ ngũ ngôn, 8 chữ, lục bát và hiệu quả hình ảnh thơ."
+          "Cảm nhận nỗi nhớ mẹ dịu dàng trong <em>Nắng mới</em> và tình bà cháu thiêng liêng trong <em>Bếp lửa</em>.",
+          "Nhận biết vai trò của hình ảnh biểu tượng và dòng hồi tưởng trong thơ trữ tình."
         ],
-        authorWork: "<strong>Ông đồ</strong> (Vũ Đình Liên, 1936 – ngũ ngôn), <strong>Quê hương</strong> (Tế Hanh, 1939 – 8 chữ), <strong>Khi con tu hú</strong> (Tố Hữu, 1939 – lục bát).",
+        authorWork: "<strong>Nắng mới</strong> (Lưu Trọng Lư, phong trào Thơ mới). <strong>Bếp lửa</strong> (Bằng Việt, sáng tác 1963 khi đang du học ở Liên Xô).",
         coreKnowledge: [
-          "<em>Ông đồ</em> dùng kết cấu đầu cuối tương ứng ('Mỗi năm hoa đào nở...') khắc họa sự tàn phai của một nét đẹp văn hóa cổ truyền.",
-          "<em>Quê hương</em> nổi bật với hình ảnh lãng mạn, khỏe khoắn ('Cánh buồm giương to như mảnh hồn làng').",
-          "<em>Khi con tu hú</em> thể hiện tâm hồn yêu đời, khao khát tự do cháy bỏng của người chiến sĩ trẻ trong tù."
+          "<em>Nắng mới</em> tái hiện kí ức tuổi thơ về người mẹ dịu hiền qua chi tiết màu áo đỏ phơi trước giậu dưới nắng mới.",
+          "<em>Bếp lửa</em> kết hợp biểu cảm với tự sự, hồi tưởng, lấy hình ảnh bếp lửa vừa thực vừa biểu tượng cho tình thương, sự tần tảo của bà."
         ],
         structure: [
-          "Ông đồ: Thời vàng son → Thời tàn phai → Nỗi buồn nhân thế ('Hồn ở đâu bây giờ?').",
-          "Quê hương: Đoàn thuyền ra khơi → Đoàn thuyền trở về → Nỗi nhớ quê hương.",
-          "Khi con tu hú: Bức tranh mùa hè rực rỡ ngoài trời → Tâm trạng uất ức, khao khát tự do trong ngục."
+          "Nắng mới: Không gian nắng mới hiện tại đánh thức kí ức hình ảnh mẹ hiền năm xưa.",
+          "Bếp lửa: Từ hình ảnh bếp lửa khơi nguồn → Hồi tưởng năm tháng sống cùng bà → Suy ngẫm về bà và bếp lửa thiêng liêng."
         ],
-        analysis: "<strong>Biện pháp nghệ thuật:</strong> Nhân hóa ('Giấy đỏ buồn không thắm / Mực đọng trong nghiên sầu'), so sánh ('cánh buồm giương to như mảnh hồn làng'), câu hỏi tu từ ('Những người muôn năm cũ / Hồn ở đâu bây giờ?').",
-        themeMessage: "Tình yêu quê hương, đất nước, lòng trân trọng di sản văn hóa dân tộc và khát vọng tự do.",
-        lifeConnection: "Giữ gìn nét đẹp văn hóa truyền thống (thư pháp, Tết cổ truyền) và luôn nuôi dưỡng tình yêu quê hương.",
-        simpleExplain: "Mỗi bài thơ như một bức tranh: 'Ông đồ' là bức tranh Tết xưa đầy thương cảm; 'Quê hương' là bức tranh biển cả tràn sức sống; 'Khi con tu hú' là tiếng gọi mùa hè đầy khao khát tự do.",
-        advancedAnalysis: "Chú ý sự chuyển đổi cảm giác tinh tế ở Tế Hanh ('nghe chất muối thấm dần trong thớ vỏ') và sự đối lập giữa không gian thiên nhiên rộng mở với buồng giam chật hẹp ở Tố Hữu.",
+        analysis: "<strong>Hình ảnh biểu tượng:</strong> 'Một bếp lửa chờn vờn sương sớm / Một bếp lửa ấp iu nồng đượm' gợi hơi ấm tình bà suốt đời người cháu.",
+        themeMessage: "Ca ngợi tình mẫu tử, tình bà cháu sâu nặng và lòng biết ơn cội nguồn gia đình – quê hương.",
+        lifeConnection: "Luôn yêu thương, kính trọng ông bà, cha mẹ và trân trọng những kỉ niệm ấm áp bên gia đình.",
+        simpleExplain: "'Nắng mới' gợi nhớ màu áo đỏ của mẹ năm xưa; còn 'Bếp lửa' là biểu tượng cho tình yêu thương ấm áp của người bà dành cho cháu.",
+        advancedAnalysis: "Sự đan xen giữa miêu tả, tự sự và bình luận trữ tình giúp cảm xúc trong <em>Bếp lửa</em> đi từ cụ thể đến khái quát sâu sắc.",
         quickCheck: {
-          question: "Câu thơ <em>'Giấy đỏ buồn không thắm / Mực đọng trong nghiên sầu'</em> sử dụng biện pháp tu từ nào?",
-          options: ["Nhân hóa", "Nói quá", "Chơi chữ", "Đảo ngữ"],
+          question: "Hình ảnh nào là biểu tượng trung tâm xuyên suốt bài thơ <em>Bếp lửa</em> của Bằng Việt?",
+          options: ["Bếp lửa gắn liền với hình ảnh người bà tần tảo", "Con thuyền đánh cá", "Ngọn núi cao", "Cánh đồng hoa"],
           answerIndex: 0,
-          explain: "Từ 'buồn', 'sầu' vốn chỉ tâm trạng con người được gán cho vật vô tri (giấy đỏ, mực)."
+          explain: "Hình ảnh bếp lửa gắn bó với người bà là biểu tượng cho tình bà cháu và quê hương."
         }
       }
     ]
   },
   {
     id: "v-ch3",
-    week: "Tuần 11 – 15",
-    title: "Chương 3: Văn bản Nghị luận & Văn bản Thông tin",
-    topicKey: "doc-hieu",
-    description: "Nghị luận trung đại (Chiếu dời đô, Hịch tướng sĩ, Nước Đại Việt ta) và Văn bản thông tin (Thông tin về Ngày Trái Đất năm 2000).",
+    week: "Tuần 13 – 18",
+    title: "Chương 3: Văn bản Nghị luận & Văn bản Thông tin (KNTT)",
+    topicKey: "nghi-luan-thong-tin",
+    description: "Nghị luận trung đại và hiện đại (Hịch tướng sĩ, Tinh thần yêu nước của nhân dân ta) và văn bản thông tin giải thích hiện tượng tự nhiên (Sao băng).",
     lessons: [
       {
         id: "v-ch3-b1",
-        title: "Bài 5: Chiếu dời đô (Lý Công Uẩn) & Nước Đại Việt ta (Nguyễn Trãi)",
+        title: "Bài 5: Hịch tướng sĩ (Trần Quốc Tuấn) & Tinh thần yêu nước của nhân dân ta",
         objectives: [
-          "Nhận biết đặc trưng thể Chiếu, Cáo và lập luận chặt chẽ, giàu sức thuyết phục.",
-          "Hiểu tư tưởng nhân nghĩa, ý thức độc lập dân tộc và khát vọng xây dựng đất nước phồn thịnh."
+          "Nhận biết hệ thống luận điểm, lí lẽ và bằng chứng trong văn bản nghị luận.",
+          "Cảm nhận lòng yêu nước, căm thù giặc và ý chí quyết chiến thắng quân xâm lược."
         ],
-        authorWork: "<strong>Chiếu dời đô</strong> (1010) của Lý Công Uẩn nêu lý do dời đô từ Hoa Lư về Đại La. <strong>Nước Đại Việt ta</strong> trích phần đầu <em>Bình Ngô đại cáo</em> (1428) của Nguyễn Trãi.",
+        authorWork: "<strong>Hịch tướng sĩ</strong> của Trần Quốc Tuấn (trước cuộc kháng chiến chống Nguyên Mông lần 2 năm 1285). <strong>Tinh thần yêu nước của nhân dân ta</strong> trích báo cáo của Chủ tịch Hồ Chí Minh năm 1951.",
         coreKnowledge: [
-          "<em>Chiếu dời đô</em> lập luận từ tiền lệ lịch sử (nhà Thương, nhà Chu) → thực tế bất lợi của Hoa Lư → lợi thế 'muôn đời' của thành Đại La.",
-          "<em>Nước Đại Việt ta</em> khẳng định chân lý độc lập dân tộc qua 5 yếu tố: văn hiến, lãnh thổ, phong tục, lịch sử riêng, chế độ riêng."
+          "<em>Hịch tướng sĩ</em> có lập luận chặt chẽ, giọng văn thống thiết, phê phán thái độ hưởng lạc và khích lệ tướng sĩ chuyên tâm tập luyện binh thư.",
+          "<em>Tinh thần yêu nước của nhân dân ta</em> nêu chân lí 'Dân ta có một lòng nồng nàn yêu nước' và chứng minh bằng dẫn chứng lịch sử lẫn thực tế kháng chiến."
         ],
         structure: [
-          "Chiếu dời đô: (1) Nêu lý do lịch sử → (2) Phân tích ưu thế Đại La → (3) Kết luận hỏi ý kiến thần dân.",
-          "Nước Đại Việt ta: (1) Nguyên lý nhân nghĩa → (2) Chân lý chủ quyền dân tộc → (3) Sức mạnh chứng minh từ thất bại của giặc."
+          "Hịch tướng sĩ: Nêu gương trung thần nghĩa sĩ → Tố cáo tội ác giặc → Phê phán tướng sĩ lơ là và khuyên răn rèn luyện.",
+          "Tinh thần yêu nước: Nêu vấn đề (luận đề) → Chứng minh truyền thống từ quá khứ đến hiện tại → Kêu gọi phát huy."
         ],
-        analysis: "<strong>Nghệ thuật nghị luận:</strong> Câu văn biền ngẫu nhịp nhàng, lập luận từ lý lẽ đến dẫn chứng không thể chối cãi, kết hợp giữa lý trí sáng suốt và tình cảm thiết tha.",
-        themeMessage: "Khát vọng độc lập, tự cường và tầm nhìn chiến lược vì sự hưng thịnh lâu dài của dân tộc.",
-        lifeConnection: "Rèn tư duy lập luận có căn cứ khi trình bày quan điểm; biết tự hào và có trách nhiệm với quê hương.",
-        simpleExplain: "'Chiếu dời đô' giải thích vì sao chọn Hà Nội (Đại La) làm thủ đô. 'Nước Đại Việt ta' như bản Tuyên ngôn Độc lập khẳng định nước ta có văn hóa, bờ cõi và lịch sử riêng.",
-        advancedAnalysis: "So sánh bước phát triển tư tưởng chủ quyền từ <em>Nam quốc sơn hà</em> (thời Lý) đến <em>Nước Đại Việt ta</em> (thời Lê sơ): bổ sung yếu tố văn hiến và phong tục tập quán.",
+        analysis: "<strong>Biện pháp điệp ngữ & So sánh:</strong> Hình ảnh 'làn sóng vô cùng mạnh mẽ, to lớn, lướt qua mọi sự nguy hiểm' tô đậm sức mạnh của lòng yêu nước.",
+        themeMessage: "Khẳng định sức mạnh vô địch của lòng yêu nước và tinh thần đoàn kết dân tộc.",
+        lifeConnection: "Thể hiện lòng yêu nước bằng việc chăm chỉ học tập, giữ gìn bản sắc văn hóa và bảo vệ môi trường.",
+        simpleExplain: "Hai bài nghị luận đều chứng minh rất thuyết phục sức mạnh yêu nước của dân tộc ta từ thời Trần đến thời hiện đại.",
+        advancedAnalysis: "Thể hịch là văn nghị luận cổ dùng để cổ vũ, khích lệ tinh thần quân sĩ trước khi ra trận.",
         quickCheck: {
-          question: "Trong đoạn trích <em>Nước Đại Việt ta</em>, cốt lõi của tư tưởng nhân nghĩa theo Nguyễn Trãi là gì?",
+          question: "Trong văn bản <em>Tinh thần yêu nước của nhân dân ta</em>, Chủ tịch Hồ Chí Minh đã ví lòng yêu nước với hình ảnh nào?",
           options: [
-            "Yên dân và trừ bạo (trừ quân xâm lược bảo vệ dân)",
-            "Chỉ lo tích lũy của cải cho triều đình",
-            "Mở rộng chiến tranh sang nước khác",
-            "Giữ nguyên phong tục cũ không thay đổi"
+            "Một làn sóng vô cùng mạnh mẽ, to lớn",
+            "Một ngọn nến nhỏ trong đêm",
+            "Một đám mây bay qua",
+            "Một chiếc lá rơi mùa thu"
           ],
           answerIndex: 0,
-          explain: "Nguyễn Trãi khẳng định: 'Việc nhân nghĩa cốt ở yên dân / Quân điếu phạt trước lo trừ bạo'."
+          explain: "Bác Hồ viết lòng yêu nước kết thành 'một làn sóng vô cùng mạnh mẽ, to lớn, nó lướt qua mọi sự nguy hiểm, khó khăn'."
         }
       },
       {
         id: "v-ch3-b2",
-        title: "Bài 6: Văn bản thông tin – Thông tin về Ngày Trái Đất năm 2000",
+        title: "Bài 6: Văn bản thông tin – Sao băng & Thích ứng biến đổi khí hậu",
         objectives: [
-          "Nắm được cách trình bày thông tin khoa học ngắn gọn, rõ ràng bằng số liệu và quan hệ nguyên nhân – kết quả.",
-          "Nâng cao ý thức bảo vệ môi trường, hạn chế sử dụng bao bì ni-lông."
+          "Đọc hiểu văn bản thông tin giải thích một hiện tượng tự nhiên (sao băng) và vấn đề môi trường ở Đồng bằng sông Cửu Long.",
+          "Nhận biết cách trình bày thông tin khách quan qua số liệu, sa-pô, đề mục."
         ],
-        authorWork: "Văn bản nhật dụng biên soạn theo tài liệu của Sở Khoa học – Công nghệ Hà Nội nhân lần đầu Việt Nam tham gia Ngày Trái Đất (22/4/2000).",
+        authorWork: "<strong>Sao băng</strong> (giải thích hiện tượng thiên văn) và <strong>Miền châu thổ sông Cửu Long cần chuyển đổi từ sống chung sang thích ứng</strong> (theo Ngữ văn 8 KNTT).",
         coreKnowledge: [
-          "Tác hại của bao bì ni-lông: tính không phân hủy của pla-xtíc gây tắc cống, ngập lụt, mất mỹ quan, ô nhiễm đất và gây bệnh khi đốt.",
-          "Giải pháp: thay đổi thói quen dùng bao bì ni-lông, dùng túi giấy/lá, tuyên truyền mọi người cùng hành động."
+          "<strong>Sao băng:</strong> Thực chất là các mảnh thiên thạch nhỏ bay vào khí quyển Trái Đất, bốc cháy do ma sát với không khí tạo thành vệt sáng.",
+          "<strong>Châu thổ sông Cửu Long:</strong> Trước tác động của biến đổi khí hậu và nước biển dâng, cần chuyển từ 'sống chung với lũ' sang chủ động 'thích ứng bền vững'."
         ],
         structure: [
-          "(1) Thông báo sự kiện Ngày Trái Đất 22/4/2000 → (2) Phân tích tác hại của bao bì ni-lông → (3) Kiến nghị hành động cụ thể."
+          "Phần 1: Nêu hiện tượng/vấn đề chính ở sa-pô.",
+          "Phần 2: Giải thích nguyên nhân, cơ chế bằng số liệu khoa học và các đề mục rõ ràng.",
+          "Phần 3: Kết luận và khuyến nghị thực tiễn."
         ],
-        analysis: "<strong>Đặc điểm văn bản thông tin:</strong> Ngôn ngữ chính xác, khách quan, dùng thuật ngữ khoa học phổ thông (pla-xtíc, đi-ô-xin), trình bày theo mạch logic Nguyên nhân → Hậu quả → Giải pháp.",
-        themeMessage: "Một hành động nhỏ mỗi ngày (giảm túi ni-lông) góp phần bảo vệ ngôi nhà chung Trái Đất.",
-        lifeConnection: "Mang theo túi vải khi đi chợ/siêu thị, phân loại rác tại nguồn và vận động gia đình cùng thực hiện.",
-        simpleExplain: "Bài viết giải thích ngắn gọn vì sao túi ni-lông gây hại lâu dài cho đất, nước, không khí và kêu gọi chúng ta giảm sử dụng ngay từ hôm nay.",
-        advancedAnalysis: "Cách kết hợp giữa phương thức thuyết minh (giải thích tính chất hóa học) với nghị luận (thuyết phục người đọc hành động) tạo hiệu quả truyền thông cao.",
+        analysis: "<strong>Ngôn ngữ khoa học:</strong> Sử dụng thuật ngữ chính xác, khách quan, số liệu kiểm chứng được.",
+        themeMessage: "Trang bị tri thức khoa học đúng đắn và nâng cao ý thức bảo vệ thiên nhiên, thích ứng biến đổi khí hậu.",
+        lifeConnection: "Phân biệt hiện tượng khoa học (sao băng) với quan niệm mê tín dị đoan, đồng thời tiết kiệm nước và bảo vệ môi trường.",
+        simpleExplain: "Sao băng không phải ngôi sao rơi mà là mảnh đá vũ trụ nhỏ bốc cháy khi ma sát với bầu khí quyển Trái Đất!",
+        advancedAnalysis: "Sa-pô (đoạn tóm tắt dưới nhan đề) và các đề mục in đậm giúp người đọc nắm nhanh thông tin chính của văn bản thông tin.",
         quickCheck: {
-          question: "Vì sao bao bì ni-lông gây nguy hại lớn nhất đối với môi trường đất và nước?",
+          question: "Theo văn bản thông tin <em>Sao băng</em>, ánh sáng của sao băng xuất hiện là do đâu?",
           options: [
-            "Vì tính không phân hủy tự nhiên của chất pla-xtíc tồn tại hàng trăm năm",
-            "Vì túi ni-lông có màu sắc sặc sỡ",
-            "Vì túi ni-lông quá nặng",
-            "Vì túi ni-lông dễ tan trong nước mưa"
+            "Do các thiên thạch nhỏ bốc cháy khi ma sát với khí quyển Trái Đất",
+            "Do một ngôi sao trên trời bị tắt",
+            "Do Mặt Trăng phát nổ",
+            "Do tia sét trong đám mây"
           ],
           answerIndex: 0,
-          explain: "Đặc tính không phân hủy của pla-xtíc khiến nó tồn tại rất lâu, làm cản trở sinh trưởng thực vật và tắc nghẽn cống rãnh."
+          explain: "Sao băng là đường nhìn thấy của các thiên thạch nhỏ đi vào khí quyển và bốc cháy do ma sát."
         }
       }
     ]

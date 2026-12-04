@@ -297,17 +297,17 @@ window.MATH8_DATA.exercises = [
   {
     id: "ex-20", topicKey: "phuong-trinh", chapter: "Chương 3: Phương trình bậc nhất một ẩn",
     level: "Vận dụng", type: "Giải phương trình",
-    question: "Số nghiệm của phương trình $\\frac{x + 2}{x - 2} = \\frac{4}{x - 2}$ là:",
-    options: ["$0$ (vô nghiệm)", "$1$", "$2$", "Vô số nghiệm"],
+    question: "Nghiệm của phương trình $3(x - 2) + 4 = 2(x + 1)$ là:",
+    options: ["$x = 4$", "$x = -4$", "$x = 2$", "$x = 0$"],
     answer: 0,
     hints: [
-      "Xác định dữ kiện: Phương trình chứa ẩn ở mẫu $x - 2$.",
-      "Chọn bước 1: ĐKXĐ: $x \\neq 2$.",
-      "Lập luận: Khử mẫu được $x + 2 = 4 \\Rightarrow x = 2$.",
-      "Kiểm tra: $x = 2$ vi phạm ĐKXĐ nên bị loại.",
-      "Kết luận: Phương trình vô nghiệm ($0$ nghiệm)."
+      "Xác định dữ kiện: Phương trình đưa được về dạng $ax + b = 0$.",
+      "Chọn bước 1: Khai triển dấu ngoặc hai vế.",
+      "Lập luận: $3x - 6 + 4 = 2x + 2 \\Leftrightarrow 3x - 2 = 2x + 2$.",
+      "Kiểm tra: Chuyển vế $3x - 2x = 2 + 2 \\Leftrightarrow x = 4$.",
+      "Kết luận: $x = 4$."
     ],
-    solution: "ĐKXĐ: $x \\neq 2$. Khử mẫu ta có $x + 2 = 4 \\Leftrightarrow x = 2$ (loại). Vậy phương trình vô nghiệm."
+    solution: "$3x - 6 + 4 = 2x + 2 \\Leftrightarrow 3x - 2 = 2x + 2 \\Leftrightarrow x = 4$."
   },
   {
     id: "ex-21", topicKey: "phuong-trinh", chapter: "Chương 3: Phương trình bậc nhất một ẩn",
@@ -347,9 +347,9 @@ window.MATH8_DATA.exercises = [
     answer: 0,
     hints: [
       "Xác định dữ kiện: Định nghĩa phương trình bậc nhất một ẩn $ax + b = 0$ ($a \\neq 0$).",
-      "Chọn tiêu chí: Bậc của ẩn là $1$, hệ số $a \\neq 0$, không chứa ẩn ở mẫu.",
+      "Chọn tiêu chí: Bậc của ẩn là $1$, hệ số $a \\neq 0$.",
       "Lập luận: $5 - 2x = 0$ có $a = -2 \\neq 0, b = 5$.",
-      "Kiểm tra: Các đáp án khác có $a=0$, bậc $2$, hoặc ẩn ở mẫu.",
+      "Kiểm tra: Các đáp án khác có $a=0$, bậc $2$, hoặc phân thức.",
       "Kết luận: $5 - 2x = 0$."
     ],
     solution: "$5 - 2x = 0$ có dạng $ax + b = 0$ với $a = -2 \\neq 0$."
@@ -385,96 +385,91 @@ window.MATH8_DATA.exercises = [
     solution: "$3x + 12 = 2(x + 12) \\Leftrightarrow 3x + 12 = 2x + 24 \\Leftrightarrow x = 12$."
   },
 
-  // === CHƯƠNG 4: BẤT PHƯƠNG TRÌNH (6 bài) ===
+  // === CHƯƠNG 4: HÀM SỐ BẬC NHẤT (6 bài) ===
   {
-    id: "ex-26", topicKey: "bat-phuong-trinh", chapter: "Chương 4: Bất phương trình bậc nhất một ẩn",
+    id: "ex-26", topicKey: "ham-so-bac-nhat", chapter: "Chương 4: Hàm số bậc nhất y = ax + b",
     level: "Nhận biết", type: "Đúng/sai",
-    question: "Nếu $a < b$ thì $-2a < -2b$. Khẳng định này đúng hay sai?",
+    question: "Hàm số $y = 2x - 5$ là hàm số bậc nhất với hệ số góc $a = 2$ và tung độ gốc $b = -5$. Khẳng định này đúng hay sai?",
     options: ["Đúng", "Sai"],
-    answer: 1,
-    hints: [
-      "Xác định dữ kiện: Bất đẳng thức $a < b$ nhân hai vế với $-2$.",
-      "Chọn tính chất: Nhân với số âm phải đổi chiều bất đẳng thức.",
-      "Lập luận: $a < b \\Rightarrow -2a > -2b$.",
-      "Kiểm tra: Thử $a = 1, b = 2 \\Rightarrow -2 > -4$.",
-      "Kết luận: Sai."
-    ],
-    solution: "Sai. Khi nhân cả hai vế với $-2 < 0$, chiều phải đổi thành $-2a > -2b$."
-  },
-  {
-    id: "ex-27", topicKey: "bat-phuong-trinh", chapter: "Chương 4: Bất phương trình bậc nhất một ẩn",
-    level: "Thông hiểu", type: "Giải bất phương trình",
-    question: "Tập nghiệm của bất phương trình $4x - 8 \\ge 0$ là:",
-    options: ["$x \\ge 2$", "$x \\le 2$", "$x > 2$", "$x \\ge -2$"],
     answer: 0,
     hints: [
-      "Xác định dữ kiện: $4x - 8 \\ge 0$.",
-      "Chọn phương pháp: Chuyển vế rồi chia cho $4 > 0$ (giữ nguyên chiều).",
-      "Thay số: $4x \\ge 8 \\Leftrightarrow x \\ge 2$.",
-      "Kiểm tra: Thử $x = 2 \\Rightarrow 0 \\ge 0$ (đúng).",
-      "Kết luận: $x \\ge 2$."
+      "Xác định dạng chuẩn: $y = ax + b$ với $a \\neq 0$.",
+      "Đối chiếu hệ số: $a = 2 \\neq 0$, $b = -5$.",
+      "Kiểm tra: Hoàn toàn khớp với định nghĩa hàm số bậc nhất.",
+      "Kết luận: Đúng."
     ],
-    solution: "$4x \\ge 8 \\Leftrightarrow x \\ge 2$."
+    solution: "Đúng. $y = 2x - 5$ có dạng $y = ax + b$ với $a = 2 \\neq 0$ và $b = -5$."
   },
   {
-    id: "ex-28", topicKey: "bat-phuong-trinh", chapter: "Chương 4: Bất phương trình bậc nhất một ẩn",
-    level: "Thông hiểu", type: "Giải bất phương trình",
-    question: "Nghiệm của bất phương trình $10 - 3x > 1$ là:",
-    options: ["$x < 3$", "$x > 3$", "$x < -3$", "$x > -3$"],
+    id: "ex-27", topicKey: "ham-so-bac-nhat", chapter: "Chương 4: Hàm số bậc nhất y = ax + b",
+    level: "Thông hiểu", type: "Tính giá trị hàm số",
+    question: "Cho hàm số $y = -3x + 4$. Giá trị của $y$ khi $x = 2$ là:",
+    options: ["$-2$", "$10$", "$2$", "$-10$"],
     answer: 0,
     hints: [
-      "Xác định dữ kiện: $10 - 3x > 1$.",
-      "Chọn phương pháp: Chuyển $10$ sang vế phải, chia cho $-3 < 0$ và ĐỔI CHIỀU.",
-      "Lập luận: $-3x > -9 \\Leftrightarrow x < 3$.",
-      "Kiểm tra: Thử $x = 0 \\Rightarrow 10 > 1$ (đúng).",
-      "Kết luận: $x < 3$."
+      "Xác định dữ kiện: $y = -3x + 4$, thay $x = 2$.",
+      "Thay số: $y = -3 \\cdot 2 + 4 = -6 + 4$.",
+      "Tính toán: $-6 + 4 = -2$.",
+      "Kết luận: $-2$."
     ],
-    solution: "$-3x > 1 - 10 = -9 \\Leftrightarrow x < 3$."
+    solution: "Thay $x = 2$ vào $y = -3x + 4$ được $y = -3(2) + 4 = -2$."
   },
   {
-    id: "ex-29", topicKey: "bat-phuong-trinh", chapter: "Chương 4: Bất phương trình bậc nhất một ẩn",
+    id: "ex-28", topicKey: "ham-so-bac-nhat", chapter: "Chương 4: Hàm số bậc nhất y = ax + b",
+    level: "Thông hiểu", type: "Vị trí tương đối",
+    question: "Hai đường thẳng $y = 4x - 1$ và $y = 4x + 7$ có vị trí tương đối là:",
+    options: ["Song song với nhau", "Cắt nhau tại một điểm", "Trùng nhau", "Vuông góc với nhau"],
+    answer: 0,
+    hints: [
+      "So sánh hệ số góc: $a = 4$, $a' = 4$ (bằng nhau).",
+      "So sánh tung độ gốc: $b = -1 \\neq b' = 7$.",
+      "Áp dụng điều kiện: $a = a', b \\neq b' \\Rightarrow$ Song song.",
+      "Kết luận: Song song với nhau."
+    ],
+    solution: "Vì $a = a' = 4$ và $b \\neq b'$ ($-1 \\neq 7$) nên hai đường thẳng song song."
+  },
+  {
+    id: "ex-29", topicKey: "ham-so-bac-nhat", chapter: "Chương 4: Hàm số bậc nhất y = ax + b",
     level: "Vận dụng", type: "Điền vào chỗ trống",
-    question: "Số nguyên dương lớn nhất thỏa mãn bất phương trình $2x + 1 < 12$ là ____.",
+    question: "Tìm giá trị của $m$ để đồ thị hàm số $y = (m - 2)x + 5$ đi qua điểm $A(1; 8)$. Nhập $m =$ ____.",
     answerText: "5",
     accepts: ["5"],
     hints: [
-      "Xác định dữ kiện: $2x + 1 < 12$, $x \\in \\mathbb{Z}^+$.",
-      "Chọn phương pháp: Giải BPT tìm miền giá trị của $x$.",
-      "Lập luận: $2x < 11 \\Leftrightarrow x < 5{,}5$.",
-      "Kiểm tra: Số nguyên lớn nhất nhỏ hơn $5{,}5$ là $5$.",
+      "Đồ thị đi qua $A(1; 8)$ nghĩa là khi $x = 1$ thì $y = 8$.",
+      "Thay $x = 1, y = 8$: $8 = (m - 2) \\cdot 1 + 5$.",
+      "Giải phương trình: $m + 3 = 8 \\Rightarrow m = 5$.",
+      "Kiểm tra: $m = 5 \\neq 2$ (thỏa điều kiện $a \\neq 0$).",
       "Kết luận: $5$."
     ],
-    solution: "$2x < 11 \\Leftrightarrow x < 5{,}5$. Vì $x$ nguyên nên $x$ lớn nhất là $5$."
+    solution: "Thay $x = 1, y = 8$ vào $y = (m - 2)x + 5$: $8 = m - 2 + 5 \\Rightarrow m = 5$."
   },
   {
-    id: "ex-30", topicKey: "bat-phuong-trinh", chapter: "Chương 4: Bất phương trình bậc nhất một ẩn",
+    id: "ex-30", topicKey: "ham-so-bac-nhat", chapter: "Chương 4: Hàm số bậc nhất y = ax + b",
     level: "Vận dụng", type: "Bài toán thực tế",
-    question: "Một học sinh có điểm kiểm tra 3 bài là $7, 8, 9$. Điểm bài thứ tư ít nhất phải là bao nhiêu để điểm trung bình 4 bài từ $8{,}0$ trở lên?",
-    answerText: "8",
-    accepts: ["8", "8.0", "8,0"],
+    question: "Một hãng taxi tính phí mở cửa $10\\,000$ đồng và $12\\,000$ đồng cho mỗi km tiếp theo. Nếu quãng đường đi là $5\\text{ km}$, tổng số tiền khách phải trả là bao nhiêu nghìn đồng? (Chỉ nhập số nghìn, VD: 70)",
+    answerText: "70",
+    accepts: ["70", "70000"],
     hints: [
-      "Xác định dữ kiện: 3 bài đã có tổng $7 + 8 + 9 = 24$, trung bình 4 bài $\\ge 8$.",
-      "Chọn ẩn: Gọi điểm bài thứ 4 là $x$.",
-      "Lập BPT: $\\frac{24 + x}{4} \\ge 8$.",
-      "Kiểm tra: $24 + x \\ge 32 \\Rightarrow x \\ge 8$.",
-      "Kết luận: Ít nhất $8$ điểm."
+      "Công thức hàm số: $y = 12x + 10$ (nghìn đồng).",
+      "Thay $x = 5$: $y = 12 \\cdot 5 + 10$.",
+      "Tính toán: $60 + 10 = 70$.",
+      "Kết luận: $70$ nghìn đồng."
     ],
-    solution: "$\\frac{7+8+9+x}{4} \\ge 8 \\Leftrightarrow 24 + x \\ge 32 \\Leftrightarrow x \\ge 8$."
+    solution: "Số tiền phải trả là $12 \\cdot 5 + 10 = 70$ (nghìn đồng)."
   },
   {
-    id: "ex-31", topicKey: "bat-phuong-trinh", chapter: "Chương 4: Bất phương trình bậc nhất một ẩn",
+    id: "ex-31", topicKey: "ham-so-bac-nhat", chapter: "Chương 4: Hàm số bậc nhất y = ax + b",
     level: "Vận dụng cao", type: "Trắc nghiệm",
-    question: "Tập nghiệm của bất phương trình $\\frac{x - 1}{2} - \\frac{x + 1}{3} \\le 1$ là:",
-    options: ["$x \\le 11$", "$x \\ge 11$", "$x \\le 7$", "$x \\le 5$"],
+    question: "Tìm $m$ để đường thẳng $y = (2m - 1)x + 3$ cắt đường thẳng $y = 5x - 2$ tại một điểm:",
+    options: ["$m \\neq 3$", "$m = 3$", "$m \\neq \\frac{1}{2}$", "$m = 2$"],
     answer: 0,
     hints: [
-      "Xác định dữ kiện: BPT có mẫu số dương $2$ và $3$.",
-      "Chọn phương pháp: Nhân cả hai vế với mẫu chung $6 > 0$ (giữ nguyên chiều).",
-      "Lập luận: $3(x - 1) - 2(x + 1) \\le 6 \\Leftrightarrow 3x - 3 - 2x - 2 \\le 6$.",
-      "Kiểm tra: $x - 5 \\le 6 \\Leftrightarrow x \\le 11$.",
-      "Kết luận: $x \\le 11$."
+      "Hai đường thẳng cắt nhau khi và chỉ khi hệ số góc khác nhau: $a \\neq a'$.",
+      "Điều kiện: $2m - 1 \\neq 5$ (và $2m - 1 \\neq 0$).",
+      "Giải: $2m \\neq 6 \\Rightarrow m \\neq 3$.",
+      "Kết luận: $m \\neq 3$."
     ],
-    solution: "$3(x-1) - 2(x+1) \\le 6 \\Leftrightarrow x - 5 \\le 6 \\Leftrightarrow x \\le 11$."
+    solution: "Hai đường thẳng cắt nhau khi $2m - 1 \\neq 5 \\Leftrightarrow m \\neq 3$."
   },
 
   // === CHƯƠNG 5: TỨ GIÁC (7 bài) ===
@@ -705,32 +700,32 @@ window.MATH8_DATA.exercises = [
   {
     id: "ex-46", topicKey: "hinh-khong-gian", chapter: "Chương 7: Hình học trực quan",
     level: "Nhận biết", type: "Trắc nghiệm",
-    question: "Các mặt bên của hình lăng trụ đứng là hình gì?",
-    options: ["Hình chữ nhật", "Hình tam giác cân", "Hình thang", "Hình thoi"],
+    question: "Các mặt bên của hình chóp tứ giác đều là hình gì?",
+    options: ["Hình tam giác cân bằng nhau", "Hình chữ nhật", "Hình thang cân", "Hình thoi"],
     answer: 0,
     hints: [
-      "Xác định dữ kiện: Tính chất hình lăng trụ đứng.",
-      "Chọn kiến thức: Các cạnh bên vuông góc với mặt đáy.",
-      "Lập luận: Mỗi mặt bên có các góc đều bằng $90^\\circ$.",
-      "Kiểm tra: Hình chóp đều mới có mặt bên là tam giác cân.",
-      "Kết luận: Hình chữ nhật."
+      "Xác định dữ kiện: Tính chất hình chóp tứ giác đều.",
+      "Chọn kiến thức: Đáy là hình vuông, chân đường cao trùng tâm đáy nên các cạnh bên bằng nhau.",
+      "Lập luận: 4 mặt bên là 4 tam giác cân bằng nhau chung đỉnh.",
+      "Kiểm tra: Đáy là hình vuông.",
+      "Kết luận: Hình tam giác cân bằng nhau."
     ],
-    solution: "Các mặt bên của hình lăng trụ đứng đều là hình chữ nhật."
+    solution: "Các mặt bên của hình chóp tứ giác đều là các tam giác cân bằng nhau chung đỉnh."
   },
   {
     id: "ex-47", topicKey: "hinh-khong-gian", chapter: "Chương 7: Hình học trực quan",
     level: "Thông hiểu", type: "Điền vào chỗ trống",
-    question: "Một hình lăng trụ đứng tam giác có chu vi đáy $18\\text{ cm}$ và chiều cao $10\\text{ cm}$. Diện tích xung quanh là ____ $\\text{cm}^2$.",
-    answerText: "180",
-    accepts: ["180"],
+    question: "Một hình chóp tam giác đều có chu vi đáy $18\\text{ cm}$ và trung đoạn $10\\text{ cm}$. Diện tích xung quanh là ____ $\\text{cm}^2$.",
+    answerText: "90",
+    accepts: ["90"],
     hints: [
-      "Xác định dữ kiện: $C_{\\text{đáy}} = 18\\text{ cm}, h = 10\\text{ cm}$.",
-      "Chọn công thức: $S_{\\text{xq}} = C_{\\text{đáy}} \\cdot h$.",
-      "Thay số: $18 \\cdot 10 = 180$.",
+      "Xác định dữ kiện: $C_{\\text{đáy}} = 18\\text{ cm} \\Rightarrow p = 9\\text{ cm}$, trung đoạn $d = 10\\text{ cm}$.",
+      "Chọn công thức: $S_{\\text{xq}} = p \\cdot d$.",
+      "Thay số: $9 \\cdot 10 = 90$.",
       "Kiểm tra: Đơn vị $\\text{cm}^2$.",
-      "Kết luận: $180\\text{ cm}^2$."
+      "Kết luận: $90\\text{ cm}^2$."
     ],
-    solution: "$S_{\\text{xq}} = 18 \\cdot 10 = 180\\text{ cm}^2$."
+    solution: "$S_{\\text{xq}} = p \\cdot d = 9 \\cdot 10 = 90\\text{ cm}^2$."
   },
   {
     id: "ex-48", topicKey: "hinh-khong-gian", chapter: "Chương 7: Hình học trực quan",
@@ -765,17 +760,17 @@ window.MATH8_DATA.exercises = [
   {
     id: "ex-50", topicKey: "hinh-khong-gian", chapter: "Chương 7: Hình học trực quan",
     level: "Vận dụng cao", type: "Bài toán thực tế",
-    question: "Một bể cá hình hộp chữ nhật (lăng trụ đứng tứ giác) dài $60\\text{ cm}$, rộng $30\\text{ cm}$, đang chứa nước cao $25\\text{ cm}$. Thể tích nước trong bể là ____ lít.",
-    answerText: "45",
-    accepts: ["45", "45 lít", "45l"],
+    question: "Một khối bê tông trang trí dạng hình chóp tứ giác đều có cạnh đáy $30\\text{ cm}$, chiều cao $40\\text{ cm}$. Thể tích khối bê tông là ____ lít (biết $1\\text{ lít} = 1000\\text{ cm}^3$).",
+    answerText: "12",
+    accepts: ["12", "12 lít", "12l"],
     hints: [
-      "Xác định dữ kiện: $60\\text{ cm}, 30\\text{ cm}, 25\\text{ cm}$. Nhớ đổi $1\\text{ lít} = 1000\\text{ cm}^3$.",
-      "Chọn công thức: $V = a \\cdot b \\cdot h$.",
-      "Thay số: $V = 60 \\cdot 30 \\cdot 25 = 45000\\text{ cm}^3$.",
-      "Kiểm tra: $45000 : 1000 = 45$ lít.",
-      "Kết luận: $45$ lít."
+      "Xác định dữ kiện: Đáy vuông cạnh $30\\text{ cm}$, chiều cao $h = 40\\text{ cm}$.",
+      "Chọn công thức: $V = \\frac{1}{3} S_{\\text{đáy}} \\cdot h$.",
+      "Thay số: $S_{\\text{đáy}} = 30^2 = 900\\text{ cm}^2$; $V = \\frac{1}{3} \\cdot 900 \\cdot 40 = 12000\\text{ cm}^3$.",
+      "Kiểm tra: $12000 : 1000 = 12$ lít.",
+      "Kết luận: $12$ lít."
     ],
-    solution: "$V = 60 \\cdot 30 \\cdot 25 = 45000\\text{ cm}^3 = 45\\text{ dm}^3 = 45\\text{ lít}$."
+    solution: "$V = \\frac{1}{3} \\cdot 30^2 \\cdot 40 = 12000\\text{ cm}^3 = 12\\text{ dm}^3 = 12\\text{ lít}$."
   },
 
   // === CHƯƠNG 8 & 9: THỐNG KÊ, XÁC SUẤT & KỸ NĂNG (6 bài) ===
@@ -842,22 +837,22 @@ window.MATH8_DATA.exercises = [
   {
     id: "ex-55", topicKey: "ky-nang", chapter: "Chương 9: Kỹ năng Giải toán & Chứng minh",
     level: "Thông hiểu", type: "Trắc nghiệm",
-    question: "Khi giải phương trình chứa ẩn ở mẫu, bước nào KHÔNG ĐƯỢC PHÉP bỏ qua để tránh nhận nghiệm ngoại lai?",
+    question: "Khi giải bài toán bằng cách lập phương trình bậc nhất một ẩn, bước cuối cùng KHÔNG ĐƯỢC PHÉP bỏ qua là gì?",
     options: [
-      "Tìm ĐKXĐ và đối chiếu nghiệm tìm được với ĐKXĐ",
-      "Vẽ đồ thị hàm số",
-      "Nhân chéo ngay lập tức không cần điều kiện",
-      "Dùng dấu tương đương $\\Leftrightarrow$ ở bước khử mẫu"
+      "Kiểm tra nghiệm tìm được với điều kiện của ẩn rồi mới kết luận",
+      "Vẽ đồ thị hàm số bậc hai",
+      "Thay số ngẫu nhiên vào đề bài",
+      "Bỏ qua đơn vị đo của đại lượng"
     ],
     answer: 0,
     hints: [
-      "Xác định dữ kiện: Quy trình 4 bước giải PT chứa ẩn ở mẫu.",
-      "Chọn bước then chốt: Bước 1 (ĐKXĐ) và Bước 4 (Đối chiếu ĐKXĐ).",
-      "Lập luận: Khử mẫu có thể sinh nghiệm làm mẫu bằng $0$.",
-      "Kiểm tra: Bước khử mẫu phải dùng dấu suy ra $\\Rightarrow$.",
-      "Kết luận: Tìm ĐKXĐ và đối chiếu."
+      "Xác định dữ kiện: Quy trình 3 bước giải bài toán bằng cách lập phương trình.",
+      "Chọn bước then chốt: Bước 3 (Đối chiếu điều kiện của ẩn).",
+      "Lập luận: Nghiệm đại số có thể âm hoặc không nguyên dù ẩn là số người/số sản phẩm.",
+      "Kiểm tra: Luôn kèm đơn vị khi kết luận.",
+      "Kết luận: Kiểm tra điều kiện và kết luận."
     ],
-    solution: "Luôn phải tìm ĐKXĐ ở bước 1 và đối chiếu nghiệm tìm được với ĐKXĐ ở bước cuối."
+    solution: "Luôn phải đối chiếu nghiệm tìm được với điều kiện đặt cho ẩn (nguyên dương, lớn hơn vận tốc dòng nước...) trước khi kết luận."
   },
   {
     id: "ex-56", topicKey: "ky-nang", chapter: "Chương 9: Kỹ năng Giải toán & Chứng minh",

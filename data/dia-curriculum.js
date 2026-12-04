@@ -18,7 +18,7 @@ window.DIA8_DATA.curriculum = [
         ],
         coreKnowledge: [
           "<strong>Vị trí địa lí:</strong> Việt Nam nằm ở rìa phía đông bán đảo Đông Dương, gần trung tâm khu vực Đông Nam Á, vừa gắn với lục địa Á – Âu vừa tiếp giáp Thái Bình Dương (Biển Đông).",
-          "<strong>4 điểm cực trên đất liền:</strong> Cực Bắc (Lũng Cú – Hà Giang, $23^\\circ 23'\\text{B}$), Cực Nam (Đất Mũi – Cà Mau, $8^\\circ 34'\\text{B}$), Cực Tây (Sín Thầu – Điện Biên, $102^\\circ 09'\\text{Đ}$), Cực Đông (Mũi Đôi – Khánh Hòa, $109^\\circ 24'\\text{Đ}$).",
+          "<strong>4 điểm cực trên đất liền:</strong> Cực Bắc (Lũng Cú – Tuyên Quang mới sau hợp nhất Hà Giang, $23^\\circ 23'\\text{B}$), Cực Nam (Đất Mũi – Cà Mau, $8^\\circ 34'\\text{B}$), Cực Tây (Sín Thầu – Điện Biên, $102^\\circ 09'\\text{Đ}$), Cực Đông (Mũi Đôi – Khánh Hòa, $109^\\circ 24'\\text{Đ}$).",
           "<strong>Phạm vi lãnh thổ:</strong> Gồm vùng đất (diện tích đất liền và hải đảo ~331.212 km²), vùng biển (rộng khoảng 1 triệu km² trên Biển Đông với hai quần đảo Hoàng Sa, Trường Sa) và vùng trời.",
           "<strong>Hình dạng chữ S:</strong> Kéo dài theo chiều Bắc – Nam (1.650 km), hẹp ngang (nơi hẹp nhất ở Quảng Bình chưa đầy 50 km), đường bờ biển cong dài 3.260 km."
         ],
@@ -40,9 +40,9 @@ window.DIA8_DATA.curriculum = [
         advancedAnalysis: "Lãnh thổ kéo dài 15 vĩ độ làm góc nhập xạ và chế độ nhiệt thay đổi rõ từ Bắc vào Nam; chiều ngang hẹp làm tính chất biển xâm nhập sâu vào đất liền.",
         quickCheck: {
           question: "Điểm cực Bắc trên đất liền của nước ta thuộc tỉnh nào?",
-          options: ["Hà Giang (Lũng Cú)", "Cà Mau (Đất Mũi)", "Điện Biên (Sín Thầu)", "Khánh Hòa (Mũi Đôi)"],
+          options: ["Tuyên Quang (Lũng Cú)", "Cà Mau (Đất Mũi)", "Điện Biên (Sín Thầu)", "Khánh Hòa (Mũi Đôi)"],
           answerIndex: 0,
-          explain: "Điểm cực Bắc trên đất liền ở xã Lũng Cú, huyện Đồng Văn, tỉnh Hà Giang ($23^\\circ 23'\\text{B}$)."
+          explain: "Điểm cực Bắc trên đất liền ở xã Lũng Cú, tỉnh Tuyên Quang (hợp nhất từ Hà Giang năm 2025, $23^\\circ 23'\\text{B}$)."
         }
       },
       {
@@ -241,78 +241,81 @@ window.DIA8_DATA.curriculum = [
   {
     id: "d-ch4",
     week: "Tuần 25 – 35",
-    title: "Chương 4: Dân cư, Xã hội & Kinh tế Việt Nam",
-    topicKey: "dan-cu-kinh-te",
-    description: "Dân số, phân bố dân cư, lao động, chất lượng cuộc sống; đặc điểm các ngành nông nghiệp, công nghiệp, dịch vụ và các vùng kinh tế.",
+    title: "Chương 4: Biển đảo Việt Nam & Hai Chủ đề chung (Lớp 8 KNTT)",
+    topicKey: "bien-dao-viet-nam",
+    description: "Vùng biển Việt Nam, tài nguyên biển đảo, Chủ đề chung 1 (Văn minh châu thổ sông Hồng & sông Cửu Long) và Chủ đề chung 2 (Chủ quyền Biển Đông).",
     lessons: [
       {
         id: "d-ch4-b7",
-        title: "Bài 7: Dân cư, Lao động & Chất lượng cuộc sống Việt Nam",
+        title: "Bài 7: Biển đảo Việt Nam & Chủ đề chung 2 – Bảo vệ chủ quyền Biển Đông",
         objectives: [
-          "Nắm được quy mô dân số Việt Nam (~100 triệu người, đứng thứ 3 Đông Nam Á), đặc điểm 54 dân tộc anh em.",
-          "Phân tích được sự phân bố dân cư chưa hợp lí giữa đồng bằng – đô thị với trung du – miền núi.",
-          "Tính được mật độ dân số (người/km²) và hiểu xu hướng nâng cao chất lượng cuộc sống."
+          "Xác định được các bộ phận hợp thành vùng biển Việt Nam theo Luật Biển 2012 (nội thủy, lãnh hải, tiếp giáp lãnh hải, đặc quyền kinh tế, thềm lục địa).",
+          "Nêu được tài nguyên biển đảo và ý nghĩa bảo vệ chủ quyền Hoàng Sa, Trường Sa trên Biển Đông."
         ],
         coreKnowledge: [
-          "<strong>Dân số đông:</strong> Dân số Việt Nam đạt khoảng 100 triệu người (đứng thứ 3 Đông Nam Á sau In-đô-nê-xi-a và Phi-líp-pin), có 54 dân tộc (dân tộc Kinh chiếm ~85%).",
-          "<strong>Phân bố dân cư không đều:</strong> Mật độ dân số trung bình cả nước ~300 người/km². Tập trung rất đông ở Đồng bằng sông Hồng (>1.000 người/km²), TP.HCM, Hà Nội; thưa thớt ở miền núi Tây Bắc, Tây Nguyên.",
-          "<strong>Lao động & Đô thị hóa:</strong> Nguồn lao động dồi dào, cần cù; tỉ lệ dân thành thị ngày càng tăng (~38%). Chất lượng cuộc sống (thu nhập, giáo dục, y tế, tuổi thọ TB ~74 tuổi) không ngừng cải thiện."
+          "<strong>5 bộ phận vùng biển Việt Nam:</strong> Nội thủy, Lãnh hải (rộng 12 hải lí), Vùng tiếp giáp lãnh hải (12 hải lí), Vùng đặc quyền kinh tế (rộng 200 hải lí tính từ đường cơ sở) và Thềm lục địa.",
+          "<strong>Tài nguyên & Môi trường biển:</strong> Giàu hải sản, dầu khí, muối, du lịch biển đảo và giao thông hàng hải; cần chống ô nhiễm rác thải nhựa và đánh bắt hủy diệt.",
+          "<strong>Chủ đề chung 2 (Chủ quyền Biển Đông):</strong> Quần đảo Hoàng Sa (TP. Đà Nẵng) và Trường Sa (tỉnh Khánh Hòa) là bộ phận lãnh thổ thiêng liêng không thể tách rời của Việt Nam."
         ],
         svgDiagram: `<svg viewBox="0 0 380 90" width="360" height="86" xmlns="http://www.w3.org/2000/svg">
-          <rect x="18" y="18" width="165" height="56" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
-          <text x="100" y="40" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#92400e">Đồng bằng &amp; Đô thị</text>
-          <text x="100" y="58" text-anchor="middle" font-size="9.5" fill="#b45309">Đông đúc (&gt;1.000 người/km²)</text>
-          <rect x="200" y="18" width="165" height="56" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
-          <text x="282" y="40" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#166534">Trung du &amp; Miền núi</text>
-          <text x="282" y="58" text-anchor="middle" font-size="9.5" fill="#15803d">Thưa thớt (~60–100 người/km²)</text>
+          <rect x="15" y="20" width="60" height="50" fill="#fde68a" stroke="#d97706"/>
+          <text x="45" y="48" text-anchor="middle" font-size="9" font-weight="bold" fill="#92400e">Đất liền</text>
+          <rect x="75" y="20" width="65" height="50" fill="#bae6fd" stroke="#0284c7"/>
+          <text x="107" y="48" text-anchor="middle" font-size="9" fill="#0369a1">Nội thủy</text>
+          <rect x="140" y="20" width="70" height="50" fill="#7dd3fc" stroke="#0284c7"/>
+          <text x="175" y="42" text-anchor="middle" font-size="9" fill="#0c4a6e">Lãnh hải</text>
+          <text x="175" y="56" text-anchor="middle" font-size="8" fill="#0c4a6e">12 hải lí</text>
+          <rect x="210" y="20" width="155" height="50" fill="#38bdf8" stroke="#0369a1"/>
+          <text x="287" y="42" text-anchor="middle" font-size="9" font-weight="bold" fill="#fff">Đặc quyền kinh tế</text>
+          <text x="287" y="56" text-anchor="middle" font-size="8.5" fill="#fff">200 hải lí từ đường cơ sở</text>
         </svg>`,
-        dataTable: "Dân số: ~100 triệu người • 54 dân tộc • Mật độ TB cả nước: ~300 người/km² • Tỉ lệ gia tăng tự nhiên = Tỉ suất sinh − Tỉ suất tử.",
-        relationText: "Dân số đông tạo thị trường tiêu thụ rộng và lực lượng lao động lớn, nhưng phân bố quá đông ở đô thị gây sức ép lên nhà ở, giao thông, việc làm và môi trường.",
-        realLife: "Hà Nội và TP. Hồ Chí Minh là hai siêu đô thị thu hút nhiều lao động nhập cư từ các tỉnh nhờ có nhiều trường đại học, khu công nghiệp và dịch vụ.",
-        simpleExplain: "Dân số Việt Nam giống như một lớp học đông 100 bạn nhưng phần lớn lại dồn ngồi ở vài bàn đầu (đồng bằng và thành phố), còn các bàn cuối (miền núi) thì thưa người hơn.",
-        advancedAnalysis: "Việt Nam đang ở giai đoạn 'cơ cấu dân số vàng' (lực lượng trong độ tuổi lao động chiếm tỉ trọng cao), đồng thời bắt đầu xu hướng già hóa dân số nên cần nâng cao tay nghề lao động.",
+        dataTable: "Đường bờ biển: 3.260 km • Lãnh hải: 12 hải lí • Đặc quyền kinh tế: 200 hải lí • Hoàng Sa (Đà Nẵng) & Trường Sa (Khánh Hòa).",
+        relationText: "Biển Đông là tuyến hàng hải huyết mạch quốc tế; bảo vệ chủ quyền biển đảo gắn liền với phát triển kinh tế biển bền vững.",
+        realLife: "Cả nước hướng về Trường Sa và Nhà giàn DK1; nhiều địa phương ven biển như Hải Phòng, Đà Nẵng, Khánh Hòa, TP.HCM mở rộng phát triển cảng biển và du lịch biển.",
+        simpleExplain: "Vùng biển nước ta gồm 5 vùng nối tiếp nhau từ bờ ra khơi, trong đó Lãnh hải rộng 12 hải lí tính từ đường cơ sở và Vùng đặc quyền kinh tế rộng 200 hải lí.",
+        advancedAnalysis: "Việt Nam kiên trì đấu tranh bảo vệ chủ quyền, quyền chủ quyền và quyền tài phán ở Biển Đông bằng biện pháp hòa bình trên cơ sở luật pháp quốc tế (UNCLOS 1982).",
         quickCheck: {
-          question: "Một tỉnh có dân số là $1.500.000$ người và diện tích là $3.000\\text{ km}^2$. Mật độ dân số của tỉnh đó là bao nhiêu?",
-          options: ["500 người/km²", "200 người/km²", "4.500 người/km²", "50 người/km²"],
+          question: "Theo Luật Biển Việt Nam 2012, Lãnh hải của nước ta có chiều rộng bao nhiêu hải lí tính từ đường cơ sở?",
+          options: ["12 hải lí", "24 hải lí", "200 hải lí", "100 hải lí"],
           answerIndex: 0,
-          explain: "Mật độ dân số $= \\frac{1.500.000}{3.000} = 500\\text{ người/km}^2$."
+          explain: "Lãnh hải Việt Nam rộng 12 hải lí tính từ đường cơ sở ra phía biển."
         }
       },
       {
         id: "d-ch4-b8",
-        title: "Bài 8: Kinh tế Việt Nam – Nông nghiệp, Công nghiệp, Dịch vụ & Vùng kinh tế",
+        title: "Bài 8: Chủ đề chung 1 – Văn minh châu thổ sông Hồng và sông Cửu Long",
         objectives: [
-          "Nắm được xu hướng chuyển dịch cơ cấu kinh tế: giảm tỉ trọng Nông–Lâm–Ngư nghiệp, tăng tỉ trọng Công nghiệp–Xây dựng và Dịch vụ.",
-          "Biết các sản phẩm chủ lực của nông nghiệp (lúa gạo, cà phê, thủy sản), công nghiệp (điện tử, dệt may, năng lượng) và dịch vụ.",
-          "Nhận diện được 6 vùng kinh tế – xã hội lớn của Việt Nam và thế mạnh đặc trưng."
+          "So sánh được đặc điểm tự nhiên và quá trình hình thành văn minh châu thổ sông Hồng với châu thổ sông Cửu Long.",
+          "Hiểu tác động của biến đổi khí hậu (nước biển dâng, xâm nhập mặn) và biện pháp thích ứng."
         ],
         coreKnowledge: [
-          "<strong>Chuyển dịch cơ cấu GDP:</strong> Tỉ trọng Nông – Lâm – Ngư nghiệp giảm xuống còn ~12%, trong khi Công nghiệp – Xây dựng (~38%) và Dịch vụ (~42–43%, phần còn lại thuế sản phẩm) chiếm ưu thế.",
-          "<strong>Nông – Lâm – Ngư nghiệp:</strong> Lúa gạo là cây lương thực chính (ĐBSCL là vựa lúa số 1); cây công nghiệp (cà phê, cao su, hồ tiêu ở Tây Nguyên & Đông Nam Bộ; chè ở Trung du miền núi Bắc Bộ); thủy sản phát triển mạnh.",
-          "<strong>Công nghiệp & Dịch vụ:</strong> Công nghiệp chế biến – chế tạo (điện tử, dệt may, giày da, thực phẩm) phát triển nhanh; Dịch vụ (thương mại, giao thông vận tải, du lịch) đóng góp tỉ trọng lớn nhất trong GDP.",
-          "<strong>6 vùng kinh tế:</strong> Trung du & miền núi Bắc Bộ, Đồng bằng sông Hồng, Bắc Trung Bộ & Duyên hải miền Trung, Tây Nguyên, Đông Nam Bộ (đầu tàu công nghiệp – dịch vụ), Đồng bằng sông Cửu Long."
+          "<strong>Châu thổ sông Hồng:</strong> Hình thành sớm, có hệ thống <strong>đê điều</strong> đồ sộ chống lũ từ hàng nghìn năm; phát triển văn minh lúa nước (Hà Nội, Hải Phòng, Hưng Yên, Ninh Bình, Bắc Ninh...).",
+          "<strong>Châu thổ sông Cửu Long:</strong> Địa hình thấp phẳng, mạng lưới kênh rạch chằng chịt, <strong>không có đê lớn</strong> mà sống chung với lũ mùa nước nổi (Cần Thơ, Đồng Tháp mới hợp nhất từ Tiền Giang & Đồng Tháp, An Giang, Cà Mau, Vĩnh Long...).",
+          "<strong>Thích ứng biến đổi khí hậu:</strong> Sông Cửu Long đối mặt hạn hán, xâm nhập mặn và sạt lở; cần chuyển đổi cây trồng vật nuôi thích ứng, giữ rừng ngập mặn."
         ],
         svgDiagram: `<svg viewBox="0 0 380 90" width="360" height="86" xmlns="http://www.w3.org/2000/svg">
-          <rect x="18" y="24" width="60" height="44" rx="6" fill="#22c55e"/>
-          <text x="48" y="45" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#fff">Nông</text>
-          <text x="48" y="59" text-anchor="middle" font-size="9" fill="#fff">~12%</text>
-          <rect x="84" y="24" width="130" height="44" rx="6" fill="#0284c7"/>
-          <text x="149" y="45" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#fff">Công nghiệp – XD</text>
-          <text x="149" y="59" text-anchor="middle" font-size="9" fill="#fff">~38%</text>
-          <rect x="220" y="24" width="142" height="44" rx="6" fill="#f59e0b"/>
-          <text x="291" y="45" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#fff">Dịch vụ &amp; Thuế</text>
-          <text x="291" y="59" text-anchor="middle" font-size="9" fill="#fff">~50%</text>
+          <rect x="18" y="18" width="165" height="56" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+          <text x="100" y="40" text-anchor="middle" font-size="10" font-weight="bold" fill="#92400e">Châu thổ sông Hồng</text>
+          <text x="100" y="58" text-anchor="middle" font-size="9" fill="#b45309">Đắp đê trị thủy • Lúa nước cổ</text>
+          <rect x="200" y="18" width="165" height="56" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+          <text x="282" y="40" text-anchor="middle" font-size="10" font-weight="bold" fill="#166534">Châu thổ sông Cửu Long</text>
+          <text x="282" y="58" text-anchor="middle" font-size="9" fill="#15803d">Kênh rạch • Sống chung với lũ</text>
         </svg>`,
-        dataTable: "Cơ cấu GDP hiện đại: Dịch vụ >42% • Công nghiệp–XD ~38% • Nông–Lâm–Ngư ~12% • ĐBSCL sản xuất >50% sản lượng lúa cả nước.",
-        relationText: "Mỗi vùng khai thác lợi thế tự nhiên (Tây Nguyên đất bazan → cà phê; ĐBSCL sông nước phù sa → lúa, cá tra, tôm; Đông Nam Bộ vị trí cửa ngõ → công nghiệp, cảng biển).",
-        realLife: "Việt Nam nằm trong nhóm các quốc gia xuất khẩu gạo, cà phê, hồ tiêu, hạt điều, dệt may và linh kiện điện tử hàng đầu thế giới.",
-        simpleExplain: "Kinh tế Việt Nam đang chuyển từ làm nông là chính sang làm nhà máy (công nghiệp) và buôn bán, du lịch, công nghệ (dịch vụ) để tạo ra giá trị cao hơn.",
-        advancedAnalysis: "Công nghiệp hóa gắn với chuyển dịch nội bộ ngành theo hướng tăng tỉ trọng công nghiệp chế biến công nghệ cao và nông nghiệp xanh, bền vững.",
+        dataTable: "Sông Hồng: hệ thống đê >2.700 km • Sông Cửu Long: 9 cửa sông, mùa nước nổi mang phù sa & thủy sản.",
+        relationText: "Sự khác biệt chế độ lũ (sông Hồng lũ lên nhanh, dốc lớn → cần đê; sông Cửu Long lũ hiền hòa nhờ Biển Hồ điều tiết → mở kênh thoát lũ) tạo nên hai sắc thái văn minh độc đáo.",
+        realLife: "Chợ nổi miền Tây và mô hình 'lúa – tôm' thích ứng xâm nhập mặn ở Đồng bằng sông Cửu Long.",
+        simpleExplain: "Người dân châu thổ sông Hồng đắp đê cao để ngăn lũ, còn người dân châu thổ sông Cửu Long đào kênh rạch và 'sống chung với lũ' mùa nước nổi.",
+        advancedAnalysis: "Cần bảo vệ rừng ngập mặn ven biển (như ở Cà Mau) để chống sạt lở bờ biển và giảm tác động của nước biển dâng.",
         quickCheck: {
-          question: "Vùng nào hiện nay là vùng sản xuất lúa gạo và nuôi trồng thủy sản lớn nhất nước ta?",
-          options: ["Đồng bằng sông Cửu Long", "Tây Nguyên", "Trung du và miền núi Bắc Bộ", "Bắc Trung Bộ"],
+          question: "Đặc trưng nổi bật trong cách ứng xử với lũ của cư dân châu thổ sông Hồng so với sông Cửu Long là gì?",
+          options: [
+            "Xây dựng hệ thống đê điều đồ sộ ven sông để trị thủy và chống lũ",
+            "Không bao giờ trồng lúa nước",
+            "Chỉ di chuyển bằng thuyền quanh năm",
+            "Đào thật nhiều kênh rạch thay cho đê"
+          ],
           answerIndex: 0,
-          explain: "Đồng bằng sông Cửu Long có diện tích đất phù sa rộng lớn (~40.000 km²) và mạng lưới sông kênh dày đặc, dẫn đầu cả nước về lúa và thủy sản."
+          explain: "Châu thổ sông Hồng nổi tiếng với hệ thống đê điều đắp qua nhiều triều đại để ngăn lũ và bảo vệ mùa màng."
         }
       }
     ]
